@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <!-- D'où un script a le droit de venir (24/12). Les empreintes sont celles des scripts écrits dans cette page :
      après toute modification, `node banc-csp.js - -maj` (sans l'espace), sinon l'app ne démarre plus. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8AUTAMYDNr2m3S1NPfefv36a5g0zE3Ism8OIN4B9cTA=' 'sha256-P7xyKly+SGK1jFvfQWtEiah0e3+nu6ALtuqTsFWbI6c=' 'sha256-T97JxGH3f3crl+15rCiDlnzq4LG0yalZEAQb9nicskk=' 'sha256-5lfwswWiHo6q8VId0VfsItP1EejFIbBQZfq3gcRlBto=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8AUTAMYDNr2m3S1NPfefv36a5g0zE3Ism8OIN4B9cTA=' 'sha256-P6WzublWZXi5Nq9QcsErB+5jhsvH06YcvxhI1PaZPbk=' 'sha256-T97JxGH3f3crl+15rCiDlnzq4LG0yalZEAQb9nicskk=' 'sha256-RAo2I4/+ja0bE4C+p27yqeOQ7gCYDMFJKyFOGhPnTUM=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Garage Manifest</title>
 <meta name="description" content="Ta collection de voitures : photographie celles que tu croises, complète ton garage par rareté et par marque." />
@@ -1239,6 +1239,12 @@
 .rx-avance[open] > summary::after{ transform:rotate(-135deg); margin-bottom:-3px; }
 .rx-avance[open] > .rows{ margin-top:14px; }
 @media (prefers-reduced-motion: reduce){ .rx-avance > summary::after{ transition:none; } }
+.rx-freq{ padding-bottom:16px; border-bottom:1px solid var(--line); } .rx-freq .srow{ border:0; }
+.rx-freq table{ width:100%; border-collapse:collapse; table-layout:fixed; font:400 14px/1.35 var(--sans); font-variant-numeric:tabular-nums; }
+.rx-freq th, .rx-freq td{ padding:10px 0 10px 10px; border-top:1px solid var(--line); font-weight:400; text-align:right; vertical-align:top; }
+.rx-freq tr > :first-child{ padding-left:0; text-align:left; } .rx-freq thead tr > *{ border:0; padding-top:0; font-size:12.5px; color:var(--muted2); }
+.rx-freq .total > *{ font-weight:600; } .rx-freq small{ display:block; font:400 12.5px/1.35 var(--sans); color:var(--muted2); }
+.rx-freq p{ margin:0; font:400 13px/1.5 var(--sans); color:var(--muted2); } .rx-freq table + p{ margin-top:12px; }
 
 /* Choix du thème dans les réglages */
 .theme-pick{ display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:3px; padding:3px; border:1px solid var(--line); border-radius:15px; background:var(--panel2); }
@@ -1924,6 +1930,23 @@ const TEXTES = {
   "avance.relais": ["Relais actif : {url} · {source}", "Active relay: {url} · {source}"],
   "avance.surcharge": ["surcharge locale", "local override"],
   "avance.defaut": ["valeur par défaut", "default value"],
+  "avance.freq": ["Fréquentation", "Usage"],
+  "avance.freq.sous": ["Photos envoyées à la reconnaissance. Les tiennes sont comptées « avec un compte » tant que tu es connecté.", "Photos sent for recognition. Yours are counted under “with an account” while you are signed in."],
+  "avance.freq.relire": ["Relire la fréquentation", "Refresh usage"],
+  "avance.freq.lecture": ["Lecture en cours…", "Loading…"],
+  "avance.freq.vide": ["Aucune photo pour l'instant.", "No photos yet."],
+  "avance.freq.connexion": ["Connecte-toi à ton compte, plus haut dans cette page, pour lire ces chiffres.", "Sign in to your account, higher up on this page, to read these figures."],
+  "avance.freq.coupee": ["Reconnaissance automatique coupée sur cet appareil : l'app ne contacte pas ce serveur.", "Automatic recognition is off on this device: the app does not contact this server."],
+  "avance.freq.reserve": ["Ces chiffres ne se lisent qu'avec le compte du propriétaire de l'app, le premier créé.", "These figures can only be read with the app owner's account, the first one created."],
+  "avance.freq.ancien": ["Le serveur de reconnaissance n'a pas encore ce compteur : son nouveau code reste à coller.", "The recognition server does not have this counter yet: its new code still has to be pasted in."],
+  "avance.freq.panne": ["Lecture impossible pour l'instant. Touche la flèche pour réessayer.", "These figures cannot be read right now. Tap the arrow to try again."],
+  "avance.freq.sans": ["Sans compte", "No account"],
+  "avance.freq.avec": ["Avec un compte", "With an account"],
+  "avance.freq.depuis": ["Depuis le {date}", "Since {date}"],
+  "avance.freq.photos": [{ one: "{nb} photo", other: "{nb} photos" }, { one: "{nb} photo", other: "{nb} photos" }],
+  "avance.freq.appareils": [{ one: "≈ {nb} appareil", other: "≈ {nb} appareils" }, { one: "≈ {nb} device", other: "≈ {nb} devices" }],
+  "avance.freq.comptes": [{ one: "{nb} compte", other: "{nb} comptes" }, { one: "{nb} account", other: "{nb} accounts" }],
+  "avance.freq.note": ["≈ : un téléphone qui passe du Wi-Fi à la 4G compte pour deux, deux téléphones sur le même Wi-Fi pour un seul. Ouvrir l'app sans photographier ne compte pas.", "≈: a phone that switches from Wi-Fi to 4G counts as two, two phones on the same Wi-Fi count as one. Opening the app without taking a photo does not count."],
   "maj.titre": ["Nouvelle version disponible", "New version available"],
   "maj.texte": ["Recharge pour l'installer. Tes prises et tes photos ne sont pas touchées.", "Reload to install it. Your catches and photos are not affected."],
   "maj.plusTard": ["Plus tard", "Later"],
@@ -7728,8 +7751,44 @@ const VARIANTS = {
     if (code === null) return;
     if (!await codeAvanceBon(code.trim())) { toast(tr("avance.code.non")); return; }
     if (state.tab !== "settings") return;      // onglet changé pendant la saisie : rien à ouvrir
-    avanceOuvert = true; render();
+    avanceOuvert = true; lireFrequentation(); render();
     document.getElementById("avance")?.scrollIntoView({ block: "center" });
+  }
+  /* Fréquentation (24/12) : combien de photos partent à la reconnaissance, et de combien d'appareils. Des TOTAUX par jour,
+     tenus par le serveur (ai-relay-worker.js), qui ne les rend qu'au compte du propriétaire. Lus à l'ouverture d'« Avancé »,
+     jamais avant. La session ne part que vers NOTRE serveur, pas vers une adresse saisie au-dessous. Reconnaissance coupée ou
+     pas de compte : aucune requête. */
+  let frequentation = null;      // { etat, d } : l'état nomme le texte affiché (avance.freq.<etat>)
+  async function lireFrequentation() {
+    const auth = window.GMCompte && typeof window.GMCompte.enteteAuth === "function" ? window.GMCompte.enteteAuth() : {};
+    const f = frequentation = { etat: !recoActive() ? "coupee" : !auth.Authorization ? "connexion" : "lecture" };
+    montrerFrequentation();
+    if (f.etat !== "lecture") return;
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 10000);
+    try {
+      const res = await fetch(AI_ENDPOINT_DEFAULT + "/frequentation", { headers: auth, signal: ctl.signal });
+      const d = res.ok ? await res.json() : null;
+      f.etat = d && d.total && Array.isArray(d.jours) ? "ok" : { 401: "connexion", 403: "reserve", 404: "ancien" }[res.status] || "panne";
+      f.d = d;
+    } catch { f.etat = "panne"; } finally { clearTimeout(t); }
+    montrerFrequentation();
+  }
+  const montrerFrequentation = () => { const el = document.getElementById("frequentation"); if (el) el.innerHTML = frequentationHTML(); };
+  function frequentationHTML() {
+    const f = frequentation, dire = (etat) => `<p role="status">${tr("avance.freq." + etat)}</p>`;
+    if (!f) return "";
+    if (f.etat !== "ok") return dire(f.etat);
+    if (!f.d.depuis) return dire("vide");
+    const nb = (cle, n) => tr(cle, { n, nb: GMI18n.nombre(n) });
+    const date = (jour, o) => new Date(jour).toLocaleDateString(GMI18n.locale, { day: "numeric", month: "short", timeZone: "UTC", ...o });   // le serveur compte en jours UTC
+    const cellule = (photos, cle, n) => `<td>${nb("avance.freq.photos", photos)}${photos ? `<small>${nb(cle, n)}</small>` : ""}</td>`;
+    return `<table>
+        <thead><tr><td></td><th scope="col">${tr("avance.freq.sans")}</th><th scope="col">${tr("avance.freq.avec")}</th></tr></thead>
+        <tbody>
+          <tr class="total"><th scope="row">${tr("avance.freq.depuis", { date: date(f.d.depuis, { year: "numeric" }) })}</th><td>${nb("avance.freq.photos", f.d.total.sansCompte)}</td><td>${nb("avance.freq.photos", f.d.total.avecCompte)}</td></tr>
+          ${f.d.jours.map(j => `<tr><th scope="row">${date(j.jour, { weekday: "short" })}</th>${cellule(j.sansCompte.photos, "avance.freq.appareils", j.sansCompte.appareils)}${cellule(j.avecCompte.photos, "avance.freq.comptes", j.avecCompte.comptes)}</tr>`).join("")}
+        </tbody>
+      </table><p>${tr("avance.freq.note")}</p>`;
   }
   function extraSettingsHTML() {
     return `
@@ -7737,6 +7796,10 @@ const VARIANTS = {
       <details open class="section panel rx-avance" id="avance">
         <summary><span><b class="h2">${tr("avance.titre")}</b><small>${tr("avance.sous")}</small></span></summary>
         <div class="rows">
+          <div class="rx-freq">
+            <div class="srow"><div class="l"><b>${tr("avance.freq")}</b><span>${tr("avance.freq.sous")}</span></div><button class="btn" data-act="frequentation" aria-label="${tr("avance.freq.relire")}">${icon("rotate","icon")}</button></div>
+            <div id="frequentation">${frequentationHTML()}</div>
+          </div>
           <div class="srow"><div class="l" style="flex:1"><b>${tr("avance.endpoint")}</b><span>${tr("avance.endpoint.sous")}</span>
             <input id="aiEndpoint" placeholder="${escapeHtml(AI_ENDPOINT_DEFAULT)}" value="${escapeHtml(relaisPerso())}" style="margin-top:8px;width:100%;background:var(--bg);border:1px solid var(--line);border-radius:9px;color:var(--fg);padding:10px 12px;font:400 13px var(--mono)" />
             <span style="display:block;margin-top:6px;font:400 11px/1.4 var(--mono);color:var(--muted2)">${tr("avance.relais", { url: escapeHtml(resolveAiEndpoint()), source: relaisPerso() ? tr("avance.surcharge") : tr("avance.defaut") })}</span></div></div>
@@ -8086,6 +8149,7 @@ const VARIANTS = {
     if (act==="promue-oui") return deplacerPromue(activeDetail);
     if (act==="promue-non") return garderPromue(activeDetail);
     if (act==="avance") return ouvrirAvance();
+    if (act==="frequentation") return lireFrequentation();
     if (act==="croisee") { const id = t.dataset.id; if (!CARS_BY_ID[id]) return; const prec = ecranCourant(); openCapture(null, id); if (prec) pileRetour.push(prec); return; }
     if (act==="revue") { const id = activeDetail, prec = ecranCourant(); if (!state.spots.has(id)) return; openRevue(id); if (prec) pileRetour.push(prec); return; }
     if (act==="cherche") return basculerCherche(t);

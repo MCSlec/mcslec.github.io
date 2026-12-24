@@ -19,7 +19,7 @@
 (function (global) {
   'use strict';
 
-  const VERSION_MODULE = '20.233.0';
+  const VERSION_MODULE = '20.234.0';
 
   /* ======================================================================
      LANGUE (04/12)

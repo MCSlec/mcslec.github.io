@@ -37,11 +37,12 @@
              plus tard (gm-rouleau.js, désormais utilisé), bilan de l'année, trophées, « Je la cherche »,
              partage d'une photo vers l'app (POST ./partage, plus bas), politique de sécurité (CSP).
    v20.233.0 — Nouvelle adresse des deux serveurs (reconnaissance, comptes). Rien d'autre ne change.
+   v20.234.0 — Réglages › Avancé : « Fréquentation », des totaux par jour lus sur le serveur de reconnaissance.
              Le numéro DOIT être incrémenté à chaque modification d'un fichier
              mis en cache, sinon l'ancienne copie est resservie indéfiniment.
 */
 
-const VERSION = "garage-v20.233.0";
+const VERSION = "garage-v20.234.0";
 
 /* ESSENTIEL : sans ces fichiers, l'app ne démarre pas hors-ligne.
    Mis en cache de façon atomique — si l'un manque, l'installation doit échouer
