@@ -670,7 +670,7 @@
     "6f0d396c": "Its advertising showed robots assembling it: “built by robots”. The Abarth 130 TC is the cult sporty model.",
     /* fiat-tipo */
     "c1eba64f": "Car of the Year 1989. A fully galvanised body against rust, a digital dashboard on some versions. The Sedicivalvole (16 valves) is the sporty one. The name was revived in 2015 on a low-cost compact.",
-    "3da43679": "Car of the Year 1989. The name was revived in 2015 on a low-cost compact.",
+    "0d62f7f5": "Car of the Year 1989. The 2015 Tipo has its own page.",
     /* fiat-cinquecento */
     "a58c7b4e": "Built in Poland, it put post-communist Eastern Europe on wheels. The 54 PS Sporting, with an Abarth badge and a lowered chassis, is the sought-after version. A minimalist city car turned endearing youngtimer.",
     "5824ef73": "Built in Poland, it put post-communist Eastern Europe on wheels. The Sporting 1.1 is the sought-after version.",
@@ -732,7 +732,7 @@
     "7402a663": "Peugeot's best-selling city car, replacement for the 206. The RC/GTi uses the turbocharged 1.6 THP developed with BMW, a lively sports car. The 207 also shone in rallying (Super 2000), carrying on the brand's sporting tradition. Figures for the 207 1.4 75.",
     "dde5d23b": "The RC/GTi uses the turbocharged 1.6 THP developed with BMW.",
     /* peugeot-j7 */
-    "d4552142": "The van with its characteristic rounded styling, ubiquitous in 70s France: ambulances, fire engines, food trucks before their time. Its endearing face now makes it a prized vintage collector's item.",
+    "023e03b6": "The van with its characteristic rounded styling, everywhere in the France of the 1970s: ambulances, fire engines, markets. The J9 from 1981 is the same with a new nose, built in Turkey into the 2000s. Figures: J7.",
     "1e22d727": "Van with characteristic rounded styling, ubiquitous in 70s France.",
     /* citroen-ami6 */
     "57fef736": "Its reverse-raked (Z-shaped) rear window, one of the boldest styling choices of its time, was meant to keep the glass clean in the rain. On 2CV mechanicals. For a time the best-selling car in France, a styling UFO.",
@@ -3091,7 +3091,6 @@
     "5d418304": "Premium compact saloon. The C 63 AMG versions range from a naturally aspirated V8 to a twin-turbo V8 and then a hybrid 4-cyl.",
     /* mercedes-classe-e */
     "e326c56e": "The backbone of Mercedes for 70 years, the benchmark for taxis and long-distance saloons. The 500 E of 1990, assembled by Porsche, hid a V8 under a discreet body. Figures for the E 200 W214.",
-    "8df5b2a6": "The 500 E, assembled by Porsche in Zuffenhausen.",
     "60ad3b67": "The four-eyed headlights of the W210.",
     "6c9e12b3": "The E63 AMG S and its twin-turbo V8, one of the fastest saloons of its time.",
     "2ce2a737": "A dedicated passenger screen and advanced on-board intelligence, Mercedes' tech showcase.",
@@ -5086,6 +5085,1588 @@
     "5efccaf0": "Bigger than the Panda, which is still sold alongside it. It shares its platform with the Citroën C3 and comes from a Serbian factory. Figures: electric Grande Panda.",
     /* cupra-tavascan */
     "bd2f71b4": "An electric coupé SUV, designed in Barcelona and built in China, in Hefei. It shares its platform with the Volkswagen ID.4 and ID.5. Figures: Tavascan Endurance 286, two-wheel drive.",
+    /* ford-falcon */
+    "f2c3f6a7": "The American compact whose platform the first Mustang took over. In 1964 a V8-powered Falcon Sprint finished second in the Monte Carlo Rally, and the car still races in historic events. Period SAE gross power. Figures: Falcon Sprint V8 260, from 1964.",
+    /* cadillac-de-ville */
+    "68b3a6e3": "First a trim level of the Series 62, in 1949, then a model of its own ten years later. The convertible joined the range in 1964. The DTS took over after 2005. Period SAE gross power. Figures: De Ville Convertible from 1964.",
+    /* austin-healey-100 */
+    "3566723b": "The first Austin-Healey, with a big four-cylinder engine from Austin. Its fan-shaped grille with vertical bars gives it away. The six-cylinder 3000 has its own page. Figures: 100 BN1 from 1953.",
+    /* aston-rapide */
+    "7efe8293": "A four-door Aston Martin with the DB9's V12. Built in Austria, at Magna Steyr, then in Gaydon from 2012. The 2013 Rapide S rises to 558 PS. Figures: Rapide from 2010.",
+    /* citroen-acadiane */
+    "ae8d2fef": "The van based on the Dyane. Its name is a play on words: AK, Citroën's code for its small vans, and Dyane. The last one left Vigo, in Spain, in 1987. Figures: 602 cc Acadiane.",
+    /* rondeau-m382 */
+    "dccf72c6": "A Group C prototype by Jean Rondeau, who won the 24 Hours of Le Mans in 1980 in his own car. The M382 won the Monza 1,000 km in 1982. Figures: Le Mans version, 3.9-litre Cosworth DFL V8.",
+    /* peugeot-403 */
+    "7e6861f1": "The first Peugeot designed with Pininfarina, and the first to pass one million cars built. The 403 convertible is the car Lieutenant Columbo drives. Period SAE power. Figures: 403 saloon from 1955.",
+    /* peugeot-505 */
+    "f886fa29": "The last rear-wheel-drive Peugeot. Sold as a saloon, an estate or a family car with three rows of seats, it also worked as a taxi and across Africa. Figures: 505 GTI from 1983.",
+    /* peugeot-201 */
+    "fe8692a1": "The first Peugeot to carry a number with a zero in the middle, the rule for almost every one since. In 1931 the 201 C got independent front wheels. Torque never published. Figures: 201 from 1929.",
+    /* peugeot-202 */
+    "7bcac4c7": "Both headlights hide behind the grille, as on the 402. Production stopped during the war, then resumed until the 203 arrived. Figures: 202 saloon from 1938.",
+    /* peugeot-j5 */
+    "323b0690": "The twin of the Citroën C25 and the first Fiat Ducato vans, built together in Italy. Many motorhomes from the 1980s sit on this base. Figures: long 2.5 diesel van from 1987, 1,570 kg unladen.",
+    /* renault-8-10 */
+    "1bb969e1": "A small boxy saloon with its engine at the back and four disc brakes, a rarity in 1962. The 10 is the version with a longer nose. The Gordini has its own page. Figures: Renault 8 from 1962.",
+    /* renault-12 */
+    "0ca3d243": "Sold as a saloon and an estate, it was also built under licence in Romania: that is the Dacia 1300. The blue Gordini has its own page. Figures: 12 TL from 1975.",
+    /* renault-15-17 */
+    "67cd81bf": "Two coupés based on the Renault 12. The 17 stands out with the louvres behind its windows. In 1974 a 17 Gordini won a round of the World Rally Championship in the United States. Figures: fuel-injected 17 TS.",
+    /* renault-9-11 */
+    "db2ef347": "The 9 with a boot was voted Car of the Year 1982; the 11 is the hatchback version. In the United States they were called Alliance and Encore. Figures: 11 Turbo from 1984.",
+    /* renault-21 */
+    "5b33b7e4": "Renault's large family car before the Laguna. The estate is called Nevada and can seat seven. The 2L Turbo has its own page. Figures: 21 TXE from 1987.",
+    /* renault-express */
+    "e80ea8f0": "The van based on the Super 5, replacing the Renault 4 van. The Kangoo took over after it. Figures: 1.4 petrol Express from 1986.",
+    /* renault-caravelle */
+    "ce530dae": "A small rear-engined convertible based on the Dauphine, advertised by Brigitte Bardot. It was called Floride at first, then Caravelle. Period SAE power. Figures: Caravelle 1100 from 1964.",
+    /* renault-juvaquatre */
+    "429a2bc6": "The first Renault without a separate chassis. The saloon ended when the 4CV arrived, but the estate went on until 1960 under the name Dauphinoise. Figures: saloon from 1946.",
+    /* renault-fregate */
+    "eb407e57": "The large Renault of the 1950s, up against the Citroën Traction and then the DS. The estate is called Domaine. Figures: Frégate Amiral from 1953.",
+    /* citroen-ln */
+    "8187ed03": "The short body of the Peugeot 104 with the two-cylinder engine of the 2CV: the first Citroën born of the merger with Peugeot. The 1978 LNA got the Visa's engine. Figures: 602 cc LN from 1976.",
+    /* citroen-ami8 */
+    "6ffc4c5e": "The follow-up to the Ami 6, without its reverse-sloping rear window. The Ami Super got the GS's flat-four. Figures: Ami 8 from 1969, 602 cc.",
+    /* citroen-rosalie */
+    "1a13c4c6": "The last large rear-wheel-drive Citroën, sold in 8, 10 and 15 CV form alongside the Traction. A Petite Rosalie covered 300,000 km on the Montlhéry oval in 1933. Figures: 10 CV from 1933.",
+    /* citroen-5hp */
+    "f31453a9": "A very small Citroën, painted yellow at first, hence its nickname Petite Citron (little lemon). The three-seater is called Trèfle (clover). Opel copied it with its Laubfrosch. Figures: Type C from 1922.",
+    /* simca-1000-berline */
+    "77411f24": "A small boxy four-door saloon with its engine at the back, born of a Fiat project. The Rallye versions have their own page. Figures: Simca 1000 from 1962.",
+    /* simca-1100 */
+    "b883b681": "Transverse engine, front-wheel drive and a hatchback: the Golf's recipe, seven years earlier. It was the best-selling car in France in 1972. Figures: 1100 GLS from 1969.",
+    /* simca-1501 */
+    "dbcfcab5": "Simca's mid-size saloon, called 1300 and 1500 until 1966, then 1301 and 1501. There is an estate too. Figures: 1501 Special from 1970.",
+    /* simca-vedette */
+    "53a65c08": "Born at Ford France: in 1954 Simca bought the Poissy factory, and the car with its V8 came with it. Depending on trim it is called Versailles, Trianon, Beaulieu or Chambord. Period SAE power. Figures: Chambord from 1958.",
+    /* simca-1307 */
+    "a0f016e4": "Car of the Year 1976. It became the Talbot 1510 in 1980, and the Solara is the version with a boot. In the United Kingdom it is the Chrysler Alpine. Figures: 1308 GT from 1975.",
+    /* talbot-horizon */
+    "bc8f4543": "Car of the Year 1979. It carried three badges in Europe: Simca, Chrysler, then Talbot. In the United States it has two sisters, the Dodge Omni and the Plymouth Horizon. Figures: 1.3 GLS from 1978.",
+    /* talbot-sunbeam-lotus */
+    "8e9e3687": "A small rear-wheel-drive car with a Lotus engine. It won Talbot the World Rally Championship for manufacturers in 1981. Figures: road version.",
+    /* panhard-pl17 */
+    "d5c1c6b5": "A large six-seat saloon with only two cylinders. In 1961 three PL 17s took the first three places in the Monte Carlo Rally. Figures: saloon from 1961.",
+    /* panhard-dyna-z */
+    "6afa63fa": "The first Dyna Z is made of aluminium: six seats for about 700 kg. Steel gradually replaced it, because aluminium cost too much. The PL 17 took over. Figures: Dyna Z1 from 1954.",
+    /* matra-djet */
+    "1225d08e": "One of the very first mid-engined road cars, born as a René Bonnet in 1962 and taken over by Matra. Yuri Gagarin was given one. Period SAE power. Figures: Djet V S from 1965.",
+    /* venturi-260 */
+    "dc78c8b8": "The French coupé that took aim at Porsche, with a mid-mounted turbo V6. The Atlantique followed, and the 400 GT has its own page. Figures: 260 coupé from 1989.",
+    /* pgo-speedster */
+    "e290f94f": "A small roadster built in the Gard, in the south of France, that recalls the Porsche 356 Speedster. Its Peugeot engine sits behind the seats. Figures: 2.0 Speedster II.",
+    /* bugatti-type57 */
+    "e3359f31": "The great Bugatti of the 1930s, designed by Jean, Ettore's son. Only four Atlantics, based on the 57 S, were made. Torque and full weight never published. Figures: basic Type 57.",
+    /* triumph-tr3 */
+    "3a71ab88": "An English roadster with cut-down doors. The TR3 was the first British production car with disc brakes at the front. Figures: TR3A from 1957.",
+    /* triumph-tr4 */
+    "e53bca68": "The TR3 with a new body by the Italian designer Michelotti. The 1967 TR5 kept that body and got a fuel-injected six-cylinder. Figures: TR4 from 1961.",
+    /* triumph-tr6 */
+    "c970cdb4": "The TR5 restyled by the German firm Karmann, with a square nose and tail. In Europe the six-cylinder has fuel injection; in the United States it kept carburettors. Figures: TR6 PI from 1968.",
+    /* triumph-tr7 */
+    "dd965625": "The last of the TRs, wedge-shaped with pop-up headlights. It was born a coupé, and the convertible arrived in 1979. The TR8 has a Rover V8. Figures: TR7 coupé.",
+    /* triumph-gt6 */
+    "e6345762": "A coupé with a tailgate based on the Spitfire, with a six-cylinder under the bonnet. Its shape earned it the nickname poor man's E-Type. Figures: GT6 Mk I from 1966.",
+    /* triumph-stag */
+    "d23fabfc": "A four-seat convertible, recognisable by its T-shaped roll bar. Its in-house V8 tended to overheat, which hurt its reputation. Figures: Stag from 1970.",
+    /* triumph-herald */
+    "5fafa44f": "A small Triumph designed by Michelotti. The whole front lifts in one piece with the bonnet. Its chassis was used for the Spitfire and the GT6. The Vitesse is its six-cylinder version. Figures: Herald 1200 from 1961.",
+    /* mg-mga */
+    "8988a3bf": "The curvy roadster that came before the MGB. The 1958 Twin Cam version has two camshafts and four disc brakes. Figures: MGA 1500.",
+    /* mg-t-type */
+    "73c34787": "The small roadster with separate wings, in the pre-war style. American soldiers took some home, and the United States got a taste for English sports cars. Figures: MG TD from 1952.",
+    /* mg-f */
+    "030bbee8": "A small mid-engined roadster, the first all-new MG since the MGB. In 2002 it changed its suspension and its name: MG TF. Figures: MG F 1.8i from 1995.",
+    /* austin-healey-sprite */
+    "e3cf1df3": "Its headlights perched on the bonnet earned it the nickname Frogeye. From 1961 it shared its body with the MG Midget, its twin. Figures: Sprite Mk I from 1958.",
+    /* jaguar-xk150 */
+    "c5b27d58": "The follow-up to the XK120. The XK140 kept its two-piece windscreen, the XK150 moved to a single one and to four disc brakes. Period SAE power. Figures: XK150 3.4 coupé from 1957.",
+    /* jaguar-s-type */
+    "1d13450a": "A saloon with a deliberately old-fashioned look, reviving the name of a 1963 Jaguar. It shares its base with the Lincoln LS. The XF replaced it. Figures: 3.0 V6 with a manual gearbox.",
+    /* jaguar-x-type */
+    "696a4576": "The small Jaguar, based on the Ford Mondeo. The 2.5 and 3.0 have four-wheel drive; the 2.0 cars are the first front-wheel-drive Jaguars. There is an estate too. Figures: 2.0 D from 2003.",
+    /* aston-db4 */
+    "f30b2b2b": "The one before the DB5, with the same outline drawn by Touring in Milan. The DB4 GT is shorter and lighter. Figures: DB4 from 1958.",
+    /* aston-db6 */
+    "5b094b81": "The follow-up to the DB5, longer to seat two passengers in the back. Its tail, flicked up into a small spoiler, gives it away. Figures: DB6 from 1965.",
+    /* aston-v8 */
+    "8bc324f6": "A big coupé with a hint of Mustang, built by hand for seventeen years. James Bond drives one in The Living Daylights, in 1987. Figures: V8 Vantage from 1977.",
+    /* ford-anglia */
+    "c2e8fba6": "A small English Ford with a reverse-sloping rear window. It is the Weasleys' flying car in Harry Potter. Figures: Anglia 105E from 1959.",
+    /* ford-cortina */
+    "f1ab66d7": "The English family car of the 1960s and 1970s. The most wanted one is the Lotus Cortina, white with a green stripe, which Jim Clark took to the British title in 1964. Figures: Lotus Cortina from 1963.",
+    /* ford-escort */
+    "86bd2821": "Six generations before the Focus. The first two are rear-wheel drive and shone in rallying; the third moved to front-wheel drive. The RS Cosworth has its own page. Figures: XR3i from 1983.",
+    /* ford-sierra */
+    "58277378": "Its rounded shape came as a surprise in 1982, after years of square Fords. It kept rear-wheel drive. The RS Cosworth has its own page. Figures: 2.0 from 1982.",
+    /* rover-sd1 */
+    "7c1baf35": "Car of the Year 1977. A large hatchback saloon whose front recalls the Ferrari Daytona. The British police used it a lot. Figures: 3500 V8 from 1976.",
+    /* rover-p6 */
+    "91be9228": "The very first European Car of the Year, in 1964. The 1968 3500 got a V8. Figures: Rover 2000 from 1965.",
+    /* rover-200-25 */
+    "74547f6f": "The small Rover, born with help from Honda. The 200 from 1995 became the 25 in 1999, and the MG ZR is its sporty version. Figures: 214 Si from 1995.",
+    /* morris-minor */
+    "18cc6612": "A small, very round English car designed by Alec Issigonis, the father of the Mini. The Traveller estate has a visible wooden rear. Figures: Minor 1000 saloon from 1956.",
+    /* austin-metro */
+    "f336693c": "Meant to replace the Mini, it disappeared before it did. Lady Diana had a red one. It ended its career as the Rover 100. Figures: Metro 1.0 from 1980.",
+    /* sunbeam-tiger */
+    "9d95fcf6": "The Alpine is a small English roadster, the first car James Bond drives on screen. Carroll Shelby slipped a Ford V8 into it: that is the Tiger. Figures: Tiger from 1964.",
+    /* rr-silvercloud */
+    "e18070da": "The last standard Rolls-Royce with a separate chassis, often seen at weddings. The Bentley S is almost the same car. The maker did not publish the power, hence the ≈. Figures: Silver Cloud I from 1955.",
+    /* rr-corniche */
+    "8c66bfe1": "The convertible and coupé based on the Silver Shadow, built by hand. The name comes from the road above the sea between Nice and Monaco. Power never published. Figures: Corniche from 1971.",
+    /* rr-silverspirit */
+    "fe3e1b98": "The Rolls-Royce of the 1980s. It was the first whose mascot sinks into the grille in a collision. The Silver Spur is the long version. The maker did not publish the power, hence the ≈. Figures: Silver Spirit from 1981.",
+    /* rr-wraith */
+    "e0e4a259": "A coupé over five metres long, based on the Ghost, with doors that open backwards. The name already existed in 1938. Figures: Wraith from 2013.",
+    /* rr-dawn */
+    "8e4732a9": "The convertible version of the Wraith, with four proper seats. Its fabric roof folds in silence, or nearly. Figures: Dawn from 2015.",
+    /* bentley-turbo-r */
+    "f7801a7c": "The Bentley that gave the brand back its sporting character. The R stands for roadholding. The maker did not publish the power, hence the ≈. Figures: Turbo R from 1985.",
+    /* bentley-arnage */
+    "856dcee9": "It is named after a corner of the Le Mans circuit. At first it had a BMW V8; the old in-house V8 came back in 1999. The Mulsanne replaced it. Figures: Arnage T from 2002.",
+    /* tvr-chimaera */
+    "91fe3ac2": "The best-selling TVR, a little softer than the Griffith. Glass-fibre body, Rover V8, and no ABS or traction control. Figures: Chimaera 4.0.",
+    /* tvr-tuscan */
+    "a6e0828c": "A coupé with a removable roof and a six-cylinder designed by TVR itself. It appears in the film Swordfish, with John Travolta. Figures: Tuscan Speed Six from 1999.",
+    /* lotus-eletre */
+    "5574dae6": "The first Lotus SUV, electric and built in Wuhan, China. Air flows through the body by way of several openings. The R version tops 900 PS. Figures: basic Eletre, 612 PS.",
+    /* lotus-emeya */
+    "88e50070": "Lotus's electric saloon, based on the Eletre. Its rear spoiler and the bottom of its front bumper move with speed. Figures: Emeya R, 918 PS.",
+    /* morgan-aero8 */
+    "81b7b01f": "The first all-new Morgan since the 1930s: an aluminium chassis, a BMW V8, but still wood under the body. Its first headlights look cross-eyed. Figures: Aero 8 from 2001.",
+    /* morgan-super3 */
+    "158ff415": "The follow-up to the 3 Wheeler, still on three wheels. The Ford engine now hides under the bonnet, and the gearbox comes from the Mazda MX-5. Dry weight: 635 kg. Figures: Super 3 from 2022.",
+    /* ac-cobra */
+    "d951edbb": "The small English AC Ace roadster into which Carroll Shelby put a Ford V8. Most of those you come across are replicas. The wider 427 has its own page. Period SAE power. Figures: Cobra 289 from 1963.",
+    /* alfa-giulia-105 */
+    "897d066b": "A boxy saloon far more aerodynamic than it looks, with a twin-cam engine and five gears. The Italian police drove plenty of them. The Giulia Sprint GT coupé has its own page. Figures: Giulia Super 1600 from 1965.",
+    /* alfa-giulietta-1954 */
+    "bec70d88": "The Alfa that revived the brand after the war. It was born as the Sprint coupé designed at Bertone, then came the saloon and Pininfarina's Spider. Figures: Giulietta Sprint from 1954.",
+    /* alfa-alfetta */
+    "32ddfe3e": "A saloon with its gearbox at the back, to spread the weight well. It is named after an Alfa that won the Formula 1 world championship. The GTV6 coupé has its own page. Figures: Alfetta 1.8 from 1972.",
+    /* fiat-850 */
+    "e376cf90": "The 600's big sister, still with its engine at the back. Besides the saloon there is a coupé and a small convertible designed at Bertone. Figures: 850 Sport Coupé from 1968.",
+    /* fiat-124 */
+    "e1379636": "Car of the Year 1967. Later built in the Soviet Union, it became the Lada. The coupé and the Spider share its base. Figures: 124 saloon from 1966.",
+    /* fiat-124-spider-1966 */
+    "ef037003": "A convertible designed and built by Pininfarina, sold mostly in the United States. The Abarth won rallies in the 1970s. The 2016 car has its own page. Figures: 1400 from 1968.",
+    /* fiat-1100 */
+    "250b14a0": "The car of Italian families in the 1950s, seen in every film of the period. It was also built in India for decades. Figures: 1100 from 1953.",
+    /* fiat-dino */
+    "cbaa1d86": "A Fiat with a Ferrari V6. Ferrari had to build enough engines to race in Formula 2, and Fiat supplied the car. The coupé comes from Bertone, the Spider from Pininfarina. Figures: Dino 2400 Coupé from 1969.",
+    /* lancia-beta */
+    "b9a2de78": "The first Lancia designed after Fiat bought the brand. Saloon, coupé, spider or the HPE shooting brake. The Montecarlo has its own page. Figures: Beta Coupé 1600 from 1974.",
+    /* lancia-delta-1979 */
+    "fbc9750c": "Car of the Year 1980, designed by Giugiaro. Two more Deltas followed, in 1993 and then in 2008. The Integrale, queen of rallying, has its own page. Figures: Delta 1500 from 1979.",
+    /* lancia-y10 */
+    "5ba2487e": "A small, chic city car with a vertical black tailgate. In Italy it is called the Autobianchi Y10: it was that brand's last car. The Ypsilon replaced it. Figures: Y10 Fire from 1988.",
+    /* ferrari-328 */
+    "5938b4e3": "The last step of the 308, with rounder bumpers. The GTS has a removable roof. The 348 followed. Dry weight: 1,263 kg. Figures: European 328 GTB.",
+    /* ferrari-275 */
+    "cbbb1390": "The road Ferrari that followed the 250s, with its gearbox at the back. Steve McQueen owned one. Dry weight: 1,100 kg. Figures: 275 GTB from 1964.",
+    /* ferrari-250-lusso */
+    "ce7b859b": "The last of the road-going 250 GTs, and to many one of the most beautiful. Lusso means luxury in Italian. Dry weight: 1,020 kg. Figures: 250 GT Lusso from 1962.",
+    /* ferrari-250-swb */
+    "df231154": "SWB means short wheelbase. You could drive it to work in the week, then win the Tour de France automobile. Power ranges from 220 to 280 PS depending on the version. Dry weight: 960 kg. Torque never published. Figures: competition version.",
+    /* ferrari-456 */
+    "4cb42bd7": "A large four-seat coupé with pop-up headlights, rather discreet for a Ferrari. The 612 Scaglietti replaced it. Dry weight: 1,690 kg. Figures: 456 GT from 1992.",
+    /* ferrari-575m */
+    "3ea8dbbb": "The 550 Maranello with a larger engine. It was the brand's first V12 with paddles on the steering wheel; a few keep the open gate and lever. The Superamerica is the version with a rotating glass roof. Figures: 575M from 2002.",
+    /* ferrari-612 */
+    "7f55f275": "A Ferrari with four proper seats, made entirely of aluminium. It pays tribute to the coachbuilder Sergio Scaglietti. The FF replaced it. Figures: 612 Scaglietti from 2004.",
+    /* ferrari-308gt4 */
+    "afe3c086": "The first road Ferrari with a V8, designed by Bertone rather than Pininfarina. At first it only carried the Dino name. Dry weight: 1,150 kg. Figures: 308 GT4 from 1973.",
+    /* lambo-urraco */
+    "50135c64": "The small Lamborghini, with a V8 behind the seats and two small extra ones. It took aim at the Porsche 911. The Silhouette and then the Jalpa came from it. Figures: Urraco P250 from 1973.",
+    /* maserati-ghibli-1967 */
+    "888511a2": "A very low coupé designed by Giorgetto Giugiaro at Ghia, with pop-up headlights. The name, that of a desert wind, was used twice more. Figures: Ghibli 4.7.",
+    /* maserati-khamsin */
+    "0ff9e256": "A wedge-shaped coupé designed by Marcello Gandini, the father of the Countach. Its rear lights sit in a glass panel. Brakes and steering come from Citroën. Figures: Khamsin from 1974.",
+    /* maserati-3500gt */
+    "7ff271ac": "The first series-built Maserati, with a six-cylinder from racing. The coupé is by Touring, the Spyder by Vignale. Figures: 3500 GT from 1957.",
+    /* maserati-4200 */
+    "8144af56": "The follow-up to the 3200 GT, with a V8 built at Ferrari. The Spyder only has two seats. The GranTurismo replaced it. Figures: Coupé Cambiocorsa.",
+    /* mercedes-190sl */
+    "d38df55c": "The 300 SL's little sister, with four cylinders and ordinary doors. It was made for touring, not racing. Figures: 190 SL from 1955.",
+    /* mercedes-w114 */
+    "05b9091a": "The direct ancestor of the E-Class, called stroke eight after its launch year, 1968. Diesel taxis sometimes passed a million kilometres. The W123 replaced it. Figures: 280 E.",
+    /* mercedes-w108 */
+    "0d66edd2": "The large saloon with upright headlights designed by Paul Bracq, a Frenchman. The 300 SEL 6.3 hides the V8 of the 600. The S-Class followed. Figures: 280 SE from 1968.",
+    /* mercedes-w111-coupe */
+    "0d447075": "A large pillarless coupé, and its convertible, both highly sought after. The name changes with the engine: 220 SE, 250 SE, 280 SE, then 280 SE 3.5 with a V8. Figures: 220 SE Coupé from 1961.",
+    /* mercedes-ponton */
+    "adf024cd": "The first post-war Mercedes with wings blended into the body, a shape known as ponton. The diesel 180 D was Europe's taxi. Figures: 106 PS 220 S.",
+    /* mercedes-slc-c107 */
+    "17e6835d": "The four-seat coupé based on the 1970s SL, recognisable by the louvres in its rear side windows. Mercedes entered it in long African rallies. Figures: 450 SLC from 1972.",
+    /* bmw-02 */
+    "af742f21": "The small sporty two-door saloon that set BMW's image, and the ancestor of the 3 Series. The 2002 turbo has its own page. Figures: fuel-injected 2002 tii from 1971.",
+    /* bmw-e9 */
+    "ba381ee4": "A large, slender coupé with no pillar between the windows, built at Karmann. The lightened 3.0 CSL, the racing one, has its own page. Figures: 3.0 CS from 1971.",
+    /* nsu-ro80 */
+    "bdc83235": "Car of the Year 1968, ten years ahead in its shape and its rotary engine. That engine, fragile at first, ruined the brand, which Audi took over. Figures: Ro 80 from 1967.",
+    /* nsu-tt */
+    "9a5501b8": "A light little German car with its engine at the back. The TT and TTS are regulars at hill climbs, often with the engine lid propped open for cooling. Figures: TT 1200 from 1967.",
+    /* opel-kadett */
+    "a92507c4": "Five generations before the Astra. The B and C coupés, with rear-wheel drive, are the most sought after. The 1980s GSi has its own page. Figures: Kadett C 1.2 S from 1975.",
+    /* opel-rekord */
+    "df3b7a3f": "Opel's large saloon for thirty years, replaced by the Omega in 1986. It also came as an estate and a coupé. Figures: Rekord D 1900 S from 1972.",
+    /* opel-commodore */
+    "82fe953d": "A Rekord with a six-cylinder and more chrome. The fuel-injected GS/E coupé recalls American muscle cars. Figures: GS/E from 1970.",
+    /* opel-omega */
+    "8243ee18": "Car of the Year 1987 and the last large Opel, with rear-wheel drive. The 377 PS Lotus Omega has its own page. Figures: Omega B 2.0 from 1996.",
+    /* opel-monza */
+    "60247d92": "The Senator is the largest Opel; the Monza is the coupé version with a big glass tailgate. The Monza ended in 1986, the Senator got a second generation. Figures: Monza 3.0 E from 1978.",
+    /* vw-type3 */
+    "bc810bf4": "A modern body on Beetle mechanicals: saloon, TL fastback and Variant estate. The engine is so flat that there is a boot at the front and another at the back. Figures: 1600 TL from 1965.",
+    /* vw-vento */
+    "fb8044c0": "The Mk3 Golf with a boot. Before it, and again in 2005, this car is called Jetta; in between comes the Bora. Figures: 90 PS Vento 1.8.",
+    /* vw-kubelwagen */
+    "f16d079a": "The German army's light car, based on the Beetle. It turns up at military vehicle gatherings. The 181 of the 1970s revived the idea. Torque never published. Figures: Type 82 from 1940.",
+    /* audi-cabriolet-89 */
+    "bd5f807c": "The convertible based on the Audi 80, with no roll bar. Lady Diana drove one, and sales jumped. The A4 Cabriolet followed. Figures: five-cylinder 2.3 E.",
+    /* audi-v8 */
+    "d43cf621": "The first large luxury Audi, before the A8. Its huge racing version won the German DTM championship in 1990 and 1991. Figures: 3.6 quattro from 1988.",
+    /* porsche-912 */
+    "44586d49": "The 911's body with the 356's four-cylinder, and so cheaper. In its first years it outsold the 911. Figures: 912 from 1965.",
+    /* porsche-904 */
+    "fb892a1a": "A racing car that could be road-registered, with a glass-fibre body. It won the Targa Florio in 1964. Figures: four-cylinder version.",
+    /* messerschmitt-kr200 */
+    "2cc1a0d6": "A three-wheeled microcar where you sit one behind the other under a bubble, as in an aeroplane. Its maker had indeed built aircraft before. Figures: KR200 from 1955.",
+    /* amphicar-770 */
+    "2e0fed69": "A convertible that also goes on water, pushed by two propellers. The front wheels act as rudders. Its engine comes from the Triumph Herald. Torque never published. Figures: Amphicar 770.",
+    /* borgward-isabella */
+    "00f4ce57": "A very well-finished saloon and coupé from a Bremen maker that went under in 1961. The story goes that its first name, made up for secret testing, ended up sticking. Figures: Coupé from 1960.",
+    /* jeep-willys */
+    "81f637cc": "The Jeep of the Normandy landings, a fixture at every military gathering. Ford built almost as many under the name GPW, and Hotchkiss a French version after the war. Figures: Willys MB from 1941.",
+    /* jeep-cj */
+    "c8423378": "The civilian Jeep, between the wartime Willys and the Wrangler. The 1976 CJ-7 is a little longer than the CJ-5 and can have proper doors. CJ stands for Civilian Jeep. Figures: CJ-7 from 1976, 4.2 engine.",
+    /* jeep-wagoneer */
+    "2cd39125": "The grandfather of luxury SUVs: four-wheel drive, power steering and, before long, leather. The Grand Wagoneers have fake wood sides. Figures: V8 Grand Wagoneer from 1984.",
+    /* jeep-gladiator */
+    "adb10822": "A Wrangler with a load bed. In Europe it was sold from 2021 to 2023, only with this V6 diesel. The roof and doors come off. Figures: 3.0 diesel Overland.",
+    /* dodge-challenger-1970 */
+    "b44f9d21": "Dodge's answer to the Mustang, late to arrive but with very big engines. The white one in the film Vanishing Point made it famous. The 2008 car has its own page. Period SAE gross power. Figures: R/T 440 Magnum.",
+    /* dodge-dart */
+    "b88efa21": "A sturdy compact, sold in many countries and built for years in Spain. The GTS and the Demon are its muscular versions. Period SAE gross power. Figures: GTS 340 from 1968.",
+    /* dodge-super-bee */
+    "3aef3e75": "A no-frills two-door with a big engine: the budget muscle car. A stripe with a bee wraps around the tail. Period SAE gross power. Figures: Super Bee 383 from 1969.",
+    /* plymouth-fury */
+    "98d7c746": "The 1958 one is Christine, the possessed car of Stephen King's novel and the film. Look for its tail fins and four headlights. Period SAE gross power. Figures: Fury Golden Commando from 1958.",
+    /* chevrolet-corvair */
+    "cacb7973": "An American car with an air-cooled engine at the back, like a Porsche. A book by Ralph Nader about its handling broke its career. Period SAE gross power. Figures: Monza coupé from 1964.",
+    /* chevrolet-3100 */
+    "8246155f": "The curvy 1950s pickup, the one you picture on an American farm. Mater, the tow truck in Cars, looks a lot like it. Period SAE gross power. Figures: 3100 from 1950.",
+    /* chevrolet-corvette-c4 */
+    "bb011169": "The angular Corvette of the 1980s, with a digital dashboard. The whole bonnet tips forward with the wings. The ZR-1 has its own page. SAE net power. Figures: first version, from 1984.",
+    /* chevrolet-caprice */
+    "d002d26b": "The archetypal big American saloon: yellow taxi in New York, police car all over the country. The Bel Air and the Impala share its body. SAE net power. Figures: Caprice Classic from 1991.",
+    /* ford-model-a */
+    "8e2658b0": "The one that replaced the Model T, with proper brakes on all four wheels and pedals laid out as they are today. Many ended up as hot rods. Figures: Model A from 1928.",
+    /* ford-v8-1932 */
+    "623d1f3e": "The first affordable V8 in history. After the war, young Americans stripped and tuned it: it is the base of almost every hot rod, nicknamed the Deuce. Figures: stock roadster from 1932.",
+    /* ford-f100 */
+    "5269ab45": "The Ford pickup before the F-150. The most wanted are those from 1953 to 1956, with very round wings. Period SAE gross power. Unladen weight missing from the sources consulted. Figures: V8 from 1956, 272 cubic inches.",
+    /* ford-thunderbird-1958 */
+    "281ca5c0": "In 1958 the Thunderbird gained two rear seats and a lot of weight. The 1966 convertible is the one in Thelma & Louise. The 1955 car has its own page. Period SAE gross power. Figures: convertible from 1964.",
+    /* ford-fairlane */
+    "5e3f10c0": "The big Ford of the 1950s. The 1957 Skyliner has a steel roof that folds itself into the boot, more than forty years before the Peugeot 206 CC. Period SAE gross power. Figures: Skyliner from 1957.",
+    /* buick-riviera */
+    "e21590ca": "A large, elegant coupé with taut lines. Those from 1971 to 1973 have a pointed rear window, like the hull of a boat. Period SAE gross power. Figures: Riviera from 1963.",
+    /* oldsmobile-cutlass */
+    "de834822": "For years one of the best-selling cars in the United States. The 442, its most muscular version, has its own page. Period SAE gross power. Figures: Cutlass S from 1970.",
+    /* oldsmobile-toronado */
+    "b1d644bb": "A huge V8 coupé with front-wheel drive, unseen in the United States since the pre-war Cord. Its headlights hide under the bonnet. Period SAE gross power. Figures: Toronado from 1966.",
+    /* pontiac-bonneville */
+    "6309fff8": "The big Pontiac, named after the salt lake where speed records are set. In 1959 it introduced the split grille, the brand's signature. Period SAE gross power. Figures: Bonneville from 1959.",
+    /* cadillac-fleetwood */
+    "66d930b0": "The largest and most luxurious standard Cadillac. With a stretched body it becomes a limousine, for presidents or for weddings. Period SAE gross power. Figures: Sixty Special from 1970.",
+    /* cadillac-seville */
+    "b7bb7986": "A Cadillac shorter and dearer than the others, launched against Mercedes. The last ones, with front-wheel drive, were sold in Europe. SAE net power. Figures: Seville from 1976.",
+    /* chrysler-voyager */
+    "58916be8": "The American people carrier, a direct rival of the Renault Espace. European ones were assembled in Graz, Austria. At the end it became the Lancia Voyager. Figures: 2.5 CRD from 2001.",
+    /* chrysler-300-letter */
+    "d5c6256b": "A series of fast, large coupés, each with its letter, from the C-300 to the 300L. The number is the power of the first one. The 300C from 2004 revived the name. Period SAE gross power. Figures: 300C from 1957.",
+    /* mercury-eight */
+    "5d8a6373": "The favourite base for lead sleds, those lowered coupés with narrow windows. James Dean drives one in Rebel Without a Cause. Period SAE gross power. Figures: Eight from 1949.",
+    /* hummer-h2 */
+    "06433ae9": "The look of the military H1 on the chassis of a large Chevrolet 4x4. It weighs nearly three tonnes. SAE net power. Figures: H2 6.0 from 2003.",
+    /* hummer-h3 */
+    "7a2b29a8": "The smallest Hummer, roughly the size of a Toyota Land Cruiser, and the only one sold in numbers in Europe. Figures: European 3.7 with a manual gearbox.",
+    /* studebaker-champion */
+    "f99ed456": "The 1950 one has a bullet nose in the middle of its grille. Its sister, the Commander, is Fozzie's car in The Muppet Movie. Period SAE gross power. Figures: Champion from 1950.",
+    /* hudson-hornet */
+    "abd76d4e": "This is Doc Hudson from Cars. You step down into it rather than up, and that low floor let it dominate NASCAR racing. Period SAE gross power. Figures: Hornet from 1951.",
+    /* volvo-pv544 */
+    "35700361": "The very round Volvo that put the brand on the map. From 1959 it was one of the first cars in the world delivered with three-point seat belts. It won the Safari Rally in 1965. Figures: PV544 from 1958.",
+    /* volvo-140 */
+    "d948f2f3": "The one that replaced the Amazon and gave Volvo its safe-as-a-vault image. The last digit is the number of doors. The 240 took over its body. Figures: 144 S from 1970.",
+    /* volvo-340 */
+    "a644cebf": "A compact built in the Netherlands, in the former DAF factory, with a Renault engine and a belt-driven gearbox at first. The driven wheels are at the back. Figures: 343 DL from 1976.",
+    /* volvo-480 */
+    "b34953a5": "A coupé with pop-up headlights and an all-glass tailgate: the first front-wheel-drive Volvo. The C30 pays tribute to it. Figures: 480 Turbo from 1988.",
+    /* volvo-740 */
+    "e26de028": "A large Volvo made entirely of right angles. The estate, with its nearly vertical tailgate, swallows everything. The 760 is the luxury version. Figures: 740 GLE from 1984.",
+    /* volvo-850 */
+    "7454f97e": "The large Volvo that moved to front-wheel drive, with a transverse five-cylinder. In 1994 Volvo entered the estate in the British touring car championship. The R has its own page. Figures: 2.5 20-valve.",
+    /* volvo-940 */
+    "6d33c875": "The last big square Volvo. The six-cylinder 960 became the S90 and V90 at the end of its career: they are also the last rear-wheel-drive Volvos. Figures: 940 2.3 Turbo.",
+    /* volvo-s80 */
+    "96c7db57": "The large saloon with strong shoulders, whose style shaped every later Volvo. The 2016 S90 replaced it. Figures: D5 from 2001.",
+    /* saab-96 */
+    "e82b4b8d": "A teardrop body from an aircraft maker. With a small two-stroke engine, Erik Carlsson won Monte Carlo in 1962 and 1963. The Ford V4 arrived in 1967. Figures: 96 V4.",
+    /* saab-99 */
+    "e34bd403": "The 99 Turbo brought turbocharging to everyday cars. The ignition key sits between the seats, a habit of the brand. The 900 came from it. Figures: 99 Turbo from 1978.",
+    /* saab-9000 */
+    "ef433192": "A large hatchback saloon, designed with Fiat, Lancia and Alfa Romeo: the Croma, the Thema and the 164 are its cousins. Figures: Turbo 16 from 1985.",
+    /* saab-9-5 */
+    "03a294ad": "The large Saab, as a saloon and an estate. It offered ventilated front seats from 1997. The second one, from 2010, arrived just before the bankruptcy. Figures: 2.0t from 1998.",
+    /* skoda-120 */
+    "3a9ddcbd": "The last family of rear-engined Škodas. The 130 RS, a racing coupé from the same line, shone in rallying. The Rapid is the road-going coupé. Figures: 120 L from 1976.",
+    /* skoda-favorit */
+    "81e139a3": "The first series-built front-wheel-drive Škoda, designed by Bertone. It is what convinced Volkswagen to buy the brand. Figures: 136 L from 1989.",
+    /* skoda-felicia */
+    "f31693cb": "A Favorit thoroughly reworked with Volkswagen. There is a bright yellow Fun pickup with two extra seats in the load bed. The Fabia replaced it. Figures: 1.3 from 1995.",
+    /* lada-samara */
+    "5a3c0667": "The first front-wheel-drive Lada, developed with help from Porsche. In France it was one of the cheapest new cars on sale. Figures: 1300 from 1984.",
+    /* wartburg-353 */
+    "18edbead": "East Germany's other car, bigger than the Trabant. Its three-cylinder two-stroke smokes blue and sounds like a moped. It comes from Eisenach. Figures: 50 PS 353.",
+    /* fiat-tipo-2015 */
+    "09bd6ea8": "The name of the 1988 Tipo returns on a simple, affordable car built in Turkey. It comes as a saloon, a five-door, an estate and a raised Cross version. Figures: 1.4 with 95 PS.",
+    /* fiat-600e */
+    "8e6966dc": "The little Fiat of the 1950s becomes a city SUV, a twin of the Jeep Avenger and built alongside it in Poland. It also comes as a hybrid. The original 600 has its own page. Figures: electric 600e.",
+    /* fiat-topolino-2023 */
+    "690fb08d": "A Citroën Ami dressed for the beach. The Dolcevita version has no doors, just a rope. It needs no full driving licence and takes the nickname of the 1936 Fiat 500. Figures: Topolino from 2023.",
+    /* fiat-freemont */
+    "a2cb53de": "A Dodge Journey rebadged as a Fiat after the Chrysler takeover, and built in Mexico. Big, with seven seats, it replaced both the Ulysse and the Croma at once. Figures: 2.0 diesel with 170 PS.",
+    /* jaguar-i-pace */
+    "97001ce7": "The first electric Jaguar, voted European and then World Car of the Year in 2019. It was assembled in Austria, in the same factory as the G-Class. Figures: EV400.",
+    /* mercedes-glk */
+    "297d129e": "A mid-size SUV with straight edges, like a small G-Class. In 2015 the much rounder GLC took its place. Figures: 220 CDI with four-wheel drive.",
+    /* mercedes-classe-r */
+    "9a4dc654": "Not an estate, not a people carrier, not an SUV: six proper armchairs in three rows in a car five metres long. Nobody knew where to put it, and it sold slowly. Figures: R 320 CDI from 2006.",
+    /* mercedes-gl */
+    "ddfb8c0f": "The seven-seat big brother of the M-Class, designed for the United States and built in Alabama. Since 2015 it has been called GLS. Figures: GL 320 CDI from 2006.",
+    /* mercedes-classe-x */
+    "d3f373bc": "A Nissan Navara restyled by Mercedes and built alongside it in Spain. Too expensive for a pickup, it lasted only three years: spotting one is getting rare. Figures: X 250 d.",
+    /* mercedes-cle */
+    "28c67053": "One model to replace four cars: the coupés and convertibles of the C-Class and E-Class. Figures: 220 d coupé.",
+    /* mercedes-cl */
+    "f5c1c53b": "The big coupé based on the S-Class. With the windows down there is no pillar between front and rear. Since 2014 it has been called S-Class Coupé. Figures: CL 500 from 2006.",
+    /* mercedes-classe-t */
+    "9d21e04a": "A better-finished Citan for families. It is assembled in Maubeuge, in northern France, on the same line as the Renault Kangoo. Figures: T 180 d.",
+    /* smart-1 */
+    "3260aae0": "No more tiny two-seater: Smart now belongs to Mercedes and China's Geely, and builds electric SUVs in China. This is the first one. Figures: Premium version.",
+    /* smart-3 */
+    "2921aea6": "The same base as Smart's first electric SUV, with a coupé roof and a few more centimetres. Figures: Premium version.",
+    /* smart-5 */
+    "9032e318": "The biggest Smart ever: a boxy SUV almost five metres long, nearly double the first ForTwo. Figures: two-wheel-drive Pro+ version.",
+    /* byd-sealion-7 */
+    "b5b9c0e7": "An electric SUV coupé, the raised version of the Seal saloon. BYD started out making phone batteries before it built cars. Figures: two-wheel-drive Comfort version.",
+    /* leapmotor-c10 */
+    "84b6e8ec": "A large Chinese SUV sold in Europe by Stellantis, the group behind Peugeot and Citroën. One version adds a petrol engine that only recharges the battery. Figures: electric C10.",
+    /* leapmotor-b10 */
+    "aa0c589e": "The little brother of the C10, unveiled at the 2024 Paris Motor Show. A compact electric SUV with a panoramic roof, sold through Stellantis dealers. Figures: ProMax version.",
+    /* xpeng-g6 */
+    "bfaefeaa": "A Chinese electric SUV coupé, a direct rival to the Tesla Model Y. Its 800-volt system allows very fast charging. Figures: long range with two-wheel drive.",
+    /* lynk-co-01 */
+    "9761a337": "A sister brand of Volvo, born in Gothenburg and built in China, on the base of the XC40. In Europe it started out rented by the month, like a subscription. Figures: plug-in hybrid, combined power and torque.",
+    /* polestar-3 */
+    "8a39d222": "Polestar's big SUV, a cousin of the Volvo EX90. Look for the wing on its nose, which lets air flow over the bonnet. Figures: long range with two motors.",
+    /* polestar-4 */
+    "6d1c2e57": "It has no rear window: a camera on the roof sends the picture to the mirror. A sure way to recognise it from behind. Figures: long range with one motor.",
+    /* omoda-5 */
+    "da608b4c": "A compact SUV from the Chery group, China's top car exporter for more than twenty years. It also comes in electric form. Figures: 1.6 petrol.",
+    /* jaecoo-7 */
+    "bf4974b6": "Chery's other brand in Europe, on the adventure side. Its grille with vertical bars and its hidden door handles bring Range Rovers to mind, for far less money. Figures: plug-in hybrid, combined power and torque.",
+    /* mg5-ev */
+    "2d887580": "A sensibly priced electric family estate, at a time when there was hardly any other. Many of them work as taxis. Figures: large battery, from 2022.",
+    /* mg-marvel-r */
+    "93744b67": "MG's big electric SUV, better finished and dearer than the others. It sold slowly and stays a rare sight. A Performance version has three motors. Figures: two-wheel-drive version.",
+    /* mg-s5 */
+    "a8e30f93": "The replacement for the electric ZS, on the base of the MG4: motor at the back and a very flat battery. Figures: 64 kWh battery.",
+    /* kia-ev4 */
+    "8c245679": "An electric five-door hatchback, or a striking saloon with two small roof spoilers. The five-door is the first electric Kia built in Europe, in Slovakia. Figures: five-door, large battery.",
+    /* kia-ev5 */
+    "342b72c5": "An electric SUV shaped like a cube, the size of a Sportage. Sold first in China, it only reached Europe two years later. Figures: large battery, two-wheel drive.",
+    /* hyundai-ioniq */
+    "825845ed": "The first car offered as a hybrid, a plug-in hybrid or an electric car. Its name became that of a family: Ioniq 5, Ioniq 6 and Ioniq 9. Figures: hybrid from 2016, combined power and torque.",
+    /* hyundai-ioniq-9 */
+    "a249b350": "A large electric SUV with three rows of seats, a cousin of the Kia EV9. As an option, the middle seats swivel to face the ones at the back. Figures: long range with two-wheel drive.",
+    /* hyundai-nexo */
+    "772f2359": "It runs on hydrogen: a fuel cell makes electricity on board, and only water comes out. Filling up takes a few minutes, provided you can find a station. Figures: Nexo from 2018.",
+    /* toyota-mirai */
+    "303a0d12": "Its name means future in Japanese. It runs on hydrogen and emits nothing but water. In Paris, you mostly see it as a taxi. Figures: second generation.",
+    /* nissan-townstar */
+    "20fab11a": "A Renault Kangoo in another suit, assembled with it in Maubeuge, in northern France. It replaces the NV200 and also comes in electric form. Figures: 1.3 petrol, with windows.",
+    /* honda-zr-v */
+    "e97b09f4": "A hybrid SUV slotted between the HR-V and the CR-V, on the base of the Civic. In town, the electric motor nearly always turns the wheels. Figures: ZR-V e:HEV, torque of the electric motor.",
+    /* mazda-cx-80 */
+    "27b48022": "A CX-60 stretched to fit three rows of seats, the largest Mazda in Europe. Its six-cylinder diesel is a rarity among new cars. Figures: 3.3 diesel.",
+    /* lexus-lbx */
+    "24659a4a": "The smallest Lexus, on the base of the Toyota Yaris Cross. In Japan, a Morizo RR version gets the engine of the GR Yaris. No combined torque published. Figures: LBX hybrid.",
+    /* lexus-rz */
+    "05f644a1": "The first Lexus designed as an electric car from the start, a cousin of the Toyota bZ4X. One version swaps the wheel for an aircraft-style yoke with no mechanical link to the road wheels. Figures: RZ 450e.",
+    /* mitsubishi-eclipse-cross */
+    "abfb1996": "It takes the name of the 1990s Eclipse coupé, but it is an SUV. In Europe it is mostly a plug-in hybrid, with one electric motor per axle. Figures: PHEV from 2021.",
+    /* volvo-ex90 */
+    "141e5b23": "The electric heir to the XC90, with seven seats. On the first ones, a bump above the windscreen hides a laser that watches the road. Figures: two motors, 408 PS.",
+    /* ds-n8 */
+    "656c1052": "A large electric car between a saloon and a coupé, built in Melfi, Italy. Its slippery shape lets it claim 750 km of range. Figures: large battery, two-wheel drive.",
+    /* alpine-a390 */
+    "736e8acb": "A sporty family car with three electric motors: one at the front and one for each rear wheel, which helps it turn like a much lighter car. It is built in Dieppe. Figures: GT version.",
+    /* genesis-gv70 */
+    "6167110c": "The mid-size SUV from Genesis, Hyundai's luxury brand. Its headlights made of two thin lines, repeated at the back, are the signature of the whole range. Figures: 2.5 petrol.",
+    /* mini-aceman */
+    "cd74a213": "An electric-only MINI, slotted between the Cooper and the Countryman. It replaces the Clubman and comes from a Chinese factory. Figures: Aceman E.",
+    /* opel-rocks-e */
+    "27881d89": "The Citroën Ami in German form. There, it can be driven from the age of fifteen. It is now called Rocks Electric. Figures: quadricycle limited to 45 km/h.",
+    /* renault-express-2021 */
+    "5e55cd0b": "Renault takes the name of its 1985 van for a small, simple one, built in Tangier, Morocco. It descends from the Dacia Dokker. Figures: Blue dCi 95.",
+    /* ineos-grenadier */
+    "589ac4db": "A British billionaire, sad to see the old Defender go, created his own 4x4. It is named after the London pub where the idea was born, and it is built in Moselle, France, with BMW engines. Figures: 3.0 diesel.",
+    /* isuzu-d-max */
+    "7fed4b4b": "A Japanese pickup built in Thailand, mostly chosen by building sites and farmers. The current Mazda BT-50 is its twin. Figures: double cab from 2020.",
+    /* aixam-city */
+    "e192d678": "The most common licence-free car in France, built in Aix-les-Bains. Plastic body, garden tractor engine and 45 km/h at most. Figures: City diesel.",
+    /* kia-optima */
+    "f1c9804d": "Kia's big saloon, designed under Peter Schreyer, one of the authors of the Audi TT. Before it, the model was called Magentis in Europe. Figures: 1.7 diesel from 2016.",
+    /* kia-carnival */
+    "c498fa26": "A very large people carrier, called Sedona in the United Kingdom and the United States. Kia no longer sells it in France, but it lives on elsewhere with the looks of an SUV. Figures: 2.9 diesel from 2006.",
+    /* kia-cerato */
+    "9cc5507c": "Kia's compact car just before the Ceed, which quickly made Europe forget it. Elsewhere the name went on for years, sometimes as the Forte. Figures: 1.6 diesel from 2006.",
+    /* kia-pride */
+    "a529eece": "One of the first Kias sold in France: a Mazda 121 built in Korea, which Ford also sold as the Festiva. Iran went on building it for more than twenty extra years. Figures: 1.3 from 1995.",
+    /* hyundai-coupe */
+    "c7060ab9": "A small Korean coupé, called Tiburon in the United States, from the Spanish word for shark. The second generation also came with a V6. Figures: 2.0 from 2002.",
+    /* hyundai-accent */
+    "6c44eeca": "It took over from the Pony in the mid-1990s, then made way for the i20 in Europe. Elsewhere the name lives on as a saloon. Figures: five-door 1.5 diesel from 2002.",
+    /* hyundai-atos */
+    "42abf446": "A tiny car with a tall roof, where you sit as you would in a people carrier. In India it is called Santro, and it is the car that launched Hyundai there. Figures: 1.0 from 1998.",
+    /* hyundai-matrix */
+    "f61413b6": "A small people carrier designed by Pininfarina, the stylist of Ferraris. Look for the step in the line of its front windows. Figures: 1.5 diesel from 2001.",
+    /* hyundai-veloster */
+    "c53284a6": "A coupé with three uneven doors: just one on the driver's side, two on the passenger's. The next generation never came to Europe. Figures: 1.6 turbo.",
+    /* hyundai-trajet */
+    "8a75737e": "A large seven-seat people carrier, much cheaper than its rivals, so very popular with big families and taxi drivers. Figures: 2.0 diesel from 2001.",
+    /* hyundai-terracan */
+    "d3cb70fd": "A proper 4x4 with a separate chassis and low-range gears for rough tracks. Often seen towing a trailer or a horsebox. Figures: 2.9 diesel from 2001.",
+    /* hyundai-sonata */
+    "b7178c7d": "Hyundai's big saloon, sold by the million in Korea and the United States but rare in France, where the i40 replaced it. In Seoul, every other taxi seems to be one. Figures: 2.0 diesel from 2006.",
+    /* toyota-starlet */
+    "6e7e6248": "Toyota's small car before the Yaris, known for never breaking down. The turbo versions kept for Japan, the GT and the Glanza, have become collectors' cars. Figures: 1.3 from 1990.",
+    /* toyota-previa */
+    "647fb4c0": "An egg-shaped people carrier with its engine lying under the front seats: to change the spark plugs, you lift a seat. The second Previa has its engine at the front, like everyone else. Figures: 2.4 from 1990.",
+    /* toyota-carina */
+    "5850947b": "Toyota's sensible saloon before the Avensis. The Carina E was the first Toyota built in the United Kingdom: the E stands for Europe. Figures: Carina E 1.6 from 1992.",
+    /* toyota-paseo */
+    "f1ac68cf": "A small coupé hiding a Tercel, Toyota's sensible saloon. Its name means stroll in Spanish, and that is exactly what it does best. Figures: 1.5 from 1996.",
+    /* toyota-fj-cruiser */
+    "e09d65b0": "A retro 4x4 inspired by the Land Cruiser of the 1960s, with a white roof and three windscreen wipers. It was never sold in Europe: the ones you see are imports. Figures: manual 4x4 from 2007.",
+    /* toyota-hiace */
+    "b7054a0c": "One of the most common vans in the world, above all in Africa and Asia, where it works as a shared taxi. In Europe, the Proace has taken its place. Figures: long 2.5 diesel.",
+    /* toyota-urban-cruiser */
+    "8fc1a33a": "A small SUV that came too early and cost too much, just before everyone wanted one. The name has since returned on an electric twin of the Suzuki e Vitara. Figures: 1.33 from 2009.",
+    /* nissan-terrano */
+    "903fd555": "A 4x4 built in Barcelona, also sold by Ford as the Maverick. A very common sight in the country and the mountains in the 1990s. Figures: three-door Terrano II 2.7 diesel from 1996.",
+    /* nissan-pathfinder */
+    "8f41ee98": "A large seven-seat 4x4 based on the Navara pickup, with a proper chassis. The later, tamer generations are not sold in France. Figures: 2.5 diesel from 2005.",
+    /* nissan-murano */
+    "5de4dc0b": "A large SUV with spaceship looks, named after the glassmakers' island in Venice. Its V6 belongs to the same family as that of the 350Z. Figures: 3.5 V6 sold in Europe.",
+    /* nissan-pixo */
+    "6a2595b0": "The twin of the Suzuki Alto, built alongside it in India. It was one of the cheapest new cars in France. Figures: 1.0 from 2009.",
+    /* nissan-sunny */
+    "e3cc5215": "The no-drama Japanese compact of the 1980s and 1990s, replaced by the Almera. The far wilder four-wheel-drive GTI-R has its own page. Figures: 1.6 SLX from 1991.",
+    /* nissan-bluebird */
+    "b881925a": "The first car to leave Nissan's English factory in Sunderland, in 1986. The Primera replaced it four years later. Figures: 1.8 LX from 1986.",
+    /* nissan-100nx */
+    "2dce2e50": "A small, very round coupé based on the Sunny. On many, two roof panels lift out and stow in the boot, almost like a convertible. Figures: 1.6 from 1991.",
+    /* nissan-serena */
+    "f5c137be": "A tall, narrow people carrier with its engine under the front seats and the rear-wheel drive of a van. Europe has forgotten it, but Japan still buys it. Figures: 2.0 from 1992.",
+    /* honda-cr-z */
+    "139798b7": "A hybrid coupé with a manual gearbox, a mix we will probably never see again. Its split rear window recalls the CR-X of the 1980s. Figures: 2010, combined power and torque.",
+    /* honda-insight */
+    "aeb97291": "The first hybrid sold in the United States, a few months before the Prius. Two seats, an aluminium body and covered rear wheels to slip through the air. Figures: first generation, from 1999.",
+    /* honda-fr-v */
+    "47048d76": "Six seats in two rows: three at the front, three at the back, as in the Fiat Multipla. The middle one slides back so nobody bumps shoulders. Figures: 2.2 diesel from 2005.",
+    /* honda-crx-del-sol */
+    "69deb42d": "A coupé whose hard roof lifts off and stows in the boot. On some, an electric mechanism does it all by itself. Del sol means of the sun in Spanish. Figures: 1.6 VTi from 1992.",
+    /* honda-s800 */
+    "ba8bf376": "A tiny sports car whose engine spins to more than 8,000 rpm, like a motorbike: Honda's speciality. It was one of the brand's first cars sold in France. Figures: coupé from 1966.",
+    /* mazda-323 */
+    "38340a78": "Mazda's compact before the Mazda3. The 323 F of 1989 has pop-up headlights on a five-door, a real oddity. Figures: 323 F 1.6 from 1989.",
+    /* mazda-626 */
+    "fc155305": "Mazda's big saloon before the Mazda6. The coupé of the family is called MX-6, and the Ford Probe rides on the same base. Figures: 2.0 from 1992.",
+    /* mazda-mx-3 */
+    "5f161f1b": "A small coupé with one of the smallest V6 engines ever sold. It revs high with the sound of a much bigger car. Figures: 1.8 V6 from 1991.",
+    /* mazda-mx-6 */
+    "aba07fd1": "Mazda's big coupé, on the base of the 626 and a cousin of the Ford Probe. Some have four-wheel steering: the rear wheels turn too. Figures: 2.5 V6 from 1992.",
+    /* mazda-121 */
+    "05fedf88": "A small saloon as round as a bubble, sometimes with a large canvas roof. The next one is just a renamed Ford Fiesta. Figures: 1.3 from 1991.",
+    /* mazda-xedos-6 */
+    "b0c212cc": "Mazda's attempt at luxury, aimed at the BMW 3 Series: a small V6, a very pure shape and paint polished like a piano. Figures: 2.0 V6 from 1992.",
+    /* mazda-premacy */
+    "3b7deeff": "A compact seven-seat people carrier, a rival to the Scénic and the Zafira. The Mazda5 with sliding doors replaced it in 2005. Figures: 2.0 diesel from 1999.",
+    /* mazda-5 */
+    "f58e525a": "A people carrier with two sliding doors, ideal in tight car parks. A middle seat unfolds like origami to go from six to seven places. Figures: 2.0 diesel from 2005.",
+    /* mazda-cx-7 */
+    "0fd37cd7": "An SUV with the turbo engine of the Mazda3 MPS. In Europe it long came only with this very thirsty engine, and the diesel arrived too late. Figures: 2.3 turbo from 2007.",
+    /* subaru-xv */
+    "b8ccf049": "A raised Impreza, always with four-wheel drive. Its flat diesel engine is the only one of its kind in a production car. It is now called Crosstrek. Figures: 2.0 diesel from 2012.",
+    /* subaru-outback */
+    "5f55e883": "A raised Legacy estate protected by raw plastic. The idea was new, and Volvo and Audi soon followed. Crocodile Dundee presented it on American television. Figures: 2.5 from 2021.",
+    /* subaru-levorg */
+    "61295bc4": "A sporty estate with the bonnet scoop of the WRX. Its name blends Legacy, revolution and touring. Figures: 1.6 GT from 2015.",
+    /* suzuki-samurai */
+    "000f26b7": "A small 4x4 weighing under a tonne that goes anywhere, the ancestor of today's Jimny. Many of those sold in Europe were built in Spain by Santana. Figures: high-roof 1.3 from 1988.",
+    /* suzuki-sx4 */
+    "68ca7803": "A small raised car born with Fiat, which sold it as the Sedici. That is sixteen in Italian: four times four, for its four-wheel drive. Figures: four-wheel-drive 1.6.",
+    /* suzuki-baleno */
+    "af518600": "Baleno means flash of lightning in Italian. The name was first used on a 1990s compact, then on this large, very light city car built in India. Figures: 1.2 from 2016.",
+    /* suzuki-wagon-r */
+    "4c778d16": "A small box on wheels, tall and narrow, also sold as the Opel Agila. In Japan, the original Wagon R is one of the most popular cars in the country. Figures: 1.3 from 2000.",
+    /* lexus-ct */
+    "ddf5b2cd": "A Prius in Lexus clothes: the first luxury hybrid hatchback. The UX has taken its place. No combined torque published. Figures: CT 200h from 2011.",
+    /* lexus-gs */
+    "5c678192": "Japan's rival to the BMW 5 Series, with rear-wheel drive. The first one was designed with Giugiaro. The front-wheel-drive ES replaced it in Europe. No combined torque published. Figures: GS 300h.",
+    /* lexus-es */
+    "d80c030b": "A large saloon known for its silence. Sold in the United States since 1989, it only reached Europe in 2019. Cameras can replace its door mirrors. No combined torque published. Figures: ES 300h.",
+    /* mitsubishi-lancer */
+    "8e06e6ea": "The quiet saloon that gave birth to the Lancer Evolution, which has its own page. Its 1.8 was the first car diesel with variable valve timing. Figures: 1.8 diesel from 2011.",
+    /* mitsubishi-carisma */
+    "e45f2533": "A saloon built in the Netherlands in the same factory as the Volvo S40 and V40. Its 1.8 is one of the very first direct-injection petrol engines. Figures: 1.8 GDI from 1997.",
+    /* mitsubishi-galant */
+    "46d2ab05": "Mitsubishi's shark-nosed saloon. The VR-4, with its turbo V6 or its rally four-cylinder, has its own page. Figures: 2.0 from 1997.",
+    /* mitsubishi-space-wagon */
+    "4e656d07": "One of the very first people carriers, a year before the Renault Espace. In Japan it is called Chariot. Figures: 2.0 from 1992.",
+    /* mitsubishi-grandis */
+    "6440125e": "A seven-seat people carrier with a wave-like profile, the successor to the Space Wagon. Its diesel comes from Volkswagen. The name has since returned on an SUV built with Renault. Figures: 2.0 diesel from 2005.",
+    /* mitsubishi-i-miev */
+    "bdc53da3": "One of the first modern electric cars in series production, from 2009. Tall, narrow and very round, it has two French twins: the Peugeot iOn and the Citroën C-Zero. Figures: i-MiEV from 2009.",
+    /* peugeot-ion */
+    "45a7c213": "A Mitsubishi i-MiEV sold by Peugeot and built in Japan. Many served in town halls and company fleets. The motor is at the back. Figures: iOn from 2010.",
+    /* citroen-c-zero */
+    "ca42025c": "The twin of the Peugeot iOn and the Mitsubishi i-MiEV. Zero petrol, zero noise, and a name chosen for it. The motor is at the back. Figures: C-Zero from 2010.",
+    /* infiniti-q30 */
+    "d5a17d02": "A Mercedes A-Class dressed by Infiniti, Nissan's luxury brand, and built in England. Infiniti left Europe soon after. Figures: 1.5 diesel.",
+    /* infiniti-q50 */
+    "1fc68799": "The first production car whose steering wheel can command the wheels with no mechanical link, by computer. In Japan it is the Nissan Skyline. Figures: 2.2 diesel, a Mercedes engine.",
+    /* infiniti-qx70 */
+    "7bc085ac": "An SUV with a very long bonnet, almost a coupé on stilts. The driver Sebastian Vettel lent his name to a limited edition. The FX became the QX70 in 2013. Figures: FX30d.",
+    /* daihatsu-sirion */
+    "233564f4": "A small, well-built car, often bought and then kept for ages. Subaru also sold it in Europe as the Justy. Figures: 1.3 from 2005.",
+    /* daihatsu-terios */
+    "2467d50e": "A tiny 4x4, narrower than a Twingo, with permanent four-wheel drive. The second, wider one was also sold by Toyota elsewhere. Figures: 1.3 from 1997.",
+    /* daihatsu-cuore */
+    "9a491b80": "Cuore means heart in Italian. In Japan it is called Mira, and it is a kei car. One of the last new cars to weigh less than 800 kg. Figures: 1.0 from 2003.",
+    /* daewoo-lanos */
+    "12a0bcb2": "Designed by Giugiaro to replace the Nexia, an old Opel Kadett. It went on being built in Ukraine long after Daewoo disappeared. Figures: 1.5 from 1997.",
+    /* daewoo-nubira */
+    "0d75eeb7": "A compact sold with plenty of equipment for the price of a smaller car. Its name means go everywhere in Korean. Figures: 1.6 from 1997.",
+    /* daewoo-lacetti */
+    "dedbc94f": "Sold as a Daewoo, then as a Chevrolet. From 2006 to 2010 it was the reasonably priced car on Top Gear, used for the guests' timed laps. Figures: 1.6 from 2004.",
+    /* ssangyong-korando */
+    "badb063f": "Its name comes from the phrase Korea can do. The very first one was a Jeep built under licence. The brand is now called KGM. Figures: 2.0 diesel from 2011.",
+    /* ssangyong-tivoli */
+    "df5ad04c": "It is named after an Italian town famous for its gardens. And backwards, Tivoli reads I lov it, which is partly why the brand chose it. Figures: 1.6 diesel from 2015.",
+    /* ssangyong-rexton */
+    "0d335c69": "A large 4x4 designed by Giugiaro, with engines built under licence from Mercedes. Much liked for pulling heavy trailers. Figures: 2.7 diesel from 2004.",
+    /* citroen-c-crosser */
+    "101f052a": "Citroën's first SUV, a twin of the Peugeot 4007 and the Mitsubishi Outlander, all built together in Japan. The C5 Aircross took over much later. Figures: 2.2 diesel from 2007.",
+    /* citroen-e-mehari */
+    "bcb072a1": "An electric plastic convertible you can hose down, like the 1968 Méhari. It descends from a Bolloré car, with batteries that have to stay warm. Figures: E-Mehari from 2016.",
+    /* opel-antara */
+    "73cb167b": "Opel's SUV before the Grandland, built in Korea with its cousin, the Chevrolet Captiva. It never really got noticed. Figures: 2.0 diesel with four-wheel drive.",
+    /* opel-cascada */
+    "2969fc3d": "A proper four-seat convertible with a fabric roof, on the base of the Astra. Built in Poland, it was also sold in the United States by Buick. Figures: 1.6 turbo with 170 PS.",
+    /* opel-ampera */
+    "a01f2956": "The twin of the Chevrolet Volt: an electric motor drives it, and a small petrol engine steps in when the battery is empty. Car of the Year 2012. Figures: Ampera from 2012.",
+    /* opel-signum */
+    "ac42b3e9": "A Vectra with a shortened boot, to give the rear the space of a limousine. The back seats slide and recline. The idea was good, but the customers stayed away. Figures: 1.9 diesel from 2004.",
+    /* ford-edge */
+    "6d1823c5": "A large SUV built in Canada, much bigger than a Kuga. Europe only got the second generation, for a few years. Figures: 2.0 diesel from 2016.",
+    /* ford-streetka */
+    "351516bb": "A small two-seat roadster based on the Ka and assembled in Italy by Pininfarina. The singer Kylie Minogue introduced it to the public. Figures: 1.6 from 2003.",
+    /* ford-cougar */
+    "bf77de10": "A large, sharp-edged coupé on the base of the Mondeo, brought in to replace the Probe. In the United States it wears the Mercury badge. Figures: 2.5 V6 from 1998.",
+    /* ford-probe */
+    "e42cbe6d": "A coupé with pop-up headlights born with Mazda. Ford wanted it to be the new Mustang; fans protested so much that it had to find another name. Figures: 24V from 1993.",
+    /* lancia-thema */
+    "53c59642": "Italy's big saloon of the 1980s, a cousin of the Saab 9000, the Fiat Croma and the Alfa 164. The Ferrari-engined 8.32 has its own page. In 2011 the name returned on a Chrysler. Figures: i.e. Turbo from 1984.",
+    /* lancia-kappa */
+    "dcc25772": "The Thema's replacement carries the name of a Greek letter, like the first Lancias. It came as a saloon, an estate and a shortened coupé, the most sought after. Figures: 2.4 diesel from 1998.",
+    /* lancia-thesis */
+    "78affddb": "The last big Lancia, with a face drawn from the cars of the 1950s. Italian ministers took to it; the public hardly did. Figures: 2.4 diesel from 2002.",
+    /* lancia-lybra */
+    "995172d0": "A round-eyed saloon and estate, on the base of the Alfa Romeo 156. Inside, the leather and wood aim for comfort rather than sport. Figures: 1.9 diesel from 1999.",
+    /* lancia-dedra */
+    "4d4a1cef": "The Fiat Tempra in evening dress. A rare Integrale version gets the running gear of the four-wheel-drive Delta. Figures: 1.8 from 1989.",
+    /* lancia-gamma */
+    "880b7d23": "The coupé drawn by Pininfarina is one of the finest-looking cars of its time. Its fragile flat engine ruined its reputation. Figures: Coupé 2500 from 1976.",
+    /* lancia-musa */
+    "683d5b3f": "A Fiat Idea dressed by a tailor: chrome, fine fabrics and two-tone paint. Small outside, tall inside. Figures: 1.3 diesel from 2006.",
+    /* lancia-phedra */
+    "09a0e95b": "The smartest of the four twins built near Valenciennes, with the Peugeot 807, the Citroën C8 and the Fiat Ulysse. It replaced the Zeta. Figures: 2.2 diesel from 2002.",
+    /* seat-cordoba */
+    "fa936b73": "An Ibiza with a boot, also sold as a coupé and an estate. A four-wheel-drive version competed in the World Rally Championship in the late 1990s. Figures: 1.9 TDI from 1996.",
+    /* seat-exeo */
+    "480a418f": "An Audi A4 from the previous generation, with a SEAT nose and lights. The machines were moved from Germany to Spain to build it. Figures: 2.0 TDI with 143 PS.",
+    /* seat-arosa */
+    "3db9e769": "The twin sister of the Volkswagen Lupo, launched a year before it. It is named after a seaside town in Galicia. Figures: 1.0 from 1999.",
+    /* seat-marbella */
+    "9a536065": "A Fiat Panda built in Spain. When SEAT and Fiat parted ways, the Spanish one kept the shape and changed its name. Figures: 0.9 from 1988.",
+    /* volvo-440 */
+    "a9d6c345": "A Volvo built in the Netherlands with a Renault engine. The 440 has a hatchback, the 460 a boot. The small 480 coupé belongs to the same family. Figures: 440 with the 1.8, from 1991.",
+    /* fiat-131 */
+    "f0f66c79": "The boxy family car that replaced the 124. Mirafiori is the name of the giant Turin factory where it was born. The 131 Abarth, a world rally champion, has its own page. Figures: four-door 1300 from 1976.",
+    /* fiat-132 */
+    "35d3f279": "Fiat's big saloon of the 1970s, with a twin-cam engine from the coupés. In 1981 it got a new face and became the Argenta. Figures: GLS 1800 from 1974.",
+    /* fiat-130 */
+    "704052c8": "Fiat's attempt to take on Mercedes. The coupé, all straight lines, was designed at Pininfarina and became a model of elegance. Fiat built fewer than 5,000. Figures: Coupé 3200.",
+    /* fiat-125 */
+    "51271ce0": "A saloon with four square headlights, a novelty in 1967, and the engine of a sports car. Poland turned it into the Polski Fiat 125p, built until 1991. Figures: 125 Special from 1968.",
+    /* fiat-regata */
+    "663797a0": "The Ritmo with a boot, as a saloon and as the Weekend estate. Some already had a system that cut the engine at a standstill, called City-matic. Figures: 85 S from 1985.",
+    /* fiat-tempra */
+    "4c861ebc": "The Tipo with a boot. Its Weekend estate has a very wide tailgate and a sill almost at ground level, a proper removal van. Figures: 1.6 from 1990.",
+    /* fiat-brava */
+    "74f43d2c": "The five-door Bravo, with a different tail and three slim lights on each side. The two were voted Car of the Year 1996 together. Figures: 1.6 from 1995.",
+    /* fiat-marea */
+    "e9beceb1": "The Brava with a boot, as a saloon and above all as the Weekend estate, long the choice of the Italian police. Figures: 1.9 diesel from 1999.",
+    /* autobianchi-a112-elegant */
+    "fbd62368": "Fiat used it to test the recipe of the modern small car before launching the 127. The Y10 replaced it. The Abarth version has its own page. Figures: Elite from 1980.",
+    /* autobianchi-bianchina */
+    "0fd760e7": "A Fiat 500 dressed as a tiny American car. It is the car of Fantozzi, the unlucky clerk of Italian cinema, and the one Audrey Hepburn drives in How to Steal a Million. Figures: first series, from 1958.",
+    /* rover-800 */
+    "ed4fe7f5": "A big British car designed with Honda, whose Legend shares its base and V6. Saloon, five-door or coupé, with plenty of leather and wood. Figures: 827 from 1988, with catalyst.",
+    /* mg-zr */
+    "ad453a16": "An angry Rover 25, with stiffer suspension and a spoiler. The ZS and ZT did the same to the Rover 45 and 75. Figures: ZR 160.",
+    /* dodge-journey */
+    "1cc327c2": "Between a people carrier and an SUV, with storage hidden even under the seats. In 2011 it carried on in Europe as the Fiat Freemont. Figures: 2.0 diesel from 2008.",
+    /* dodge-caliber */
+    "95eb3a6a": "A hatchback dressed as a 4x4, with speakers that swing out of the tailgate to play music outside. Its diesel comes from Volkswagen. Figures: 2.0 diesel from 2006.",
+    /* chevrolet-orlando */
+    "9cc12b4e": "A seven-seat people carrier with SUV edges, built in Korea. It vanished from here along with Chevrolet, which left Europe at the end of 2015. Figures: 2.0 diesel from 2011.",
+    /* chevrolet-trax */
+    "49634c84": "The Opel Mokka's brother under the Chevrolet badge. In Europe it lasted only two years, before the brand left. Figures: 1.4 turbo with four-wheel drive.",
+    /* oreca-07 */
+    "18161c08": "The queen of the LMP2 class: at Le Mans, nearly every car in that field is an Oreca. The Gibson engine is the same for everyone. It is built in Signes, next to the Paul Ricard circuit. Figures: 2017 version, restricted since.",
+    /* ligier-js-p320 */
+    "52609a9c": "A prototype from the LMP3 class, the first step towards the 24 Hours of Le Mans. The letters JS are the initials of Jo Schlesser, the driver friend Guy Ligier lost in 1968. Figures: 2020 LMP3 rules.",
+    /* audi-r8-lms */
+    "7c09df30": "The R8 for private teams, a winner at Spa, the Nürburgring and Bathurst. It keeps the road car's V10 and a good share of its parts. Power and weight are adjusted race by race. Figures: evo II version.",
+    /* bentley-continental-gt3 */
+    "8f443718": "A rolling lounge turned race car: the road Continental loses about a tonne. Huge on the grid, it still won the Bathurst 12 Hour in 2020. Power and weight are adjusted race by race. Figures: second version.",
+    /* alpine-a110-gt4 */
+    "10da2ac0": "The A110 for Grand Touring championships, prepared in Bourges by Signatech, the team that races Alpine at Le Mans. One step above the A110 Cup. Power and weight are adjusted race by race. Figures: 2018 version.",
+    /* ferrari-488-gt3 */
+    "0e76d07f": "One of the most successful racing Ferraris, sold to private teams and assembled in Padua by Michelotto. The 296 GT3 took over from it. Power and weight are adjusted race by race. Figures: 2020 Evo version.",
+    /* ginetta-g55 */
+    "9e4558a5": "A small British track car, built in Leeds, seen in GT4 championships and one-make cups. Engine in front, rear-wheel drive, nothing superfluous. Power and weight are adjusted race by race. Figures: GT4 version.",
+    /* renault-rs01 */
+    "718d9cc4": "The silhouette of a car from the future, for a championship reserved for Renault. Carbon shell built by Dallara, engine from the Nissan GT-R. The championship lasted only two seasons, but the car still races in clubs. Figures: 2015 version.",
+    /* norma-m20 */
+    "9bbea124": "An open sports-prototype built at the foot of the Pyrenees, the car to beat in hillclimbs and light prototype championships. Romain Dumas won Pikes Peak with a prepared version. Figures: 2-litre Honda engine.",
+    /* legends-car */
+    "9bcb11dc": "A five-eighths scale replica of an American coupé from the 1930s, with a motorcycle engine. All the cars are identical, so only the driver makes the difference. There is a French cup too. Figures: most powerful Yamaha engine.",
+    /* peugeot-208-rally4 */
+    "a66d157c": "The car of young rally drivers: front-wheel drive with a small three-cylinder engine, the one from the standard 208, pushed harder. Many of tomorrow's champions start in it. Figures: 2020 version.",
+    /* skoda-fabia-rally2 */
+    "5521be8c": "The car you meet at nearly every rally in Europe. Four-wheel drive, a price capped by the rules, and a huge record since the first Fabia of this kind, in 2015. Figures: RS Rally2 from 2022.",
+    /* citroen-c3-wrc */
+    "d0617604": "The last Citroën in the World Rally Championship. Sébastien Loeb came out of retirement to win with it in Spain in 2018. A year later the team stopped. Figures: 2017 rules.",
+    /* ford-fiesta-wrc */
+    "2a7bda91": "The car of a small English team, M-Sport, that beat the big manufacturers. Sébastien Ogier was world champion with it in 2017 and in 2018. Figures: 2017 rules.",
+    /* hyundai-i20-wrc */
+    "265fbf02": "The Hyundai of the Belgian Thierry Neuville, built in Germany. It gave the brand its first two manufacturers' world titles, in 2019 and in 2020. Figures: 2017 rules.",
+    /* toyota-yaris-wrc */
+    "d7cee991": "Toyota's return to rallying, prepared in Finland by the former champion Tommi Mäkinen. It was world champion in only its second season, and the GR Yaris road car was born of this adventure. Figures: 2017 rules.",
+    /* citroen-c4-wrc */
+    "e516c90b": "Four seasons, four world titles for Sébastien Loeb: the C4 took over from the Xsara without ever losing the drivers' championship. Figures: 2007 version.",
+    /* ford-focus-wrc */
+    "2400afef": "The Focus of Colin McRae and then of Marcus Grönholm. It gave Ford two manufacturers' world titles, in 2006 and in 2007, the first since the Escort of 1979. Figures: 2006 version.",
+    /* vw-polo-wrc */
+    "0053995f": "Four seasons and four world titles with Sébastien Ogier, then Volkswagen stopped everything at once, at the end of 2016. Rarely has a rally car been so dominant. Figures: 2013 version.",
+    /* peugeot-306-maxi */
+    "3d8366e4": "The most famous front-wheel-drive rally car. On tarmac it worried the four-wheel-drive cars, with Gilles Panizzi and François Delecour at the wheel. Swollen wings and a screaming engine. Figures: 1996 version.",
+    /* lancia-lc2 */
+    "6ca5a619": "The Italian rival of the Porsche 956, in Martini colours and with a Ferrari engine. Often the fastest in qualifying, rarely there at the end of the race. Figures: 3-litre engine.",
+    /* sauber-c9 */
+    "38b9986f": "The Swiss car that brought Mercedes back to victory at Le Mans, in 1989. Painted silver like its ancestors, it came close to 400 km/h on the Hunaudières straight. Figures: 1989 version.",
+    /* bmw-m-hybrid-v8 */
+    "fb3857dd": "BMW's return to the top class of the 24 Hours of Le Mans, twenty-five years after its 1999 win. Its engine descends from that of the M4 of the DTM, the German touring car championship, and its giant kidney grilles light up at night. Figures: 2023 version.",
+    /* lamborghini-sc63 */
+    "dbd61d86": "The first Lamborghini to race at Le Mans in the top class. Its V8 is the first engine designed by the brand's racing department. Only a few were made. Figures: 2024 version.",
+    /* lola-t70 */
+    "91559e6f": "A big American V8 in a gorgeous British body. John Surtees won the Can-Am with it in 1966. For the crashes in the film Le Mans, T70s were disguised as Porsches and Ferraris. Figures: 5-litre V8.",
+    /* chevron-b8 */
+    "c0444f0c": "A small racing coupé built in Bolton by Derek Bennett, a self-taught genius. Light and easy to drive, it remains a regular in historic racing. Figures: 2-litre BMW engine.",
+    /* porsche-906 */
+    "e6ecfcaf": "A racing Porsche in lightweight plastic, with gullwing doors. It won the Targa Florio straight away in 1966, and you could still register it for the road. Figures: 1966 version.",
+    /* porsche-910 */
+    "c03f58d9": "The 906 made a little lighter still, with single-nut wheels, as in Formula 1. In 1967 it gave Porsche the 1,000 kilometres of the Nürburgring and the Targa Florio. Figures: six-cylinder engine.",
+    /* porsche-908 */
+    "2b1be19c": "Porsche's car for twisty roads, when the 917 was too big. The driver sits so far forward that their feet are ahead of the axle. It won the Targa Florio in 1970. Figures: 908/03 from 1970.",
+    /* porsche-934 */
+    "3ad35d18": "The 911 Turbo turned into a race car, with its wheel-arch extensions screwed on for all to see. The rules set a minimum weight, so it kept its electric windows. Figures: 1976 version.",
+    /* audi-coupe-b3 */
+    "e81494bf": "The rounded coupé of the 1990s, on the base of the Audi 80. Its tailgate drops all the way to the bumper, and the Cabriolet was derived from it. The S2 is its fastest version. Figures: 2.3 five-cylinder.",
+    /* audi-s2 */
+    "26f168a3": "The direct descendant of the Audi quattro of rallying, with the same kind of turbo five-cylinder. It also came as an Avant estate, on which Porsche built the RS2, and as an ultra-rare saloon. Figures: coupé from 1990.",
+    /* audi-200 */
+    "2f038157": "The luxury Audi 100, often fitted with a turbo engine. In 1988 a 200 quattro won the American Trans-Am championship against the big V8s. The V8 and then the A8 took its place. Figures: 20-valve Turbo quattro.",
+    /* audi-allroad */
+    "4855a036": "A raised A6 estate with raw lower panels and an air suspension that changes the car's height. At Audi, every rugged estate comes from this one. Figures: 2.5 diesel from 2000.",
+    /* audi-90 */
+    "787bf44d": "A better-equipped Audi 80, with a five-cylinder engine under the bonnet and lights that meet across the tail. In the United States the name lasted longer. Figures: 2.3 five-cylinder.",
+    /* audi-a6-e-tron */
+    "12cbb418": "The electric A6, a cousin of the electric Porsche Macan. It comes as a Sportback and an Avant estate, with optional cameras in place of mirrors. The petrol A6 carries on alongside it. Figures: Sportback performance.",
+    /* audi-q8-e-tron */
+    "3c79b1cf": "Audi's first electric SUV, sold at first simply as the e-tron, with or without a sloping roof. It came from the Brussels plant, which closed in 2025. Figures: 55 quattro from 2023.",
+    /* mercedes-560-sec */
+    "8a4b755a": "The great coupé of the 1980s, with no pillar between the side windows. A small automatic arm hands the driver the seat belt. Tuners turned it into wide-bodied monsters. Figures: 560 SEC from 1986.",
+    /* mercedes-450-sel-69 */
+    "d1773fbc": "A discreet limousine with a huge V8 and hydropneumatic suspension, as at Citroën. It was from a 6.9 that Claude Lelouch filmed his flat-out dash across Paris, the short film Rendezvous. Figures: European version.",
+    /* mercedes-vaneo */
+    "dd976eb6": "A tall MPV derived from the first A-Class, with two sliding doors. Far more expensive than a Kangoo, it was gone after four years. Figures: 1.7 diesel.",
+    /* mercedes-clc */
+    "20b727cb": "The old C-Class coupé with a new face and a new name. It was assembled in Brazil. Not to be confused with the GLC, the SUV that came much later. Figures: 220 CDI from 2008.",
+    /* mercedes-eqv */
+    "d795d191": "The electric V-Class: a rolling lounge for seven or eight people, mostly used as a shuttle by hotels and airports. Figures: EQV 300 from 2020, long version.",
+    /* alfa-spider-939 */
+    "ea6d300d": "The Brera without a roof: a big two-seat convertible whose top hides under two humps. Beautiful and heavy, it sold little. Figures: 2.2 from 2006.",
+    /* alfa-90 */
+    "72b25ebd": "An angular saloon dressed by Bertone, with a briefcase that slots into the dashboard. It lived only three years, before the 164. Figures: V6 Quadrifoglio Oro.",
+    /* alfa-arna */
+    "6b564f24": "A Nissan body with Alfasud mechanicals. Unkind tongues say it should have been the other way round. Nissan sold it too, as the Cherry. Figures: 1.2 from 1983.",
+    /* mini-coupe */
+    "874e29b6": "A roof shaped like a backwards cap, set on the base of the MINI Convertible: two seats, nothing more. A small spoiler pops up by itself at 80 km/h. Figures: Cooper S.",
+    /* mini-roadster */
+    "d7f41c97": "The only modern MINI with neither a roof nor rear seats. The top folds by hand in a few seconds. Dropped after three years, along with the Coupé. Figures: Cooper S.",
+    /* vw-beetle-2011 */
+    "d21146c7": "The second modern Beetle, wider and lower than the New Beetle, and without its flower vase. The last one left the Mexican plant in 2019. Figures: 1.4 with 160 PS.",
+    /* vw-derby */
+    "2ad9095e": "The first Polo with a boot at the back, just as the Jetta is a Golf with one. Rust has left very few on the road. Figures: 1.1 from 1977.",
+    /* vw-k70 */
+    "f33d5d81": "The very first Volkswagen with a water-cooled front engine and front-wheel drive. It had in fact been designed by NSU, which Volkswagen had just swallowed. Figures: 1600 S.",
+    /* vw-411 */
+    "726717e9": "The largest of the rear-engined Volkswagens, and the first with four doors. The Germans joked about it: four doors, eleven years too late. Figures: 411 LE from 1969.",
+    /* vw-xl1 */
+    "76c7def3": "A laboratory sold to about two hundred customers: less than a litre per hundred kilometres, a carbon shell, scissor doors and hidden rear wheels. The two seats are staggered. Figures: combined power and torque.",
+    /* opel-gt-2007 */
+    "aeb10a19": "An American roadster, the Saturn Sky, wearing an Opel badge. It takes the name of the little GT of 1968, without its flip-over headlights. Figures: 2.0 turbo from 2007.",
+    /* opel-sintra */
+    "12e4bfbb": "A large MPV built in the United States and sold as an Opel. Very poorly rated in crash tests, it was gone after three years; the Zafira took over. Figures: 2.2 from 1997.",
+    /* opel-monterey */
+    "80558294": "The largest of Opel's off-roaders: in fact an Isuzu Trooper with another badge. The smaller Frontera sold far better. Figures: 3.1 diesel, long version.",
+    /* ford-puma-1997 */
+    "cd411a08": "A small coupé on the base of the Fiesta, with an engine developed with Yamaha. An advert put Steve McQueen at its wheel, in the streets of San Francisco. The 2019 SUV took the name. Figures: 1.7 from 1997.",
+    /* ford-maverick */
+    "48b598db": "A Nissan Terrano with a Ford oval, built in Barcelona. A second version, in 2001, came from America. Nothing to do with today's small pickup. Figures: 2.7 diesel from 1993.",
+    /* ford-windstar */
+    "0cfb38c8": "A giant American MPV, sold for a few years in Europe alongside the Galaxy. Seven seats, a V6, an automatic gearbox: everything is just as it is over there. Figures: V6 from 1995, European version.",
+    /* fiat-linea */
+    "bb0c2c85": "A Grande Punto with a boot, built in Turkey for southern and eastern countries. The 2015 Tipo replaced it. Figures: 1.4 turbo from 2008.",
+    /* fiat-idea */
+    "69db2c57": "A tall, square Punto with a sliding rear bench, a rival of the Renault Modus and the Opel Meriva. The Lancia Musa is its chic version. Figures: 1.3 diesel from 2004.",
+    /* fiat-sedici */
+    "b07ad23f": "The twin of the Suzuki SX4, built with it in Hungary. Its name means sixteen in Italian: four times four. It was the car of the Turin Winter Games. Figures: 1.9 diesel with four-wheel drive.",
+    /* fiat-palio */
+    "ea685f95": "Fiat's world car, born in Brazil and named after the horse race in Siena. In Europe people mostly saw the Palio Weekend estate, built in Poland. Figures: estate from 1998.",
+    /* fiat-talento */
+    "62d4bdca": "A Renault Trafic with a Fiat badge, born when the Scudo left the range. It stopped in 2020, and the Scudo came back. Figures: minibus with 125 PS.",
+    /* lancia-zeta */
+    "4dccacab": "The chic version of the Peugeot 806, Citroën Evasion and Fiat Ulysse, all built together near Valenciennes. The Phedra replaced it. Figures: 2.0 turbo from 1995.",
+    /* lancia-prisma */
+    "1b58fdb8": "The Delta with a boot, also drawn by Giugiaro. Sober and well finished, it mostly charmed the Italians. The Dedra followed it. Figures: 1600 from 1983.",
+    /* lancia-flavia */
+    "4530ac79": "The first Italian production car with front-wheel drive, with a flat engine. The coupé is by Pininfarina, the convertible by Vignale. In 2012 the name briefly returned on a Chrysler. Figures: coupé from 1963.",
+    /* cupra-ateca */
+    "3b41ba04": "The very first car sold under the Cupra brand, in 2018: a SEAT Ateca with a sports-car engine, four-wheel drive and copper-coloured wheels. Figures: 2.0 turbo from 2018.",
+    /* cupra-raval */
+    "fd427fa6": "Cupra's small electric car, built near Barcelona with the Volkswagen ID. Polo. It bears the name of one of the city's districts. Figures: VZ version, the most powerful.",
+    /* seat-malaga */
+    "1a4d1582": "The Ibiza with a boot, and the same engines developed by Porsche. In Greece its name sounded too much like an insult, so it became the Gredos there. Figures: 1.5 from 1985.",
+    /* seat-inca */
+    "9b9aa555": "A Volkswagen Caddy with the nose of a SEAT Ibiza, built alongside its twin near Barcelona. A simple van, with no turbo and hard to wear out. Figures: 1.9 diesel, windowed version.",
+    /* skoda-epiq */
+    "964044d4": "Škoda's smallest electric SUV, built in Spain, a cousin of the Cupra Raval and the Volkswagen ID. Polo. The face is new: a smooth black band in place of the grille. Figures: large battery.",
+    /* volvo-s70 */
+    "f7dbfc8f": "The 850 softened and renamed: S for the saloon, V for the estate. Rarer than the V70, it gave way to the S60. Figures: 2.5 five-cylinder from 1997.",
+    /* volvo-c40 */
+    "8aaeeecf": "The electric XC40 with a sloping roof, and the first Volvo sold only as an electric car. Since 2024 it has been called the EC40. Figures: twin-motor version from 2021.",
+    /* volvo-es90 */
+    "39ac672f": "Volvo's big electric car, halfway between a saloon and an SUV, on the same base as the EX90. It is built in China. Figures: single-motor version.",
+    /* renault-thalia */
+    "f1e4d43d": "A Clio with a boot, sold mostly in Eastern Europe, Turkey and North Africa. Depending on the country, it is called Thalia, Symbol or Clio Classic. Figures: 1.4 from 1999.",
+    /* dacia-solenza */
+    "5956d9de": "The last Dacia before the Logan, already with a Renault engine. It descends from the Nova, the first car Dacia had designed without a licence. Figures: 1.4 from 2003.",
+    /* smart-crossblade */
+    "5e69adf5": "A Smart with no roof, no windscreen and no doors: two steel bars swing down instead. The singer Robbie Williams had one of the first. Figures: the only version, from 2002.",
+    /* aixam-crossline */
+    "8094b6f1": "The licence-free car dressed up as an off-roader: roof bars, black bumpers and slightly bigger wheels, but still 45 km/h at most. Figures: recent diesel engine.",
+    /* ligier-myli */
+    "a57fcdfc": "A small licence-free electric car, plusher than the Citroën Ami, its direct rival. In France you can drive it from the age of fourteen. Figures: medium battery.",
+    /* bollore-bluecar */
+    "b14e6843": "The grey car of Autolib' subscribers, in Paris, from 2011 to 2018. Drawn by Pininfarina, with a battery that must stay warm, even when parked. Many were sold on second-hand. Figures: version sold with its battery.",
+    /* mia-electric */
+    "afec2551": "A small, square electric car with sliding doors, assembled in Cerizay, in western France. The driver sits alone in front, in the middle. The adventure ended in 2014. Figures: small battery.",
+    /* iveco-massif */
+    "dfc98584": "A rustic off-roader built in Spain by Santana, descended from licence-built Land Rovers and restyled by Giugiaro. Figures: five-door from 2008.",
+    /* bertone-freeclimber */
+    "f712a665": "A Daihatsu Rocky elegantly dressed by the coachbuilder Bertone, with BMW engines. An off-roader for going to the beach or skiing. Figures: 2.4 diesel.",
+    /* subaru-impreza */
+    "87b274c4": "The everyday Impreza: flat engine and four-wheel drive, without the wing or the gold wheels. The WRX and the STI, the rally ones, have their own pages. Figures: 2.0 from 2001.",
+    /* subaru-justy */
+    "f178d381": "A tiny car with four-wheel drive, engaged with a button on the gear lever. Mountain dwellers loved it. The later ones were Suzukis, then a Daihatsu. Figures: 1.2 from 1987.",
+    /* subaru-solterra */
+    "1aa7a802": "The first electric Subaru, a twin of the Toyota bZ4X and built with it. It keeps the family's four-wheel drive. Figures: 2022 version.",
+    /* suzuki-liana */
+    "1c535632": "A tall, sensible compact that became famous by chance: dozens of celebrities did a lap in it on the show Top Gear, where it played the reasonably priced car. Figures: 1.6 from 2001.",
+    /* suzuki-x-90 */
+    "5008e54f": "Two seats, a two-piece roof and the chassis of a Vitara: neither a coupé nor an off-roader. Red Bull turned some into promotional cars, with a giant can on their back. Figures: four-wheel-drive version.",
+    /* suzuki-swace */
+    "aff0946a": "A Toyota Corolla estate with a Suzuki badge: the two brands swap models. The nose changes, the rest is the same. Figures: hybrid from 2020.",
+    /* suzuki-across */
+    "ad272ef6": "A plug-in hybrid Toyota RAV4 with the nose and the name of a Suzuki. By far the most powerful of the road-going Suzukis. Figures: plug-in hybrid from 2020.",
+    /* suzuki-kizashi */
+    "2e1dc56a": "Suzuki's only big saloon, sold in tiny numbers in Europe. In Japan the police bought many of them for plain-clothes patrols. Figures: 2.4 from 2010.",
+    /* suzuki-e-vitara */
+    "57b9d05c": "The first electric Suzuki, built in India, with a sister at Toyota: the Urban Cruiser. All it shares with the Vitara is the name. Figures: large battery, two-wheel drive.",
+    /* honda-legend */
+    "c7d6f3c2": "The largest Honda, born from joint work with Rover. In 2021, in Japan, it was the first car in the world allowed to drive itself in traffic jams. Figures: 3.5 V6 from 1996.",
+    /* honda-concerto */
+    "d20720a1": "The Japanese twin of the Rover 200, built with it in England, at Longbridge. Smarter than the Civic of its day, and more forgotten too. Figures: sixteen-valve 1.6.",
+    /* honda-shuttle */
+    "a25da2d5": "An MPV almost as low as an estate, with proper hinged rear doors. The last row of seats disappears into the floor. Elsewhere it is called the Odyssey. Figures: 2.2 from 1995.",
+    /* honda-stream */
+    "c7f112f0": "A seven-seat MPV with the looks of a sports car, on the base of the Civic. In Europe, the FR-V with its three front seats took over. Figures: 2.0 from 2001.",
+    /* honda-logo */
+    "59512ca5": "A small city car, tall and sensible, that came late to Europe. The first Jazz made people forget it at once. Figures: 1.3 from 1999.",
+    /* honda-eny1 */
+    "adf552ce": "Honda's second electric model in Europe after the little e: an SUV the size of the HR-V, built in China, with a name that is hard to pronounce. Figures: 2023 version.",
+    /* honda-prelude-2025 */
+    "104a8f2b": "Twenty-four years after the previous one, a hybrid coupé with chassis parts from the Civic Type R. One function mimics gear changes, although there is no gearbox. Figures: electric motor, the one that drives the wheels.",
+    /* toyota-yaris-verso */
+    "7e8fd52f": "A Yaris stretched upwards, with the outline of a small van and a tailgate that opens sideways. Funny to look at, very handy to live with. Figures: 1.3 from 1999.",
+    /* toyota-avensis-verso */
+    "c5eb2745": "A large seven-seat family MPV, the successor to the Picnic. What it shares with the Avensis is mostly the name. Figures: 2.0 diesel from 2001.",
+    /* toyota-picnic */
+    "b6c3848d": "An MPV with six or seven seats, smaller than the Previa, launched in the same year as the Renault Scénic. Its name tells you the plan for Sunday. Figures: 2.0 from 1996.",
+    /* toyota-highlander */
+    "9a2a7a62": "A large seven-seat SUV, sold for twenty years in the United States before reaching Europe, only as a hybrid. In Australia it is called the Kluger. Figures: hybrid from 2021.",
+    /* toyota-4runner */
+    "b02b48eb": "At first, a Hilux with a roof and a rear bench. It has remained a true off-roader, much loved in the United States. Europe only got those of the 1990s. Figures: American 4.0 V6.",
+    /* toyota-tacoma */
+    "6d66ef00": "The Americans' Hilux: more comfortable, taller, and one of the pickups you see most over there. In Europe it only comes as an import. Figures: V6 from 2016, double cab.",
+    /* toyota-tundra */
+    "4ef2ad11": "A giant pickup built in Texas, up against the Fords and the Chevrolets. In 2012 one of them towed the space shuttle Endeavour through the streets of Los Angeles. Figures: V8 from 2014, large cab.",
+    /* nissan-maxima */
+    "3630ca96": "Nissan's big saloon. For years its V6 featured in the list of ten best engines of the American magazine Ward's. In Europe it gained two letters: QX. Figures: 3.0 V6 from 1995.",
+    /* nissan-tiida */
+    "19317ffc": "A very roomy compact, sold almost everywhere in the world, as the Versa in the United States. In Europe the Qashqai took all its customers. Figures: 1.6 from 2007.",
+    /* mazda-tribute */
+    "daa45c27": "The twin of the second Ford Maverick and the American Ford Escape, from the days when Ford owned a good share of Mazda. Figures: V6 from 2001.",
+    /* mazda-bt-50 */
+    "2932e9e8": "Mazda's pickup, a brother of the Ford Ranger for two generations. Since 2020 it has descended from the Isuzu D-Max. Figures: 2.5 diesel from 2006.",
+    /* mazda-6e */
+    "89df44b0": "A large electric saloon developed with China's Changan and built in Nanjing. A spoiler rises from the tailgate when the car picks up speed. Figures: standard version.",
+    /* mazda-demio */
+    "c3aea17d": "A small car as square as a shoebox, whose success in Japan helped Mazda out of a bad patch. The Mazda2 replaced it in Europe. Figures: 1.3 from 1998.",
+    /* lexus-sc-430 */
+    "5670d4d9": "A luxury coupé-convertible with an aluminium roof, whose designers had studied the boats of the French Riviera. A very smooth V8 and a boot that holds almost nothing. Figures: European version from 2001.",
+    /* lexus-ls */
+    "cf59ed15": "Lexus's big saloon after the original LS 400. The 460 was the first car in the world with an eight-speed automatic gearbox, and it could already park itself. Figures: LS 460 from 2006.",
+    /* lexus-lm */
+    "6f1f7617": "A high-luxury MPV with an immense grille. In the four-seat version, a partition with a giant screen separates the passengers from the driver. Figures: LM 350h from 2023.",
+    /* infiniti-g37 */
+    "a03ef19a": "A coupé, a convertible and a saloon with a big V6, cousins of the Nissan 370Z. It is one of the cars with which the brand arrived in Europe. Figures: S coupé with a manual gearbox.",
+    /* infiniti-qx30 */
+    "7c214ea7": "The raised Q30, and so a Mercedes GLA dressed by Infiniti. It came from the English plant in Sunderland, alongside the Qashqai. Figures: diesel with four-wheel drive.",
+    /* infiniti-q60 */
+    "26530776": "A coupé made of curves, one of the last models sold in Europe before Infiniti left, in 2020. Its steering works by wire, with no direct link to the wheels. Figures: S version.",
+    /* mitsubishi-starion */
+    "fddd0ae0": "A turbo coupé with squared-off arches and pop-up headlights, a rival of the Porsche 944 and the Mazda RX-7. Jackie Chan drives one packed with gadgets in Cannonball Run 2. Figures: European version from 1983.",
+    /* mitsubishi-space-runner */
+    "28961ead": "A small five-seat MPV with a single sliding door, on the pavement side. Long before the Peugeot 1007, it had understood tight car parks. Figures: 1.8 from 1992.",
+    /* daihatsu-charade */
+    "56610fbd": "A small Japanese car known for its three-cylinder engines. The GTti drew more than a hundred horsepower from a single litre, a record for a production car of its day. Figures: GTti from 1987.",
+    /* daihatsu-materia */
+    "e6e5c22f": "A cube on wheels with narrow windows, to the taste of young Japanese in the 2000s. Over there, Toyota sold it as the bB. Figures: 1.5 from 2007.",
+    /* daihatsu-move */
+    "5c216fe4": "A microcar, tall and narrow, made for Japanese back streets. Europe had it for a few years, with a slightly bigger engine. Figures: 1.0 from 1999.",
+    /* daihatsu-yrv */
+    "02ddb830": "A small wedge-shaped car, with buttons on the steering wheel to change gear. Beneath its sensible looks, the turbo version is a dark horse. Figures: turbo from 2003.",
+    /* daihatsu-feroza */
+    "c3c0a8ab": "A small off-roader with a removable roof, a rival of the Suzuki Vitara. It is called Sportrak in the United Kingdom and Rocky in the United States. Figures: fuel-injected 1.6.",
+    /* isuzu-trooper */
+    "8e507fa6": "A big Japanese off-roader sold under about ten names: Opel Monterey, Holden Jackaroo or Acura SLX, depending on the country. Figures: 3.0 diesel, short version.",
+    /* hyundai-elantra */
+    "fce9d694": "In the 1990s it was called the Lantra in Europe, so as not to upset Lotus and its Elan. Today it is a sharp-edged saloon, sold mostly far from here. Figures: 1.6 from 2000.",
+    /* hyundai-h-1 */
+    "2604c648": "A large van with rear-wheel drive, also sold as a minibus. Depending on the country and the year, it is called Satellite, Starex or iLoad. The Staria replaced it. Figures: minibus from 2008.",
+    /* hyundai-staria */
+    "a31b50db": "An MPV with the face of a spaceship: a single line of light runs across the front, and the windows drop very low. It replaced the H-1. Figures: diesel with four-wheel drive.",
+    /* hyundai-genesis-coupe */
+    "6c968edb": "Hyundai's first coupé with rear-wheel drive, much used by drifting fans. Nothing to do with the luxury brand Genesis, born later. Figures: V6 from 2010, European version.",
+    /* hyundai-ix55 */
+    "f65a798f": "A large seven-seat SUV, called Veracruz in the United States. Too big and too expensive for Europe, it left the field to the Santa Fe. Figures: V6 diesel from 2009.",
+    /* hyundai-galloper */
+    "3c03c8c5": "A first-generation Mitsubishi Pajero, built under licence in Korea and sold for far less. In Spain and Italy, Galloper was even a brand of its own. Figures: 2.5 turbo-diesel, short version.",
+    /* kia-pv5 */
+    "6b647166": "Kia's first electric van, as modular as a construction set: panel van, minibus or taxi. It was named International Van of the Year 2026. Figures: Passenger version, large battery.",
+    /* kia-opirus */
+    "e7ebb731": "A large saloon with four round headlights, reminiscent of the Mercedes and Jaguars of its day. In the United States it is called the Amanti. Figures: V6 from 2003.",
+    /* kia-shuma */
+    "c0b11a6f": "A compact with paired headlights under round lenses, from the days when Kia went bankrupt and joined Hyundai. The Cerato replaced it. Figures: 1.5 from 1998.",
+    /* kia-k4 */
+    "a53b04ac": "The Ceed's replacement, built in Mexico, with upright lights at all four corners. The rear handles hide in the black window pillar. Figures: 1.6 turbo, European version.",
+    /* genesis-g80 */
+    "efef8635": "The big saloon from Genesis, Hyundai's luxury brand: a shield-shaped grille and two lines of light that run round the car. Figures: 2.5 turbo from 2021.",
+    /* genesis-gv80 */
+    "adf160f0": "The first SUV from Genesis, as big as a BMW X5, with a two-spoke steering wheel and the same shield-shaped grille as the G80. Figures: diesel from 2021.",
+    /* daewoo-espero */
+    "735d72bc": "A wedge-shaped saloon drawn by Bertone, set on Opel mechanicals. From the side it brings a Citroën XM to mind. With it, Daewoo made its name in Europe. Figures: 1.8 from 1995.",
+    /* daewoo-nexia */
+    "fd0e7a10": "An Opel Kadett brought up to date and sold for less than the rest, equipment included. Uzbekistan built it long after Europe was done with it. The Lanos replaced it. Figures: 1.5 from 1995.",
+    /* daewoo-tacuma */
+    "a5067c53": "A compact MPV drawn by Pininfarina, up against the Renault Scénic. It is called Rezzo in several countries, and wears the Chevrolet badge from 2005. Figures: 2.0 from 2000.",
+    /* daewoo-leganza */
+    "83eb5799": "A big saloon drawn by Giugiaro, who recycled in it a design first imagined for Jaguar. Comfortable, well equipped, and almost extinct. Figures: 2.0 from 1997.",
+    /* daewoo-evanda */
+    "9374a179": "The last big Daewoo, later sold with a Chevrolet badge, and as a Suzuki in the United States. Figures: 2.0 from 2003.",
+    /* ssangyong-musso */
+    "4976cf2e": "Its name means rhinoceros in Korean. An off-roader with a Mercedes engine, drawn by the Englishman Ken Greenley. Since 2018 the name has gone to a pickup. Figures: 2.9 turbo-diesel from 1998.",
+    /* ssangyong-rodius */
+    "53f6bd75": "A giant MPV often named among the ugliest cars in the world. Its designer wanted to evoke a yacht. Up to eleven seats in some countries. Figures: 2.7 diesel from 2005.",
+    /* ssangyong-kyron */
+    "06a03933": "An oddly styled off-roader, with shield-shaped rear lights, one step below the Rexton. Under the body, a proper separate chassis. Figures: 2.0 diesel with four-wheel drive.",
+    /* ssangyong-actyon */
+    "2bf1434a": "An SUV with a coupé roof, launched three years before the BMW X6. Everyone laughed at the first, no one at the second. It also came as a pickup. Figures: 2.0 diesel from 2006.",
+    /* ssangyong-torres */
+    "bf8f6a50": "A square SUV named after a park in Chile, which revived the brand. SsangYong has been called KGM since 2023, so the badge on the front depends on the year. It also comes as an electric car, the EVX. Figures: 1.5 turbo.",
+    /* byd-han */
+    "f24b4215": "A large electric saloon that carries the name of a Chinese dynasty, written on its tail. The design team is led by Wolfgang Egger, formerly of Alfa Romeo and Audi. Figures: twin-motor version.",
+    /* byd-tang */
+    "32412e59": "A large seven-seat SUV, also named after a Chinese dynasty. It was with this car that BYD arrived in Europe, in Norway, in 2021. Figures: electric version from 2021.",
+    /* byd-atto-2 */
+    "d822dddb": "A small city SUV, one step below the Atto 3. Its battery is part of the car's structure. In China it is called the Yuan Up. Figures: small battery.",
+    /* xpeng-g9 */
+    "799b971c": "A large electric SUV, among the fastest to charge of its time. The brand also has an arm that is working on flying cars. Figures: Performance version from 2023.",
+    /* lynk-co-02 */
+    "34d51c9c": "The first all-electric Lynk & Co sold in Europe: a small SUV with lights perched on the wings, like every car of the brand. Figures: 2024 version.",
+    /* lynk-co-08 */
+    "c815dbc3": "A large plug-in hybrid that can cover about two hundred kilometres without a drop of petrol, more than many electric cars of ten years ago. Figures: European version from 2025.",
+    /* polestar-5 */
+    "03a09364": "A four-door GT with a bonded aluminium chassis, developed in England. It copies almost line for line a concept from 2020, the Precept. There is no rear window: a camera replaces it. Figures: twin-motor version.",
+    /* omoda-9 */
+    "1201de2c": "The big SUV from Omoda, a Chery brand: one petrol engine, three electric motors and four-wheel drive. Figures: combined power and torque.",
+    /* jaecoo-5 */
+    "2e4de097": "The little brother of the Jaecoo 7, with a claw-resistant fabric: the brand pitches it to dog and cat owners. It also comes as an electric car. Figures: 1.6 turbo.",
+    /* nio-et7 */
+    "ca885065": "A large electric saloon whose battery is swapped automatically in a station, in about five minutes. A little ball on the dashboard answers when you talk to it. Figures: large battery.",
+    /* nio-el6 */
+    "ba538bf9": "NIO's family SUV, with a swappable battery. In China it is called the ES6; Audi, which already had its S6, had that name banned in Germany. Figures: large battery.",
+    /* zeekr-x */
+    "3d666163": "A small electric SUV, a cousin of the Smart #1 and the Volvo EX30, designed in Sweden. The central screen slides across to the passenger. Figures: twin-motor version.",
+    /* zeekr-7x */
+    "5a95daac": "A family SUV with doors that open by themselves, a rival of the Tesla Model Y. The front is a long strip of light that can display messages. Figures: most powerful version.",
+    /* hongqi-e-hs9 */
+    "c35378d1": "An immense electric SUV from the brand of China's leaders. Hongqi means red flag, and a red line runs along the bonnet. Norway bought a few of them. Figures: large battery, six seats.",
+    /* ora-03 */
+    "400c8810": "A small, round-eyed electric car from Great Wall. In China, Oras are named after cats; Europe preferred a number after a year. Figures: small battery.",
+    /* aiways-u5 */
+    "42ff5d3e": "One of the very first Chinese electric SUVs sold in France. The first ones went to Corsica, to a car rental firm. Figures: 2020 version.",
+    /* seres-3 */
+    "5cf3695b": "A Chinese electric SUV sold at a keen price by a few importers. The same brand now builds cars with Huawei. Figures: 2021 version.",
+    /* fisker-karma */
+    "f7d6bbff": "A spectacular saloon with a roof covered in solar cells, built in Finland. Two electric motors drive it; the petrol engine only makes electricity. Leonardo DiCaprio had the first one. Figures: 2011 version.",
+    /* fisker-ocean */
+    "fc8a17e4": "The designer Henrik Fisker's second adventure, and his second bankruptcy, a year after the first deliveries. An electric SUV with a solar roof, built in Austria. Figures: Extreme version.",
+    /* rivian-r1s */
+    "b49ae5e9": "An electric SUV made for trails, with one motor per wheel and upright, capsule-shaped headlights. Amazon, one of its shareholders, delivers parcels in vans of the same brand. Figures: four-motor version.",
+    /* dodge-nitro */
+    "3720d96c": "The Jeep Cherokee's muscular cousin, with stepped wings and a sliding boot floor. Dodge still believed in Europe back then. Figures: 2.8 diesel with four-wheel drive.",
+    /* jeep-commander */
+    "545e49ac": "A seven-seat Grand Cherokee, all right angles, with a Mercedes diesel engine. The roof steps up in the middle to make room for heads. Figures: V6 diesel from 2006.",
+    /* jeep-patriot */
+    "0ab2a960": "A small, square Jeep on the base of the Compass and the Dodge Caliber. Under the bonnet of the diesel versions, a Volkswagen engine. Figures: 2.0 diesel from 2007.",
+    /* chrysler-neon */
+    "c0e09a1b": "A small, round-eyed American car, whose advert was a single word: Hi. In the United States it also wears the Dodge and Plymouth badges; the SRT-4 has its own page. Figures: 2.0 from 1995, European version.",
+    /* chrysler-stratus */
+    "d2d4b59c": "A saloon with its wheels pushed out to the corners to enlarge the cabin, and above all a proper four-seat convertible, the better loved of the two. Figures: V6 from 1996, saloon.",
+    /* zastava-yugo */
+    "9e4a2284": "A small Yugoslav car with Fiat mechanicals. Sold in the United States in 1985 as the cheapest new car in the country, it became the star of every joke. Figures: 45 from 1980.",
+    /* fso-polonez */
+    "9c759b69": "A modern hatchback body, drawn in Italy, set on old Fiat mechanicals. Poland turned it into taxis, ambulances and police cars. Figures: 1500 with 82 PS.",
+    /* uaz-469 */
+    "9aaee524": "The Soviet army's off-roader, the Russian equivalent of the Jeep and the Land Rover. It is still built, barely changed, under the name Hunter. Figures: 1972 version.",
+    /* gaz-volga */
+    "b0d9726b": "The car of Soviet taxis and officials; a private buyer had to wait years to get one. The KGB had its own, with a V8. Figures: GAZ-24 from 1970.",
+    /* mclaren-650s */
+    "5bbd7f5d": "It replaced the 12C and keeps its carbon tub, with a face inspired by the P1. It comes as a coupé and as a Spider with a folding hard top. Figures: coupé from 2014.",
+    /* mclaren-675lt */
+    "7317aefc": "LT stands for Long Tail, in memory of the F1 GTR of 1997. Lighter than the 650S, it carries a large airbrake at the back. 500 coupés were built, then as many Spiders. Figures: coupé from 2015.",
+    /* mclaren-600lt */
+    "1f227610": "The sharpest version of the 570S, lightened and fitted with a large fixed wing. Its exhausts exit through the top of the rear deck, where flames sometimes show. Figures: coupé from 2018.",
+    /* mclaren-620r */
+    "f98c2d39": "The 570S GT4 race car made road legal, adjustable wing included. McLaren planned 350 of them, and 225 were built. Figures: coupé from 2020.",
+    /* mclaren-elva */
+    "07014945": "A roadster with no roof or side windows, and no windscreen as standard: a curtain of air flows over the occupants. Its name comes from the racing McLarens sold to customers in the 1960s. 149 built.",
+    /* koenigsegg-ccx */
+    "57f823b4": "The Koenigsegg designed for the whole world, the United States included. Just before it, the CCR had beaten the McLaren F1 speed record in 2005. The CCXR, which runs on ethanol, goes past a thousand horsepower. Figures: CCX from 2006.",
+    /* bugatti-centodieci */
+    "3ad1397e": "A tribute to the EB110, the Bugatti of the 1990s: the same round air intakes on the sides, the same small horseshoe at the front. 10 built, all delivered in 2022.",
+    /* bugatti-mistral */
+    "0739b958": "The roadster that closes the story of the W16, with the engine of the Chiron Super Sport. It holds the speed record for open cars, set in 2024. 99 built, all sold before the launch. Figures: 2024 model.",
+    /* ferrari-sf90-xx */
+    "c4fb32e4": "The first Ferrari of the XX family allowed on the road. It is also the first since the F50 to carry a fixed wing. 799 Stradale coupés and 599 Spiders, all reserved in advance. Figures: Stradale, combined power.",
+    /* ferrari-amalfi */
+    "f93e4e24": "It replaced the Roma, with a smoother nose and a black band between the headlights. Real buttons return to the steering wheel in place of touch controls. Figures: coupé from 2026.",
+    /* ferrari-fxx */
+    "547c76bd": "An Enzo for the track, never approved for road use. Its customers paid to help Ferrari develop its future cars. Michael Schumacher was given a black one. About thirty built.",
+    /* ferrari-fxx-k */
+    "68630f4b": "The sequel to the FXX, this time derived from the LaFerrari. The K refers to the system that recovers energy under braking. It races in no championship: its customers drive it on days organised by Ferrari. 40 built.",
+    /* maserati-gt2-stradale */
+    "d795ea7f": "The MC20 GT2 race car made road legal: large rear wing, vents above the front wheels and less weight. Figures: coupé from 2025.",
+    /* lambo-reventon */
+    "7da04fa0": "A design inspired by stealth fighter jets, laid over the mechanics of the Murciélago. On the dashboard, one dial even shows the forces acting on the occupants. 20 coupés sold, then a few Roadsters.",
+    /* lambo-centenario */
+    "6a3d41e1": "A birthday present for the 100 years since the birth of Ferruccio Lamborghini, the founder. Its rear wheels steer too, a first for the brand. 20 coupés and as many Roadsters.",
+    /* lambo-veneno */
+    "e49ba588": "The gift the brand gave itself for its 50 years: an Aventador dressed like a racing prototype, all in carbon. 3 coupés were sold, then 9 Roadsters.",
+    /* lambo-350-gt */
+    "84519887": "The first production Lamborghini, bodied by Touring in Milan. Ferruccio Lamborghini, a tractor maker, wanted to do better than Ferrari. Its V12 went on evolving in the house for more than forty years. Figures: coupé from 1964.",
+    /* lambo-400-gt */
+    "ffd63141": "The 350 GT made bigger, with two small rear seats and four round headlights. It was the Lamborghini to buy just before the Miura. Figures: coupé from 1966.",
+    /* lambo-islero */
+    "e80a66f3": "A discreet coupé, born the same year as the Espada. It bears the name of the bull that killed the bullfighter Manolete in 1947. Figures: 400 GT from 1968.",
+    /* lambo-jarama */
+    "ebdec9a3": "A short, angular coupé drawn by Marcello Gandini, father of the Miura and the Countach. Eyelids cover half of its headlights. Figures: 400 GT from 1970.",
+    /* ferrari-330-gtc */
+    "0dd694d5": "A calm, elegant two-seater coupé drawn by Pininfarina. Its gearbox sits at the back, as on the 275, to share out the weight. The GTS is the open version, far rarer. Figures: GTC from 1966.",
+    /* ferrari-250-gte */
+    "a93ed6d8": "The first four-seater Ferrari built in series. The Rome police used one in the 1960s for its chases. Many became the base for replica GTOs. Figures: coupé from 1960.",
+    /* ferrari-365-gtc4 */
+    "baa1ee7c": "The calmer sister of the Daytona, with two small rear seats and a flat nose ringed with black rubber. About 500 built in two years. Figures: coupé from 1971.",
+    /* maserati-mistral */
+    "57c5dc47": "The first Maserati named after a wind. Pietro Frua drew it, and its large rear window opens like a tailgate. It also came as a rarer Spyder. Figures: 3700 from 1966.",
+    /* maserati-indy */
+    "d9098c95": "A coupé with four real seats and a V8, drawn by Vignale. Its name recalls the brand's wins at Indianapolis in 1939 and in 1940. Figures: 4200 from 1969.",
+    /* maserati-shamal */
+    "301a9e7d": "A short coupé with rear wings cut by Marcello Gandini and a black blade at the foot of the windscreen. It is the first Maserati V8 with two turbos. 369 built.",
+    /* maserati-ghibli-1992 */
+    "3cfcb3ad": "The last evolution of the Biturbo, softened and better finished. In Italy, its small two-litre V6 was one of the most highly tuned in the world. The Cup is its sharpest version. Figures: 2.8 from 1996.",
+    /* detomaso-longchamp */
+    "1b7ac621": "A four-seater coupé with a Ford V8, from the days when Alejandro de Tomaso also ran Maserati: the Kyalami is its cousin. 409 built in seventeen years. Figures: coupé from 1974.",
+    /* iso-rivolta */
+    "d03a564d": "The first GT from Iso, the house that had invented the Isetta. A Corvette V8 under a body drawn by the young Giugiaro at Bertone. Figures: coupé from 1963, in gross SAE values.",
+    /* noble-m12 */
+    "f288561b": "A very light little English supercar, with a Ford-based V6 boosted by two turbos. The M400 owes its name to its 400 horsepower per tonne. Figures: M400 from 2004.",
+    /* gordonmurray-t33 */
+    "9e4fe294": "The little sister of the T.50, by the father of the McLaren F1. A V12 with no turbo that revs past 11,000, a manual gearbox and barely more than a tonne. 100 coupés planned. Figures: coupé from 2024.",
+    /* artega-gt */
+    "f23d8a00": "A small German sports car drawn by Henrik Fisker, the author of the BMW Z8. Its Volkswagen V6 sits behind the seats. Figures: coupé from 2010.",
+    /* secma-f16 */
+    "955d024a": "A French roadster built in the north of France, with no doors and hardly a roof, and a Renault engine at its back. It weighs about half as much as a Clio. Figures: 2008 model.",
+    /* lotus-2-eleven */
+    "764e20e7": "A track Lotus that can be road registered, with no roof, no doors and barely a windscreen. It uses the chassis of the Exige. Its name recalls the Eleven of the 1950s. Figures: 2007 version.",
+    /* lotus-3-eleven */
+    "73800fa1": "The sequel to the 2-Eleven, with the supercharged V6 of the Exige. When it came out, it was the fastest road-legal Lotus. 311 built, race versions included. Figures: 2016 road version.",
+    /* maybach-57-62 */
+    "8480e9f2": "The return of a great luxury brand of the 1930s, revived by Mercedes. The number in the name comes from the length of the car. In the 62, the rear seats recline as in a plane. Figures: 57 from 2002.",
+    /* bentley-azure */
+    "24998b6c": "A huge four-seater convertible. The first, in 1995, derives from the Continental R; the second, in 2006, uses the base of the Arnage. Figures: 2006 model.",
+    /* bentley-brooklands */
+    "391f8af8": "A large coupé with no pillar between the windows, assembled by hand. It bears the name of the English circuit where Bentley raced before the war. 550 planned. Figures: coupé from 2008.",
+    /* bentley-continental-r */
+    "d2cca641": "The first Bentley since the 1960s with a body of its own, without a twin at Rolls-Royce. The shorter Continental T is more powerful still. Figures: coupé from 1993.",
+    /* bentley-s */
+    "6cc95cf5": "The twin of the Rolls-Royce Silver Cloud, with a rounded grille. The S1 keeps a straight-six, the S2 moves to a V8 and the S3 is known by its four headlights. Figures: S1 from 1955.",
+    /* rr-silver-seraph */
+    "5673d45e": "One of the last Rolls-Royces built in Crewe, with a BMW V12. After that, BMW kept the Rolls-Royce name, and Volkswagen the factory and Bentley. Figures: saloon from 1998.",
+    /* rr-camargue */
+    "d041d0a2": "A large coupé drawn by Pininfarina, one of the most expensive cars in the world when it came out. Rolls-Royce never published its power. About 530 built in eleven years. Figures: coupé from 1975.",
+    /* alpina-b7 */
+    "05c336ee": "The BMW 7 Series as seen by Alpina, with its twenty-spoke wheels and gold pinstripe. It long stood in for an M7, which BMW never sold. Figures: B7 from 2016.",
+    /* aston-dbs-1967 */
+    "4898d00e": "The James Bond car in On Her Majesty's Secret Service, then Brett Sinclair's in The Persuaders. It keeps the six-cylinder of the DB6, before the V8 arrived. Figures: coupé from 1967.",
+    /* aston-lagonda */
+    "7a064d05": "A limousine folded with a ruler, with one of the first electronic dashboards, often out of order. Each car was assembled by hand. 645 built in fourteen years. Figures: saloon from 1979.",
+    /* aston-virage */
+    "bf05290b": "It took over from the V8 after its twenty-year career. To save money, its headlights come from an Audi and its rear lights from a Volkswagen. The mighty Vantage of 1993 derives from it. Figures: coupé from 1989.",
+    /* ac-ace */
+    "adf0e18b": "The small English roadster that Carroll Shelby turned into the Cobra by slipping in a Ford V8. Its coupé is called the Aceca. Figures: Bristol engine, 1956.",
+    /* reliant-scimitar */
+    "b31283a6": "A coupé with a long estate roof, in fibreglass, with a Ford engine. Its rear bench folds in two parts, a novelty at the time. Princess Anne owned several. Figures: GTE from 1973.",
+    /* reliant-robin */
+    "f44241b3": "A three-wheeled car, with only one at the front, in fibreglass. In the United Kingdom, a motorcycle licence was enough to drive it. Very light, it is known for tipping over in bends. Figures: 850 from 1975.",
+    /* rover-p5 */
+    "531232b1": "The car of British prime ministers for nearly twenty years, from Harold Wilson to Margaret Thatcher. Queen Elizabeth II drove her own. Figures: P5B Coupé from 1967.",
+    /* rover-400-45 */
+    "6360d255": "Rover's compact car, a cousin of the Honda Civic of its day. The 400 became the 45 in 1999, with the face of the 75. The MG ZS of 2001 is its sports version. Figures: 45 from 2000.",
+    /* lotus-elite-1957 */
+    "a5bf5ea5": "One of the first production cars with a load-bearing fibreglass shell, without a separate chassis. It won its class several times at the 24 Hours of Le Mans. Figures: coupé from 1959.",
+    /* triumph-dolomite */
+    "2d8a6eea": "A square, plush saloon. The Sprint is one of the first mass-produced cars with sixteen valves. Figures: Sprint from 1973.",
+    /* triumph-vitesse */
+    "1c7c5f50": "A Herald with a six-cylinder engine and four slanted headlights. It comes as a saloon and as a convertible. Figures: two-litre from 1966.",
+    /* mg-mgc */
+    "8574877d": "An MGB with a large straight-six under the bonnet: a bulge gives it away. Prince Charles had one, later handed to Prince William. Figures: GT from 1967, in gross values.",
+    /* austin-allegro */
+    "dd985a03": "A rounded saloon, launched with an almost square steering wheel that drivers soon rejected. It became the symbol of the troubles at British Leyland. Figures: 1300 from 1973.",
+    /* jaguar-mark-1 */
+    "98e93dd5": "The first Jaguar with a unitary body, and the mother of the Mark 2. It is known by its thick roof pillars and small rear windows. Figures: 3.4 from 1957, in gross values.",
+    /* jaguar-mark-x */
+    "82cd72c1": "A limousine so wide that no Jaguar passed it before the XJ220 of 1992. It shares its engine and rear suspension with the E-Type. Figures: 420 G from 1966, in gross values.",
+    /* jaguar-c-type */
+    "b11a29e2": "An XK120 turned into a racing car. It won the 24 Hours of Le Mans in 1951 and in 1953, the second time with disc brakes. About fifty built. Figures: 1951 version.",
+    /* tvr-s */
+    "3d5a98ee": "The small roadster that put TVR back on its feet in the late 1980s, with a Ford V6 and lines taken from the decade before. Figures: S2 from 1989.",
+    /* bmw-700 */
+    "5b1eb97d": "The small car that helped BMW avoid bankruptcy, drawn by Michelotti. Its rear engine comes from one of the brand's motorcycles. Figures: coupé from 1959.",
+    /* bmw-501-502 */
+    "b54b7175": "The first post-war BMW cars, nicknamed the baroque angels for their rounded wings. In 1954 the 502 brought the first German V8 of the post-war years. Figures: 502 from 1954.",
+    /* mercedes-170-v */
+    "a37644ab": "The best-selling Mercedes of the pre-war years. It was with this car that the factory went back to work in 1946. One version ran on gas made from wood. Figures: saloon from 1936.",
+    /* mercedes-300-adenauer */
+    "57770cea": "The limousine of Chancellor Konrad Adenauer, which took his name. Its six-cylinder engine then powered the gullwing 300 SL. Figures: 300 from 1951.",
+    /* vw-iltis */
+    "d62de428": "A small military 4x4 that won the Paris-Dakar in 1980. Its transmission gave Audi the idea for the quattro. Bombardier also built it in Canada. Figures: 1978 version.",
+    /* vw-santana */
+    "e1904f7b": "The Passat with a separate boot. Soon forgotten in Europe, it served as a taxi in China for nearly thirty years. Figures: GL from 1981, with five cylinders.",
+    /* dkw-junior */
+    "1a4c9784": "A small front-wheel-drive car with a three-cylinder two-stroke, which leaves a faint blue cloud behind it. DKW is one of the four rings in the Audi badge. Figures: Junior from 1959.",
+    /* dkw-3-6 */
+    "bb64da6a": "Its name is an advertising sum: three two-stroke cylinders fire as often as six four-stroke ones. Figures: coupé from 1956.",
+    /* wartburg-311 */
+    "a38038ba": "The big sister of the Trabant, built in Eisenach, East Germany, in a former BMW factory. It came as a saloon, an estate, a coupé and a convertible. Figures: saloon from 1962.",
+    /* goggomobil-ts */
+    "0e8f51d6": "A Bavarian microcar from the house of Glas, which BMW later bought. The little TS coupé mimics a grand tourer, with two seats in front and two token ones behind. Figures: TS 250 from 1957.",
+    /* opel-diplomat */
+    "805e79a3": "The big Opels, up against Mercedes. The Diplomat got a Chevrolet V8 from the American parent company. Figures: Diplomat V8 from 1969.",
+    /* ford-granada */
+    "2cabcd1b": "The big European Ford of the 1970s, as a saloon, an estate and a coupé. The cheaper ones were called Consul at first. The Scorpio replaced it in 1985. Figures: 2.3 from 1977.",
+    /* ford-taunus */
+    "e7acb185": "The German sister of the Cortina. The 1970 model is known by the point in the middle of its grille. In Turkey it was built into the 1990s. Figures: 1600 GXL from 1970.",
+    /* ford-scorpio */
+    "d53f478d": "European Car of the Year 1986, and one of the first to offer ABS as standard across the range. The 1994 version, with its big round eyes, got people talking. Figures: 2.0 from 1985.",
+    /* ford-orion */
+    "bf1281b2": "The Escort with a separate boot, a little smarter. The name went in 1993, when the saloon became an Escort again. Figures: fuel-injected 1.6 from 1983.",
+    /* volvo-164 */
+    "7983bcec": "A 144 with a longer nose to house a straight-six, and an English-style grille. It was the most luxurious Volvo of its day. Figures: saloon from 1969.",
+    /* volvo-262-c */
+    "a1482cbe": "A coupé with a lowered roof, assembled in Italy by Bertone. The interior is all leather and the roof often dressed in vinyl. Volvo had the United States mostly in mind. Figures: coupé from 1978.",
+    /* volvo-780 */
+    "3911b138": "A coupé drawn and assembled by Bertone on the base of the 760. About 8,500 built in five years. Figures: V6 from 1987.",
+    /* fiat-campagnola */
+    "a1206511": "The Italian 4x4 of the army and the Carabinieri, born in the 1950s and fully renewed in 1974. Pope John Paul II had a white one to greet the crowds. Figures: 2.0 from 1974.",
+    /* fiat-1500-cabriolet */
+    "ad51cbec": "A small convertible drawn and built by Pininfarina, the predecessor of the 124 Spider. Figures: 1500 from 1965, with five gears.",
+    /* lancia-appia */
+    "09761ea0": "The little sister of the Aurelia, with a tiny V4 engine. Its doors open like a wardrobe, with no central pillar. Zagato, Vignale and Pininfarina made coupés and convertibles from it. Figures: saloon from 1959.",
+    /* alfa-2600 */
+    "a4ce44da": "The last Alfa with a straight-six, as a saloon, a Sprint coupé and a Spider. The Sprint is one of the first designs by Giugiaro, then at Bertone. Figures: Sprint from 1962.",
+    /* alfa-junior-zagato */
+    "a8c64365": "A small coupé with a plexiglass nose and a sharply cut tail, drawn by Ercole Spada at Zagato. About 1,500 built with the two engines. Figures: 1300 from 1969.",
+    /* abarth-600e */
+    "1ec9492a": "The electric Fiat 600 as reworked by Abarth, with a limited-slip differential at the front. The first series, Scorpionissima, runs to 1,949 cars, for the year the brand was born. Figures: Scorpionissima from 2024.",
+    /* innocenti-mini */
+    "256e2f71": "The English Mini with new clothes by Bertone in Italy, and a real tailgate. The De Tomaso is its sports version. Later, a Daihatsu three-cylinder took its place under the bonnet. Figures: De Tomaso from 1976.",
+    /* simca-1200-s */
+    "5777f422": "The coupé version of the Simca 1000, bodied by Bertone, with its engine at the back. The 1200 S of 1967 is far livelier and breathes through vents in the front lid. Figures: 1200 S from 1968.",
+    /* talbot-tagora */
+    "a04dabca": "Talbot's big saloon, designed in the Chrysler days and launched by Peugeot. About 20,000 built in three years: a failure. Figures: 2.2 from 1981.",
+    /* hommell-berlinette */
+    "4b84e9fc": "A small coupé built in Brittany, in Lohéac, by the owner of a car magazine. Engine and gearbox from the Peugeot 306 S16, placed behind the seats. 69 of the first version built. Figures: 1994 model.",
+    /* citroen-axel */
+    "17b04a92": "A Citroën built in Romania, where it was called Oltcit. It looks like a three-door Visa, but it is a different car. Figures: 11 R from 1984.",
+    /* vespa-400 */
+    "3ff23cc6": "The small car from the scooter maker, built in France, in Burgundy. Two seats, a fabric roof that rolls back and a battery kept behind the grille, in a drawer. Figures: 1957 model.",
+    /* panhard-cd */
+    "f0dac926": "A small plastic coupé, very slippery through the air, designed by Charles Deutsch: his initials give it its name. It derives from a car that ran the 24 Hours of Le Mans in 1962. Figures: GT from 1963.",
+    /* opel-frontera-2024 */
+    "90209f1b": "A 4x4 name from the 1990s taken up by a family SUV, a cousin of the Citroën C3 Aircross. It comes as a mild hybrid and as an electric car, with up to seven seats. Figures: 2024 hybrid.",
+    /* toyota-verso-s */
+    "aab9dd19": "A small MPV as short as a city car, twin of the Subaru Trezia. It took the place of the Yaris Verso. Figures: 1.33 from 2011.",
+    /* subaru-tribeca */
+    "8fe11b4f": "Subaru's first seven-seat SUV, which stayed rare in Europe. Its early nose, much debated, was redrawn after two years. Figures: 3.0 from 2006.",
+    /* chevrolet-malibu */
+    "32d2b764": "A large saloon sold in Europe for a few years, from 2012. In the United States the name goes back to 1964, first on the Chevelle. Figures: European 2.4 from 2012.",
+    /* chevrolet-hhr */
+    "97f78011": "A small retro estate, inspired by the Suburban of 1949. Its designer, Bryan Nesbitt, had already penned the Chrysler PT Cruiser. Figures: European 2.4 from 2008.",
+    /* chevrolet-volt */
+    "84464da1": "The twin of the Opel Ampera: an electric motor for short trips, and a petrol engine that takes over afterwards. Figures: European version from 2012.",
+    /* dodge-magnum */
+    "b43819c2": "An estate with a low roof and narrow windows, on the base of the Chrysler 300C. In Europe it was sold as the 300C Touring. Figures: R/T from 2005, with the Hemi V8.",
+    /* dodge-durango */
+    "6238a9af": "A large SUV with three rows of seats. Since 2010 it has shared its base with the Jeep Grand Cherokee. The SRT Hellcat has its own card. Figures: R/T from 2011, with the Hemi V8.",
+    /* pontiac-solstice */
+    "90e2860b": "A small American roadster, one of the last Pontiac models before the brand ended. The Opel GT of 2007 is its European sister. Figures: 2.4 from 2006.",
+    /* plymouth-duster */
+    "fc87a525": "A cheap compact coupé that could be ordered with a big V8. Its name brings to mind a whirl of dust, which was drawn on its wings. Figures: 340 from 1970, in gross SAE values.",
+    /* ford-pinto */
+    "275d885c": "The small American Ford, up against the Japanese cars and the Beetle. It is remembered for a trial over its fuel tank, weak in a rear impact. Figures: 2.0 from 1972.",
+    /* cadillac-cts */
+    "61022554": "The saloon that revived Cadillac, with its knife-cut lines. It plays a big part in a chase in Matrix Reloaded. The CTS-V has its own card. Figures: European 3.6 from 2008.",
+    /* cadillac-bls */
+    "ea628308": "A Cadillac designed for Europe and built in Sweden, on the base of the Saab 9-3. It was never sold in the United States. Figures: 1.9 diesel from 2006.",
+    /* cadillac-srx */
+    "f081949f": "A large raised estate, with up to seven seats and an immense glass roof. The model of 2010, shorter and taller, is a true SUV. Figures: European 3.6 from 2006.",
+    /* dodge-avenger */
+    "07688834": "A saloon with the look of a small Charger, sold in Europe with a Volkswagen diesel. It is the sister of the Chrysler Sebring. Figures: 2.0 diesel from 2007.",
+    /* chrysler-sebring */
+    "b281d53e": "A saloon and a convertible with four real seats, with a fabric or metal roof. Its name is that of a circuit in Florida. Lancia later sold this convertible in Europe, as the Flavia. Figures: convertible from 2008.",
+    /* chevrolet-epica */
+    "f90d3311": "A large saloon built in Korea by the former Daewoo. It replaced the Evanda, and the Malibu followed it. Figures: 2.0 diesel from 2007.",
+    /* mg-zt */
+    "ccd68a03": "The Rover 75 in sports kit, without its chrome. The estate is called the ZT-T. A rare version hides a Mustang V8 and rear-wheel drive. Figures: ZT 190 from 2001.",
+    /* alfa-sprint */
+    "65962c9d": "The coupé version of the Alfasud, drawn by Giugiaro. In 1983 it dropped the Alfasud name and became simply the Sprint. Figures: 1.5 Quadrifoglio Verde from 1983.",
+    /* alfa-6 */
+    "91f35788": "The brand's big saloon, and the first Alfa to receive the Busso V6, still famous for its song. Very discreet, it sold in small numbers. Figures: 2.5 from 1979.",
+    /* alfa-1750-berlina */
+    "f2a48076": "The plusher sister of the Giulia, redrawn by Bertone. The 2000 replaced it in 1971, with a bigger engine. Figures: 1750 from 1968.",
+    /* infiniti-ex */
+    "adc3d74b": "A short, low SUV, almost a raised estate. Its paint heals small scratches on its own. The EX became the QX50 in 2013. Figures: EX30d from 2010.",
+    /* infiniti-q70 */
+    "328b70a1": "Infiniti's large saloon, up against the BMW 5 Series and the Mercedes E-Class. The M became the Q70 in 2013. A hybrid version exists. Figures: M30d from 2011.",
+    /* honda-element */
+    "cff39868": "A cube with wardrobe doors, designed for surfers and dogs: its plastic floor is easy to wash. Sold in North America, never in Europe. Figures: four-wheel-drive version from 2003.",
+    /* ferrari-849-testarossa */
+    "548d55dd": "It replaced the SF90 and takes up the name of the 1980s star, itself borrowed from a racing car of the 1950s. Two small separate wings sit on the tail. Figures: coupé from 2026, combined power.",
+    /* ferrari-296-speciale */
+    "d71fc5d5": "The sharpest version of the 296, lighter and more firmly planted. The Speciale A is the same with a folding roof. It follows the 458 Speciale and the 488 Pista. Figures: coupé from 2025, combined power.",
+    /* lambo-countach-lpi800 */
+    "439fc191": "A modern tribute to the Countach for its fiftieth birthday, on the mechanics of the Sián. Its scissor doors and air intakes recall the original. 112 built, after the code name of the original project.",
+    /* aston-valhalla */
+    "8c907769": "The first series-production Aston Martin with its engine in the middle, developed with help from Formula 1 engineers. Two electric motors drive the front wheels. 999 planned. Figures: 2025 model, combined power.",
+    /* aston-dbs-2007 */
+    "e041b74e": "The James Bond car in Casino Royale and Quantum of Solace, with Daniel Craig. It is a DB9 lightened with carbon, with swollen wings. Figures: coupé from 2008, with a manual gearbox.",
+    /* aston-cygnet */
+    "72d9c974": "A Toyota iQ dressed in leather and an Aston Martin grille, meant for the brand's customers to drive in town. A failure that became a collector's item. Figures: 2011 model.",
+    /* ford-mustang-gtd */
+    "7d7c903c": "The GT3 racing Mustang made road legal, with its gearbox at the back and a giant wing. It lapped the Nürburgring in under seven minutes. Figures: coupé from 2025.",
+    /* dodge-charger-2024 */
+    "f6bd245a": "The Charger gone electric, as a coupé with a large tailgate or with four doors. A loudspeaker gives it the noise of a V8. The six-cylinder petrol version is called the Sixpack. Figures: Scat Pack from 2024.",
+    /* lotus-elan-m100 */
+    "367ab696": "The Elan of the 1990s, with an Isuzu engine and front-wheel drive: a surprise from Lotus. Kia later took over the model under its own name. Figures: SE from 1990.",
+    /* lotus-europa-s */
+    "587e4ec1": "A more comfortable, better-equipped Elise with a fixed roof and an Opel-based turbo engine. It found few buyers. Figures: 2006 model.",
+    /* morgan-plus-six */
+    "83f11ffb": "A roadster with a pre-war look and a turbocharged BMW six-cylinder. It replaced the Plus 8. Its body still hides a frame in ash wood. Figures: 2019 model.",
+    /* venturi-atlantique */
+    "a4190661": "The last petrol sports car from Venturi, built near Nantes, with a twin-turbo V6 behind the seats. The brand then moved to electric cars. Figures: 300 Biturbo from 1998.",
+    /* mercedes-w116 */
+    "d9875b66": "The first one officially called S-Class. The 280 SE, 350 SE and 450 SE are W116 cars, and the long version adds an L. In 1978 it was the first to receive the Bosch ABS, compulsory since then. Figures: 450 SE from 1973.",
+    /* mercedes-w126 */
+    "9274359d": "The big Mercedes of the 1980s, the one of ministers and spy films. It runs from the 260 SE to the 560 SEL, where the L means a longer body. The SEC coupé has its own card. Figures: 300 SE from 1986.",
+    /* mercedes-ailettes */
+    "0bf4a3f3": "Its pointed rear wings earned it the nickname Fintail, in the American fashion of 1959. It is also the first car with a crumple zone that absorbs impacts. The 200, 220 S and 230 S belong to it. Figures: 220 SE from 1959.",
+    /* bmw-e3 */
+    "9a1a89a2": "The large saloon that brought BMW back against Mercedes, and the ancestor of the 7 Series. Its name changes with the engine: 2500, 2800, 3.0 S or 3.3 Li. The 3.0 CS coupé shares its mechanicals. Figures: 2800 from 1968.",
+    /* bmw-503 */
+    "073802d4": "The four-seat sister of the 507, drawn by the same man, Albrecht von Goertz. It came as a coupé and as a convertible: 413 in all. Superb and too expensive, it nearly sank BMW. Figures: coupé from 1956.",
+    /* audi-sport-quattro */
+    "2a02a969": "A quattro shortened by about 30 cm between the wheels, partly made of Kevlar, with 214 built to earn the right to race in Group B. The S1 E2 rally car comes from it. Figures: road version from 1984.",
+    /* audi-f103 */
+    "67947416": "With it the Audi name returned in 1965, on a former DKW switched to a four-stroke engine. Its name roughly gives its power: 60, 72, 75, 80 or Super 90. Figures: Super 90 from 1966.",
+    /* audi-coupe-b2 */
+    "f76c7ba4": "The same boxy outline as the Audi quattro, but without the turbo, without the flared wings and with two driven wheels. Its five-cylinder has the same voice. Figures: GT 2.2 from 1984.",
+    /* audi-sq2 */
+    "9ae092e7": "The Q2 with the engine and drivetrain of the Audi S3. Four exhaust tips and a red S give it away. Figures: 2018 version.",
+    /* audi-sq7 */
+    "269cc761": "A Q7 with up to seven seats, a diesel V8 and an electric compressor, a world first in 2016. In 2020 the diesel gave way to a petrol V8 with 507 PS. Figures: SQ7 TDI from 2016.",
+    /* audi-sq8 */
+    "67c3c896": "The Q8 that sits just below the RS Q8. Launched in 2019 with a diesel V8, it switched to petrol a year later. Its rear wheels steer too. Figures: SQ8 TFSI from 2020.",
+    /* bmw-ix2 */
+    "071492d9": "The electric version of the X2, with a coupé roof. The outline of its grille can light up at night. Figures: iX2 xDrive30 from 2024.",
+    /* auto-union-1000 */
+    "db53d386": "The 1000 SP is a small German Thunderbird: fins, a curved windscreen, and a two-stroke three-cylinder that smokes blue. 5,004 coupés and 1,640 roadsters were built. Figures: 1000 SP from 1958.",
+    /* nsu-wankel-spider */
+    "9d5b4289": "The first car in the world sold with a rotary engine, without pistons. It is so small that it hides under the rear boot. Only 2,375 were built. Figures: 1964 version.",
+    /* glas-1300-gt */
+    "196f0792": "A small coupé drawn in Italy by Pietro Frua for the maker of the Goggomobil. BMW bought Glas in 1966 and sold it until 1968 with its own engine, as the BMW 1600 GT. Figures: 1300 GT from 1965.",
+    /* messerschmitt-tg500 */
+    "d9284a4e": "The KR200 with a fourth wheel and a proper little engine. Its nickname is the Tiger. About 320 were built, and it is one of the most expensive microcars in the world today. No reliable source for torque and weight. Figures: 1958 version.",
+    /* heinkel-kabine */
+    "9249f316": "A bubble two and a half metres long, whose whole front opens like a door. Heinkel used to build aircraft. It ended its career in England as the Trojan 200. Torque never published. Figures: 200 from 1957.",
+    /* zundapp-janus */
+    "35645a13": "Two doors, one at the front and one at the back, and passengers seated back to back: Janus is the Roman god with two faces. 6,902 were built. The professor in Cars 2 is one of them. Torque never published. Figures: Janus 250 from 1957.",
+    /* peel-p50 */
+    "5322be03": "The smallest car ever produced: 134 cm long, with one seat, one door and one headlight. It has no reverse gear, so you pull it by a handle. Its 49 cc engine comes from a moped. Torque never published. Figures: 1962 version.",
+    /* austin-1100-1300 */
+    "227e9f98": "The big sister of the Mini, drawn by Pininfarina, with a fluid suspension. For years the best-selling car in the United Kingdom, it was also sold by Morris, MG, Wolseley and Riley. Figures: 1100 from 1965.",
+    /* austin-1800 */
+    "823f5c84": "Wide and low, it was nicknamed the Landcrab. Car of the Year in 1965, it offered huge room for its length. The 2200 received a six-cylinder in 1972. Figures: 1800 from 1967.",
+    /* austin-fx4 */
+    "59c61b46": "The black cab of London, built for nearly forty years. Its tall roof lets you keep your hat on, and its wheels turn far enough for a U-turn in a narrow street. Figures: diesel from 1958.",
+    /* lti-tx */
+    "af5638fd": "The modern London taxi, with rounded shapes, five seats in the back and a low floor for wheelchairs. Three models followed one another with three different engines. Figures: TX4 from 2007.",
+    /* levc-tx */
+    "71078e95": "The black cab gone electric. A small petrol engine recharges the battery when it is empty, without ever driving the wheels. You can also meet it in Paris and Berlin. Figures: 2018 version.",
+    /* austin-seven */
+    "c1d46d75": "The small car that put England on four wheels: about 290,000 were built. The first BMW, the Dixi, was a Seven under licence, like the first Rosengarts in France. Torque never published. Figures: 1923 version.",
+    /* austin-a35 */
+    "d0f7da6e": "A tiny rounded car that introduced the engine later fitted to the Mini. James Hunt carried his birds around in an A35 van. Figures: A35 from 1957.",
+    /* austin-cambridge */
+    "d67bfbb9": "A saloon with fins drawn by Pininfarina, from the same family as the Peugeot 404. Morris, MG, Riley and Wolseley sold the same car with another grille. Figures: A60 from 1961.",
+    /* austin-maxi */
+    "62ad5dbc": "Five doors, five gears and seats that fold into a bed: it was ten years ahead, except for its looks. It is the last car by Alec Issigonis, the father of the Mini. Figures: 1750 from 1971.",
+    /* austin-princess */
+    "28e0c790": "A wedge-shaped saloon with no tailgate, despite its looks: people held it against the car for its whole career. The Ambassador of 1982 finally got one. Figures: 2200 from 1978.",
+    /* austin-maestro */
+    "f987a4d6": "Austin's compact car, sold across Europe in the 1980s. Some had a dashboard that talks. The MG Turbo, with only 505 built, was one of the fastest compact cars of its time. Figures: MG Maestro Turbo from 1989.",
+    /* austin-montego */
+    "3d14b0db": "The saloon and estate version of the Maestro. The estate could take two child seats facing backwards in the boot. The MG Turbo was the fastest of them. Figures: MG Montego Turbo from 1985.",
+    /* triumph-2000 */
+    "fc8fa4c5": "A handsome six-cylinder saloon drawn by Michelotti. The 2.5 PI of 1968 was the first British production saloon with fuel injection. The Stag convertible comes from it. Figures: 2000 Mk2 from 1969.",
+    /* jaguar-ss100 */
+    "914d4895": "The roadster that made Jaguar famous, with its flowing wings and huge headlights. The 100 promised one hundred miles an hour. Only 116 had the 3.5 engine. Many of those you meet are replicas. Torque never published. Figures: 3.5 Litre from 1938.",
+    /* jaguar-mark-vii */
+    "3bc12bd8": "A five-metre limousine with the engine of the XK120. It won the Monte Carlo Rally in 1956, and the Queen Mother kept hers for nearly twenty years. Figures: Mark VII from 1951.",
+    /* mg-magnette */
+    "0c648351": "A smart small saloon with leather, varnished wood and an MG grille. It received, before the MGA, the engine that made them both famous. Figures: ZB from 1956.",
+    /* mg-rv8 */
+    "e4b79d46": "An MGB brought back thirty years later, with the V8 of the Range Rover, leather and burr walnut. Most of them went to Japan. Figures: 1993 version.",
+    /* mg-xpower-sv */
+    "cc2841c5": "The swan song of MG Rover: a carbon body assembled in Turin and a Mustang V8. About 82 were built before the bankruptcy of 2005. Figures: 2003 version.",
+    /* rover-600 */
+    "476099be": "A Honda Accord dressed the English way, with a chrome grille and wood. The 620 ti and its 200 PS turbo was the fastest. The 75 replaced it in 1999. Figures: 623 Si from 1993.",
+    /* daimler-v8-250 */
+    "6d9c8a5b": "It looks like a Jaguar Mk2, but its grille is fluted at the top and a small V8 purrs underneath. British Daimler no longer has anything to do with the maker of Mercedes. More than 17,600 were built. Figures: V8-250 from 1968.",
+    /* daimler-sp250 */
+    "f5370105": "A fibreglass roadster with the face of a catfish and a tiny V8. It was meant to be called Dart, but Dodge held on to its name. The London police had some to chase motorcyclists. 2,654 were built. Figures: 1960 version.",
+    /* daimler-ds420 */
+    "b63b82bf": "The limousine of weddings, embassies and the British royal family. Under its endless body hides the mechanical base of a Jaguar. Figures: 1969 version.",
+    /* hillman-imp */
+    "0aa28078": "The Scottish answer to the Mini, with an aluminium engine at the back and a rear window that opens. Sunbeam and Singer sold smarter versions of it. 440,032 were built. Figures: 1963 version.",
+    /* sunbeam-rapier */
+    "94fa65dc": "A pillarless coupé, elegant and well-mannered, a regular of 1950s rallies. The second generation, from 1967, has an American-style sloping roof. Figures: Rapier from 1961.",
+    /* ford-zephyr */
+    "21da5bb0": "The big British Ford, drawn like an American car on a smaller scale. The Zodiac is the version with two colours and more chrome. Figures: Zephyr Mk2 from 1956.",
+    /* jensen-healey */
+    "2c53aa26": "The last roadster by Donald Healey, and the first car to receive the sixteen-valve Lotus engine. 10,503 were built, then Jensen closed. Figures: 1973 version.",
+    /* bond-bug */
+    "a2f2c150": "Three wheels, two seats and a roof that tilts in one piece, almost always in bright orange. Its designer, Tom Karen, also drew the Reliant Scimitar GTE. 2,270 were built. Figures: 700 E from 1970.",
+    /* bentley-3-litre */
+    "8a61ce3b": "The very first Bentley, and the one that won the 24 Hours of Le Mans in 1924 and 1927. Ettore Bugatti called them the fastest lorries in the world. 1,622 were built. Torque never published. Figures: 1921 version.",
+    /* bentley-speed-six */
+    "f295d7b0": "Winner at Le Mans in 1929 and 1930. Its driver Woolf Barnato bet he would beat the Blue Train from Cannes to Calais, and he won. 182 were built. Torque never published. Figures: 1928 version.",
+    /* riley-rm */
+    "3502159d": "A picture-postcard English saloon: separate wings, a fabric-covered roof and varnished wood. The RMA has the 1.5 engine, the RMB a much livelier 2.5. 10,504 RMA cars. Torque never published. Figures: RMA from 1946.",
+    /* fiat-1300-1500 */
+    "d54d1f49": "Fiat's mid-size saloon, with its four headlights and the lines of a small American car. Zastava built it in Yugoslavia until 1979. The 124 and 125 replaced it. Figures: 1500 from 1962.",
+    /* fiat-2300 */
+    "05d18e01": "The big Fiat of the 1960s, with six cylinders and fins, the car of ministers and mayors. The Italian police liked the estate. The coupé drawn by Ghia has its own card. Figures: 2300 saloon from 1962.",
+    /* fiat-2300-s-coupe */
+    "3c690922": "A large coupé drawn by Ghia, with an immense bubble rear window. The S stands out with its two twin-choke carburettors and its four disc brakes. Figures: 2300 S from 1961.",
+    /* fiat-balilla */
+    "efde4205": "The car that put Italians behind the wheel before the war, with about 113,000 built. Simca started out in France by making it under licence. Torque never published. Figures: 1932 version.",
+    /* alfa-1900 */
+    "4605d161": "The first Alfa built on an assembly line, and the first without a separate chassis. The advertising said: the family car that wins races. The greatest coachbuilders turned it into coupés. No reliable source for torque. Figures: saloon from 1950.",
+    /* lancia-aprilia */
+    "b25ae488": "The last car by Vincenzo Lancia, shaped in a wind tunnel when the others were still square. Its four doors open with no pillar in the middle. Figures: first series from 1937.",
+    /* lancia-lambda */
+    "6db7401f": "One of the most advanced cars in history: as early as 1922, a body that carries everything without a chassis, independent front wheels and four brakes. About 13,000 were built. Torque never published. Figures: first series.",
+    /* autobianchi-primula */
+    "3350c601": "The ancestor of today's compact cars: engine across the front, gearbox beside it, tailgate and front-wheel drive. Fiat tested the recipe at Autobianchi before launching the 128. About 75,000 were built. Figures: five-door from 1965.",
+    /* ford-vedette */
+    "39fe3dbe": "A French Ford, built in Poissy, with a small V8 and a fully rounded back. Simca bought the factory in 1954 and kept the name on the next one. Period SAE power. Figures: saloon from 1950.",
+    /* ford-comete */
+    "028e97a1": "An elegant coupé on a Vedette base, with a body by Facel, which later made its own Facel Vega cars. The Monte Carlo of 1954 received a V8 from a lorry. No reliable source for torque. Figures: 1951 version.",
+    /* simca-5 */
+    "33aaec61": "The Fiat Topolino built in Nanterre, shown three months before the Italian one. Two seats and tiny fuel consumption. The 6 from 1948 has a more modern front. Figures: Simca 5 from 1937.",
+    /* simca-8 */
+    "7dea6424": "A French-style Fiat 1100, whose four doors open with no central pillar. The 8 Sport is a lovely little convertible built by Facel. The Aronde replaced it. Figures: 8 1200 from 1950.",
+    /* simca-ariane */
+    "bb21d893": "The big body of the Vedette with the small engine of the Aronde: a lot of room for little petrol, right after the Suez crisis. Paris taxis adopted it. Figures: Ariane 4 from 1958.",
+    /* renault-colorale */
+    "55b5425a": "Its name blends the French words for colonial and rural. Tall and sturdy, it came as a five-door Prairie, a Savane, a pick-up and even with four-wheel drive. Torque never published. Figures: Prairie from 1950.",
+    /* renault-celtaquatre */
+    "989fdc3f": "The small Renault of the Popular Front years, so round that it was nicknamed Celtaboule. About 44,000 were built. The Juvaquatre replaced it. Torque never published. Figures: 1934 version.",
+    /* renault-goelette */
+    "6873fd75": "The van of gendarmes, firefighters and postmen in post-war France. The small one is called the Voltigeur, the large one the Goélette. Torque never published. Figures: 2.1 engine from the Frégate.",
+    /* citroen-b14 */
+    "6dd6a99a": "The Citroëns of the Roaring Twenties. A tracked B2 crossed the Sahara in 1922, and the B12 was one of the first all-steel cars in Europe. Torque never published. Figures: B14 from 1927.",
+    /* citroen-c25 */
+    "d38a6b9d": "The twin of the Peugeot J5 and the first Fiat Ducato, built in Italy with the diesel engine of the CX. Many still run, often as motorhomes. No reliable source for torque and weight. Figures: 2.5 diesel from 1987.",
+    /* peugeot-d4 */
+    "4e316846": "The pig-nosed van, a star of burger-truck festivals. Its engine is that of the 403, mounted right at the front. The J7 replaced it. No reliable source for torque and weight. Figures: D4 A from 1955.",
+    /* peugeot-405-t16 */
+    "61429007": "The fastest road-going 405: four-wheel drive and a turbo that rises to 220 PS for 45 seconds. The French gendarmerie had a few. The one from the Dakar and Pikes Peak shares only the shape. Figures: 1993 version.",
+    /* chrysler-180 */
+    "34c717cf": "A Chrysler from Poissy, drawn in England and sold by Simca garages: nobody quite knew whose it was. It ended up in Spain, with a diesel, among the taxis. Figures: 180 from 1971.",
+    /* salmson-2300-s */
+    "d89e20bc": "The last Salmson model, a slim and fast coupé that raced at Le Mans. About 230 were built before Renault bought the factory in Boulogne-Billancourt. Figures: 1953 version.",
+    /* amilcar-cgss */
+    "79a2f63e": "A small sports car of the Roaring Twenties, so low that your hand touches the ground. The scarf of Isadora Duncan caught in the wheel of an Amilcar, in Nice in 1927. Torque never published. Figures: CGSS from 1926.",
+    /* hotchkiss-anjou */
+    "d2d089db": "The plush saloon of a cannon maker, whose badge shows two crossed cannons. The 20-50 has a 3.5 six-cylinder. Hotchkiss won the Monte Carlo Rally six times. 5,465 were built. Torque never published. Figures: 13-50 from 1950.",
+    /* talbot-lago-t26 */
+    "628e342c": "One of the fastest cars in the world in 1948, delivered as a bare chassis to coachbuilders. Louis Rosier won the 24 Hours of Le Mans in 1950 with a T26, driving almost alone. Torque never published; the weight depends on the body. Figures: Grand Sport from 1948.",
+    /* facel-vega-fvs */
+    "f0166cca": "The first Facel Vega: a French dress over an American V8, and a metal dashboard painted to look like wood. 357 were built. Period SAE power; no reliable source for weight. Figures: FVS from 1958.",
+    /* facel-vega-facellia */
+    "f56c2298": "The small Facel, with an in-house engine so fragile that it ruined the brand. The Facel III replaced it with a Volvo one, but too late. Period SAE power. Figures: Facellia from 1960.",
+    /* facel-vega-excellence */
+    "17cd9ee9": "A limousine 5.2 metres long whose doors open facing each other, with nothing in between. About 150 were built. Period SAE power; no reliable source for torque. Figures: 1958 version.",
+    /* panhard-dyna-x */
+    "8a63febe": "A small all-aluminium saloon, designed during the war by Jean-Albert Grégoire. The Junior is its roadster, loved by the young people of the time. 47,049 Dyna X cars. Torque never published. Figures: Dyna 110 from 1948.",
+    /* db-hbr-5 */
+    "e0de3748": "DB stands for Deutsch and Bonnet. A plastic coupé under 600 kg on a Panhard base, with headlights hidden under eyelids. It swept up the efficiency classes at Le Mans. Figures: 1957 version.",
+    /* alpine-a108 */
+    "d401fe1c": "The Alpines before the A110. The A106 was born from a 4CV, the A108 from a Dauphine, and its touring version already has the shape of the famous little berlinetta. Figures: A108 850 from 1960.",
+    /* bugatti-type51 */
+    "fe188915": "The successor to the Type 35, with twin camshafts. It won the 1931 French Grand Prix with Achille Varzi and Louis Chiron. 40 were built. Torque never published. Figures: 1931 version.",
+    /* bugatti-type55 */
+    "3373fea2": "A Grand Prix car dressed for the road: the doorless roadster by Jean Bugatti is one of the most beautiful designs in motoring. 38 were built. Torque never published. Figures: 1932 version.",
+    /* bugatti-royale */
+    "1414ef25": "The largest car of its time, 6.4 metres long and meant for kings, who did not want it. Six were built, with an elephant standing on the radiator. Two sleep in the Mulhouse museum. Torque never published. Figures: 1930 version.",
+    /* volvo-duett */
+    "b1495e5d": "The ancestor of every Volvo estate: work during the week, family on Sunday, hence its name. Period SAE power. Figures: P210 with the 1.8 engine.",
+    /* volvo-laplander */
+    "5ce91171": "A four-wheel-drive cube designed for the Swedish army and the snow. Only 3,222 of the civilian C202 were built. No reliable source for torque. Figures: C202 from 1977.",
+    /* saab-900 */
+    "f4ab700b": "A curved aircraft windscreen and an ignition key between the seats: the car of architects and professors. The second generation, from 1993, has an Opel Vectra base. The Turbo has its own card. Figures: 900 i 16 from 1987.",
+    /* saab-sonett */
+    "4a31b56f": "A small fibreglass coupé with front-wheel drive, sold mostly to Americans. The headlights of the Sonett III are raised by hand, with a lever. Figures: Sonett III from 1970.",
+    /* datsun-280zx */
+    "282ea49e": "The follow-up to the 240Z, plusher and far more comfortable. It came as a two-seater and as a 2+2, sometimes with a T-bar roof. The 300ZX replaced it. Figures: European two-seater from 1979.",
+    /* datsun-cherry */
+    "b7fef799": "The first Nissan with front-wheel drive, and one of the first Japanese cars sold in Europe. The 120A coupé is rare and sought after. Period SAE power. Figures: 100A from 1971.",
+    /* datsun-120y */
+    "796b1f5b": "Everyman's Datsun after the oil crisis: simple, frugal and almost unbreakable. Rust got the better of nearly all of them. Figures: European 120Y from 1975.",
+    /* datsun-510 */
+    "00739fe7": "The Japanese BMW 2002: a square, light and sporty saloon that won the Safari Rally in 1970 and races in America. Period SAE power. Figures: 1600 from 1969.",
+    /* toyota-tercel */
+    "e3c028ea": "The little 4x4 estate with its off-centre tailgate has become a cult car: a very short gear to climb out of the snow, and legendary toughness. Jesse Pinkman drives a red one in Breaking Bad. Figures: 4x4 estate from 1983.",
+    /* toyota-celica-supra */
+    "39b68ffd": "The Supra before the Supra: a Celica with its nose stretched to house a six-cylinder, with pop-up headlights. Lotus helped set up its suspension. Figures: European 2.8i from 1982.",
+    /* toyota-sports-800 */
+    "3f756b0d": "Toyota's first sports car, tiny and fully rounded. Its roof panel lifts off and stows in the boot, before the Porsche Targa. 3,131 were built. Figures: 1965 version.",
+    /* nissan-s-cargo */
+    "f6865e35": "A van shaped like a snail, inspired by the 2CV, from the same family as the Figaro and the Pao. The name is a pun on cargo and the French for snail. About 8,000 were built. No reliable source for torque. Figures: 1989 version.",
+    /* subaru-vivio */
+    "1bf0029f": "A tiny Japanese car with four-wheel drive, also sold in Europe. Colin McRae drove one in the 1993 Safari Rally, among the leading cars, before it broke. Figures: European 4WD from 1992.",
+    /* subaru-libero */
+    "7f44dcde": "A minibus 3.5 metres long with six seats, an engine at the back and four-wheel drive. Much loved in the Swiss mountains. Its name comes from a contest held in Germany. Figures: 1.2 from 1993.",
+    /* mazda-serie-b */
+    "d832ed0d": "Mazda's pick-up, the twin of the Ford Ranger of the time. The BT-50 replaced it in 2006. Figures: 4x4 double cab from 1999.",
+    /* mazda-cx-9 */
+    "354af0ce": "Mazda's large seven-seat SUV, sold in America, Australia and Russia, but not in France. The CX-80 plays that role in Europe. Figures: 3.7 from 2008.",
+    /* tatra-603 */
+    "608f4bd0": "The car of senior Czechoslovak officials: a V8 at the back, six seats and, on the first ones, three headlights behind a single pane. A private buyer could not get one. 20,422 were built. Figures: 1956 version.",
+    /* tatra-613 */
+    "36c20e19": "The last big saloon with a rear V8, drawn by Vignale. It served ministers and embassies. Figures: carburettor version from 1974.",
+    /* skoda-1000-mb */
+    "c794091f": "The one that started the long line of rear-engined Škodas, from a brand-new factory in Mladá Boleslav. MB is the name of the town. 443,141 were built. Figures: 1964 version.",
+    /* skoda-110-r */
+    "db8602e5": "The Porsche of the East: a pillarless coupé with a rear engine, for those who would never own a 911. The 130 RS rally car comes from it. 56,902 were built. Figures: 1972 version.",
+    /* lada-110 */
+    "ce27dbab": "The Lada of the 1990s, with its rear wheels half hidden. 110 is the saloon, 111 the estate and 112 the five-door. The Priora is its updated version from 2007. Figures: 1.5 16V from 1997.",
+    /* lada-granta */
+    "477aac28": "The best-selling car in Russia, simple and cheap. The Kalina is the small five-door it comes from. Vladimir Putin drove a yellow one across Siberia. Figures: Granta 1.6 from 2011.",
+    /* lada-vesta */
+    "a298a469": "The first Lada drawn by a former Volvo designer, Steve Mattin, with an X carved into its sides. It was sold for a few years in Germany. Figures: 1.6 from 2015.",
+    /* moskvitch-412 */
+    "f1a375fd": "The rival of the Lada, with a slanted engine that looks like a BMW one. Sold in Western Europe in the 1970s, it ran the London to Sydney and London to Mexico marathons. Figures: 412 from 1967.",
+    /* gaz-pobeda */
+    "94605431": "Pobieda means victory. One of the first cars in the world without separate wings, with completely smooth sides. 235,999 were built, and Poland made it as the Warszawa. Figures: 1946 version.",
+    /* zaz-968 */
+    "90afd452": "The little Soviet car with a rear engine, loved and mocked at the same time. The first one, the 965, looks like a Fiat 600. The story goes that a hatch in its floor was used for ice fishing. Figures: 968 from 1971.",
+    /* zastava-101 */
+    "fe96b5a8": "A Fiat 128 with a tailgate, an idea Fiat had not dared to try. Sold in Western Europe as the Zastava 1100, it was built for 37 years. 1,273,532 were made. Figures: 1971 version.",
+    /* wartburg-1-3 */
+    "5a81bc96": "The last Wartburg, with a Volkswagen engine in place of the old two-stroke. The Wall fell a year later, and the Eisenach factory closed in 1991. Figures: 1988 version.",
+    /* trabant-1-1 */
+    "a004500c": "The Trabant that no longer smokes: a Volkswagen Polo engine under the bonnet, which arrived just after the fall of the Wall. You can tell it by its black grille. Figures: 1990 version.",
+    /* trabant-p50 */
+    "43519293": "The first Trabant, fully rounded, born in the year of Sputnik: Trabant means satellite. Its body is already made of plastic reinforced with cotton. Figures: P50 from 1958.",
+    /* fso-warszawa */
+    "7f27700a": "The Soviet Pobieda built in Warsaw, the first Polish car after the war. In 1964 it received a proper boot. 254,471 were built. No reliable source for torque. Figures: 1951 version.",
+    /* buick-gs */
+    "5eafe3fd": "The muscle car for well-mannered people. In Stage 1 form, its torque beat that of almost every rival in 1970. The Skylark is the same car without the big V8. Period SAE power. Figures: GS 455 Stage 1 from 1970.",
+    /* buick-grand-national */
+    "ff7b3576": "All black, with a turbo V6 that humbled Corvettes at the lights. It was nicknamed Darth Vader's car. The GNX is its ultimate version. Figures: 1987 version.",
+    /* buick-roadmaster */
+    "27a088a1": "The big Buick with round holes in its wings: four on each side for the Roadmaster, three for the others. The one in Rain Man is a convertible from 1949. Period SAE power. Figures: saloon from 1953.",
+    /* buick-electra */
+    "219385d3": "225 comes from its length in inches, or 5.7 metres. The LeSabre is the cheaper version of the same design. Period SAE power. Figures: Electra 225 from 1963.",
+    /* cadillac-series-62 */
+    "54d3562e": "The Cadillac you picture when someone says Cadillac. It received the first tail fins in 1948, drawn after a fighter plane. Period SAE power. Figures: saloon from 1953.",
+    /* cadillac-allante */
+    "53624e6c": "A roadster with a body made by Pininfarina in Italy, then flown to Detroit in specially fitted Boeing 747s. 21,430 were built in seven years. Figures: Northstar version from 1993.",
+    /* chrysler-new-yorker */
+    "da444ada": "The longest-lived Chrysler name, used for more than fifty years. The 1957 car has immense fins and the Hemi V8. Period SAE power. Figures: saloon from 1957.",
+    /* chrysler-lebaron */
+    "e6316899": "The American convertible you could buy in Europe for the price of a saloon. Its headlights hide behind covers. The Sebring replaced it. Figures: 3.0 V6 from 1990.",
+    /* chrysler-saratoga */
+    "a667f96c": "The Dodge Spirit renamed for Europe, with all the equipment of an American car and a Mitsubishi V6. The Stratus replaced it. Figures: 3.0 V6 from 1990.",
+    /* chrysler-vision */
+    "1d944522": "A large saloon with a cab-forward design, whose platform descends from a Renault: the 25, by way of the Eagle Premier. Sold in the United States as the Eagle Vision. Figures: European 3.5 from 1994.",
+    /* plymouth-gtx */
+    "8f1bd545": "The GTX is the smartest and strongest version of the Belvedere. The Road Runner is the budget version, and the Satellite sits between the two. Period SAE power. Figures: GTX 440 from 1967.",
+    /* lincoln-mark-ii */
+    "bc7b2528": "The most expensive American car of its time, priced like a Rolls, and Ford still lost money on each one. Elvis Presley and Frank Sinatra owned one. About 3,000 were built. Period SAE power. Figures: 1956 version.",
+    /* lincoln-mark-iv */
+    "fe608144": "A coupé nearly six metres long, with a fake spare wheel moulded into the boot and a small oval window. In The French Connection, the drugs are hidden in a Mark III. Figures: Mark IV from 1973.",
+    /* lincoln-zephyr */
+    "369c3ed7": "A V12 teardrop at the price of a large Ford. The first streamlined American car that really sold, and the base of the very first Continental. Period SAE power. Figures: saloon from 1937.",
+    /* studebaker-hawk */
+    "90a024c7": "Golden Hawk, Silver Hawk, then Gran Turismo Hawk: a four-seat coupé drawn by the team of Raymond Loewy. The Golden Hawk of 1957 has a supercharger, very rare at the time. Period SAE power. Figures: Golden Hawk from 1957.",
+    /* studebaker-lark */
+    "3b78623f": "A compact car ahead of its time, which bought the brand a few more years. Also assembled in Belgium and in Israel. Period SAE power. Figures: six-cylinder from 1959.",
+    /* amc-eagle */
+    "01bf4c19": "A normal car sitting tall on four driven wheels, as early as 1980: the first crossover, twenty years before everyone else. It came as an estate, a saloon and a coupé. Figures: estate from 1980.",
+    /* amc-gremlin */
+    "f969703d": "A saloon cut off sharply behind the doors, as if the back had been forgotten. The Levi's version had denim-look seats, rivets included. Launched on 1 April 1970. Figures: 232 from 1972.",
+    /* nash-metropolitan */
+    "b5b395a3": "A miniature American car built in England by Austin, in two pastel colours. Lois Lane drives one in the Superman series. Also sold as an Austin and a Hudson. 94,986 were built. Period SAE power. Figures: 1500 from 1956.",
+    /* dodge-wc */
+    "56b4c902": "The big brother of the Jeep, landed in Normandy in 1944. The WC-52 carries a winch at the front. The French army kept some long after the war. No reliable source for torque. Figures: WC-51 from 1942.",
+    /* dodge-stealth */
+    "2fd73864": "The American twin of the Mitsubishi 3000GT, with its four driven and steered wheels. It was meant to pace the 1991 Indianapolis 500, but a Viper took its place. Figures: R/T Turbo from 1991.",
+    /* chevrolet-styleline */
+    "1c79f3ee": "Everyman's Chevrolet right after the war. The Fleetline has a roof that sweeps down to the bumper, the Styleline a proper boot. Lowrider fans love it. Figures: Styleline from 1950.",
+    /* chevrolet-ssr */
+    "42674812": "A two-seat convertible pick-up, with rounded post-war wings and the V8 of the Corvette. Its hard top folds itself behind the seats. Figures: 6.0 from 2005.",
+    /* chevrolet-trailblazer */
+    "9f9f5e63": "A true American 4x4 with a separate chassis, sold for a while in Europe. The Saab 9-7X is a dressed-up version of it. Figures: European 4.2 from 2003.",
+    /* oldsmobile-88 */
+    "fcfbf26a": "A big V8 in a light body, as early as 1949: many see it as the first muscle car. The song Rocket 88, from 1951, is often called the first rock record in history. Period SAE power. Figures: 1950 version.",
+    /* pontiac-trans-sport */
+    "f3cea4bc": "A people carrier with a vacuum-cleaner nose and plastic panels, with five to seven seats that lift out one by one. It was also sold in Europe in the 1990s. The second generation was sold there as a Chevrolet. Figures: European 2.3 16V from 1995.",
+    /* pontiac-tempest */
+    "c31f8b85": "The family car that gave birth to the GTO, a simple option on the LeMans in 1964. Period SAE power. Figures: LeMans 326 from 1967.",
+    /* pontiac-grand-prix */
+    "a5fc8213": "A luxury coupé with an endless bonnet, one of the longest ever fitted to a Pontiac. Its dashboard wraps around the driver like in an aircraft. Period SAE power. Figures: 400 from 1969.",
+    /* mercury-comet */
+    "f56a27e9": "The plusher cousin of the Ford Falcon. In 1963 a team of Comets drove 100,000 miles non-stop at Daytona. The Cyclone is its sporty version. Period SAE power. Figures: Cyclone from 1964.",
+    /* packard-caribbean */
+    "c2d7cb4f": "The great convertible of the most elegant American brand, just before it vanished. 750 were built in the first year. Period SAE power. Figures: 1953 version.",
+    /* dodge-ram */
+    "17991a68": "The big Dodge pick-up, brought to Europe by enthusiasts. Its truck-like nose and cross-shaped grille date from 1994, and the SRT-10 received the V10 of the Viper. Since 2010 Ram has been a separate brand, with its own card. Figures: 1500 5.7 HEMI from 2003.",
+    /* bmw-600 */
+    "e0ac1fc1": "The Isetta stretched to four seats. You still climb in through the front, which opens in one piece, and a single side door serves the rear bench. 34,813 built, then the 700 replaced it. Figures: 600 from 1957.",
+    /* bmw-2000-cs */
+    "24ef5be3": "A coupé built by Karmann, with 13,691 made, whose headlights sit behind a pane of glass. Lengthened to take a six-cylinder, it became the 2800 CS in 1968. Figures: 2000 CS from 1965.",
+    /* ford-taunus-17m */
+    "b6ccedaf": "The big German Ford of the 1960s. The smooth shape of the 1960 model led the press to nickname it the Bathtub: 669,731 built. With a V6 it is called 20M, then 26M. Figures: 17M 1.7 from 1960.",
+    /* ford-taunus-12m */
+    "d3e4798f": "The small German Ford from before the Escort. The 1962 one, developed with America under the name Cardinal, moved to front-wheel drive and a V4 engine: 672,695 built in four years. Figures: 12M from 1962.",
+    /* delage-d8 */
+    "595216c7": "A large luxury tourer with eight cylinders in line, bodied by the Paris coachbuilders. The lower and more powerful D8 S was built only 99 times. Delahaye took over the brand in 1935. Figures: D8 from 1929.",
+    /* hispano-suiza-h6 */
+    "00aa5efb": "The Barcelona brand built it in Bois-Colombes, near Paris. Its assisted brakes were so far ahead that Rolls-Royce bought a licence for them. The stork on the radiator is the one of the Guynemer squadron. Figures: H6B from 1922.",
+    /* alfa-giulietta-1977 */
+    "6f3806ee": "A wedge-shaped saloon with a short, high boot, on the base of the Alfetta: the gearbox sits at the back, to spread the weight better. The 75 replaced it. Figures: 1.8 from 1979.",
+    /* bmw-328 */
+    "24354d49": "A light little roadster, with its headlights set into the body, which won the Mille Miglia in 1940. Only 464 were built: it is one of the most sought-after BMWs. Figures: 1936 version.",
+    /* bentley-r-type */
+    "ca70eebe": "The Continental is a sloping aluminium coupé, bodied by Mulliner: one of the fastest four-seaters in the world when it came out. 208 were built. The saloon, more sober, shares its mechanicals with Rolls-Royce. Figures: Continental from 1952.",
     /* mini-paceman */
     "1543db20": "A three-door Countryman, built in Austria. It ended in late 2016 with no replacement. Figures: Paceman Cooper 122.",
     /* kia-ev6 */
@@ -5093,5 +6674,5 @@
     /* tesla-model-s */
     "c0d25bb3": "The saloon that made Tesla's name. Fourteen years of production in Fremont, California: the last one was built in May 2026. The Plaid has its own page. Figures: Model S 85, two-wheel drive.",
   };
-  global.GMContenuEN = Object.freeze({ textes: Object.freeze(TEXTES), n: 3785 });
+  global.GMContenuEN = Object.freeze({ textes: Object.freeze(TEXTES), n: 4575 });
 })(typeof window !== 'undefined' ? window : globalThis);

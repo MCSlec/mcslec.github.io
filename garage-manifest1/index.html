@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <!-- D'où un script a le droit de venir (24/12). Les empreintes sont celles des scripts écrits dans cette page :
      après toute modification, `node banc-csp.js - -maj` (sans l'espace), sinon l'app ne démarre plus. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-b/WzdHffisZ5b9EKLs9/s6uVyWgbBdqJvvs6Z2AIn2w=' 'sha256-VP8blJ5wpe3bL+SUu2TAVVxOhTVL1bFvowWUlFpZCts=' 'sha256-KIBiT9INHIHKJJPT1f0jyBu+zgiH9g5Ow/ZGYqKopcg=' 'sha256-a75Oe3A1f8yA3/hWC/Rc8SF2s3esbysgPnSP52surC0=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-b/WzdHffisZ5b9EKLs9/s6uVyWgbBdqJvvs6Z2AIn2w=' 'sha256-GNPeZlJkkdv4zflE6xNGDsZRNVb1Us3lDekeP2vL6r8=' 'sha256-0j6zG7QxBNzdaZGLwN80tl9OW8fqTz6oYz2n1wJO1Zk=' 'sha256-oTfXoMYkooYzizxhSxrMyHdtrPmstn9kr5Qh3RF4k6g=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Garage Manifest</title>
 <meta name="description" content="Ta collection de voitures : photographie celles que tu croises, complète ton garage par rareté et par marque." />
@@ -314,7 +314,7 @@
   .brand .badge svg{ display:block; width:100%; height:100%; }
   /* Refonte du 23/12, lot 1 : l'en-tête porte le TITRE DE LA PAGE. Il répétait sur chaque écran
      « 3/1080 · 0 % complet », qui décourageait et resterait à 0 % jusqu'à la sixième voiture. */
-  .brand h1{ margin:0; font:700 clamp(25px, 8vw, 31px)/1.02 var(--titre); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; padding-bottom:2px; }
+  .brand h1{ margin:0; font:700 clamp(25px, 8vw, 31px)/1.02 var(--titre); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; padding-bottom:4px; }
   .brand.nom h1{ font-size:23px; }
   .rond{ width:44px; height:44px; flex:none; display:grid; place-items:center; border-radius:50%; border:1px solid var(--line); background:var(--panel); color:var(--txt); }
   .rond .icon{ width:20px; height:20px; }
@@ -365,7 +365,7 @@
   /* ---------- Mes voitures : mes photos ---------- */
   .gr-mes{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 12px; margin-top:16px; }
   @media(min-width:620px){ .gr-mes{ grid-template-columns:repeat(3,minmax(0,1fr)); } }
-  .gx-vg.grande{ display:block; width:100%; grid-column:1/-1; max-width:620px; } .gx-vg.grande b{ font:700 27px/1.05 var(--titre); margin-top:11px; }
+  .gx-vg.grande{ display:block; width:100%; grid-column:1/-1; max-width:620px; } .gx-vg.grande b{ font:700 27px/1.05 var(--titre); margin-top:11px; padding-bottom:3px; }
   /* ---------- Catalogue ----------
      L'album : ma photo là où j'ai croisé la voiture, un emplacement en pointillés là où elle manque.
      HAUTEUR FIXE : le navigateur ne met en page que les vignettes proches de l'écran (22/12, les mille et quelques
@@ -396,7 +396,6 @@
   .gr-tete h3{ flex:1; min-width:0; margin:0; font:700 24px/1.1 var(--titre); color:var(--txt); }
   .gr-tete span{ font:500 13.5px/1 var(--sans); color:var(--muted); } .gr-tete .icon{ width:16px; height:16px; color:var(--muted2); }
   .gr-marque .grid{ margin-top:4px; }
-  .count-line{ margin:14px 2px 0; font:400 12px/1 var(--mono); color:var(--muted2); }
 
   /* progress rails (marques/pays) */
   .rail-row{ display:block; min-height:46px; padding:6px 0; text-align:left; width:100%; }
@@ -780,8 +779,8 @@
   .gx-mq::before{ content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(180deg,transparent 18%,var(--t) 66%,color-mix(in srgb,var(--t) 55%,#000)); }
   .gx-mono{ width:30px; height:30px; flex:none; display:grid; place-items:center; border-radius:9px; font:700 11px/1 var(--mono); letter-spacing:.04em;
     color:color-mix(in srgb,var(--a) var(--part-accent),var(--txt)); background:color-mix(in srgb,var(--a) 13%,transparent); border:1px solid color-mix(in srgb,var(--a) 28%,transparent); }
-  .gx-mq-n{ font:700 23px/1 var(--titre); display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; }
-  .gx-mq-c{ margin-top:4px; font:400 13px/1 var(--sans); color:rgba(255,255,255,.78); }
+  .gx-mq-n{ font:700 23px/1 var(--titre); padding-bottom:3px; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; }
+  .gx-mq-c{ margin-top:1px; font:400 13px/1 var(--sans); color:rgba(255,255,255,.78); }
   .gx-barre{ display:block; height:3px; margin-top:9px; border-radius:2px; background:var(--line); overflow:hidden; }
   .gx-barre i{ display:block; height:100%; min-width:4px; border-radius:2px; background:var(--a, var(--red)); }
   .gx-strip{ display:flex; gap:12px; margin:0 -16px; padding:0 16px 2px; overflow-x:auto; scroll-snap-type:x proximity; scroll-padding-left:16px; scrollbar-width:none; }
@@ -796,6 +795,7 @@
   .gx-vg-m{ display:flex; align-items:center; gap:6px; margin-top:3px; font:400 13px/1.25 var(--sans); color:var(--muted); min-width:0; }
   .gx-vg-m span{ min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .gx-vg-m i{ width:7px; height:7px; flex:none; border-radius:50%; background:var(--c); }
+  .gx-vg-m em{ flex:none; margin-left:auto; font-style:normal; white-space:nowrap; font-variant-numeric:tabular-nums; }
   /* « À la une » au choix (04/12, demande du propriétaire) : le libellé du haut devient un
      bouton posé SUR la photo (frère du bouton qui ouvre la fiche, jamais imbriqué : un bouton
      dans un bouton est invalide et le clic irait aux deux). */
@@ -819,6 +819,12 @@
   .sx-puce > .icon{ width:16px; height:16px; color:var(--muted2); }
   .sx-puce.on{ background:var(--txt); border-color:var(--txt); color:var(--bg); } .sx-puce.on > .icon{ color:inherit; } .sx-puce.on[data-fav] > .icon{ fill:currentColor; }
   .sx-efface{ width:44px; padding:0; justify-content:center; }
+  /* Le tri, sur sa ligne : un mot, une valeur, un chevron. Le compte passe dessous s'il n'a pas la place. */
+  .sx-ligne{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0 12px; margin-top:8px; }
+  .sx-tri{ display:inline-flex; align-items:center; gap:7px; min-height:44px; padding:0; color:var(--muted); font:400 14.5px/1.3 var(--sans); cursor:pointer; }
+  .sx-tri b{ font-weight:600; color:var(--txt); } .sx-tri > .icon{ width:16px; height:16px; flex:none; color:var(--muted2); }
+  .count-line{ font:400 13px/1.3 var(--sans); color:var(--muted); }
+  .sx-ligne + .gr-mes, .sx-ligne + .grid{ margin-top:4px; } .sx-ligne + .gr-marque{ margin-top:8px; }
   .sheet.sx .sh-body{ padding:12px 16px calc(18px + var(--sb)); }
   .sx-recherche{ margin-bottom:12px; }
   .sx-sec{ margin:16px 2px 8px; }
@@ -1323,6 +1329,9 @@ const TEXTES = {
   "pays.au": ["Australie", "Australia"],
   "pays.br": ["Brésil", "Brazil"],
   "pays.in": ["Inde", "India"],
+  "pays.ch": ["Suisse", "Switzerland"],
+  "pays.pl": ["Pologne", "Poland"],
+  "pays.rs": ["Serbie", "Serbia"],
   "badge.first.nom": ["Première prise", "First catch"],
   "badge.first.desc": ["Ta 1ʳᵉ voiture au manifeste", "Your 1st car in the manifest"],
   "badge.ten.nom": ["Collectionneur", "Collector"],
@@ -1436,6 +1445,12 @@ const TEXTES = {
   "cat.classique.desc": ["Une ancienne qui a marqué l'histoire : pièce de collection recherchée.", "A classic that made history: a sought-after collector's piece."],
   "cat.youngtimer.desc": ["Trop jeune pour être ancienne, assez rare pour devenir culte.", "Too young to be a classic, rare enough to become a cult car."],
   "cat.course.desc": ["Née pour la piste ou la spéciale : interdite de route, faite pour gagner.", "Born for the track or the rally stage: not road legal, built to win."],
+  "cat.utilitaire.desc": ["Faite pour travailler : du volume, une charge utile et de longues journées.", "Made to work: load space, payload and long days."],
+  "cat.compacte.desc": ["Entre la citadine et la berline : cinq portes, un hayon, à l'aise partout.", "Between the city car and the saloon: five doors, a tailgate, at ease everywhere."],
+  "cat.pick-up.desc": ["Une cabine devant, une benne derrière : l'outil de travail devenu style de vie.", "A cab in front, a bed behind: the work tool that became a lifestyle."],
+  "cat.monospace.desc": ["Un seul volume, des sièges qui bougent : la voiture des familles nombreuses.", "One single volume, seats that move around: the car of large families."],
+  "cat.concept.desc": ["Un exemplaire de salon, pour montrer une idée : rarement vendu, presque jamais croisé.", "A motor show car, built to show an idea: rarely sold, almost never seen."],
+  "cat.piste.desc": ["Faite pour rouler sur circuit, sans plaque ni compromis.", "Made to be driven on track, with no number plate and no compromise."],
   "cat.non-classe.desc": ["Une voiture hors du manifeste officiel — ta trouvaille, en attente d'un jour rejoindre le catalogue.", "A car outside the official manifest: your own find, waiting to join the catalogue one day."],
   "nonclasse.horsCatalogue": ["hors catalogue — pas comptées au score", "outside the catalogue, not counted in the score"],
   "tete.points": ["points", "points"],
@@ -1480,10 +1495,15 @@ const TEXTES = {
   "une.ouChoisis": ["Ou choisis-la dans ton garage", "Or pick one from your garage"],
   "une.choisir": ["Choisir la voiture à la une", "Choose the featured car"],
   "une.changer": ["À la une : {mode}. Changer", "Featured: {mode}. Change"],
-  "tri.recent": ["Récentes", "Recent"],
-  "tri.recent.sous": ["Tes dernières prises d'abord", "Your latest catches first"],
+  "tri.trier": ["Trier :", "Sort:"],
+  "tri.recent": ["Dernières prises", "Latest catches"],
+  "tri.recent.sous": ["De la plus récente à la plus ancienne", "Newest to oldest"],
+  "tri.premieres": ["Premières prises", "First catches"],
+  "tri.premieres.sous": ["De la plus ancienne à la plus récente", "Oldest to newest"],
   "tri.rarete": ["Rareté", "Rarity"],
   "tri.rarete.sous": ["Les plus rares d'abord", "Rarest first"],
+  "tri.puissance": ["Puissance", "Power"],
+  "tri.puissance.sous": ["Les plus puissantes d'abord", "Most powerful first"],
   "tri.courantes": ["Plus courantes", "Most common"],
   "tri.courantes.sous": ["Celles qu'on croise le plus d'abord", "The ones you see most often first"],
   "tri.marque": ["Marque", "Brand"],
@@ -1493,7 +1513,7 @@ const TEXTES = {
   "filtre.brand": ["Marque", "Brand"],
   "filtre.country": ["Pays", "Country"],
   "filtre.cat": ["Type", "Type"],
-  "filtre.sort": ["Tri", "Sort"],
+  "filtre.sort": ["Trier", "Sort"],
   "filtre.toutes": ["Toutes", "All"],
   "filtre.tous": ["Tous", "All"],
   "commun.fermer": ["Fermer", "Close"],
@@ -1539,7 +1559,8 @@ const TEXTES = {
   "coll.ailleurs.titre": ["Pas dans ton garage", "Not in your garage"],
   "coll.ailleurs.voir": ["Voir dans le catalogue ({n})", "See in the catalogue ({n})"],
   "coll.aucune.texte": ["Ajuste les filtres, ou pars en repérage et enregistre une prise avec le bouton rouge.", "Adjust the filters, or go spotting and log a catch with the red button."],
-  "coll.compte": [{"one": "{n} modèle · {garage} au garage", "other": "{n} modèles · {garage} au garage"}, {"one": "{n} model · {garage} in my garage", "other": "{n} models · {garage} in my garage"}],
+  "coll.compte": ["{garage} / {n} au garage", "{garage} / {n} in my garage"],
+  "coll.modeles": [{"one": "{n} modèle", "other": "{n} modèles"}, {"one": "{n} model", "other": "{n} models"}],
   "stats.rien": ["Rien encore. Enregistre ta première prise avec le bouton rouge.", "Nothing yet. Log your first catch with the red button."],
   "stats.reperees": [{"one": "voiture dans ton garage", "other": "voitures dans ton garage"}, {"one": "car in your garage", "other": "cars in your garage"}],
   "stats.pays": ["pays", "countries"],
@@ -2629,8 +2650,8 @@ const CARS = [
   { id: "mercedes-cla", brand: "Mercedes-Benz", model: "CLA", yr: "2013–", c: "🇩🇪", cat: "Berline", r: "commun" },
   { id: "mercedes-classe-c", brand: "Mercedes-Benz", model: "Classe C", yr: "1993–", c: "🇩🇪", cat: "Berline", r: "commun" },
   { id: "mercedes-c63", brand: "Mercedes-AMG", model: "C63", yr: "2007–", c: "🇩🇪", cat: "Sportive", r: "epique" },
-  { id: "mercedes-classe-e", brand: "Mercedes-Benz", model: "Classe E", yr: "1953–", c: "🇩🇪", cat: "Berline", r: "commun" },
-  { id: "mercedes-classe-s", brand: "Mercedes-Benz", model: "Classe S", yr: "1972–", c: "🇩🇪", cat: "Berline", r: "peucommun" },
+  { id: "mercedes-classe-e", brand: "Mercedes-Benz", model: "Classe E", yr: "1995–", c: "🇩🇪", cat: "Berline", r: "commun" },
+  { id: "mercedes-classe-s", brand: "Mercedes-Benz", model: "Classe S", yr: "1991–", c: "🇩🇪", cat: "Berline", r: "peucommun" },
   { id: "mercedes-cls", brand: "Mercedes-Benz", model: "CLS", yr: "2004–", c: "🇩🇪", cat: "Berline", r: "peucommun" },
   { id: "mercedes-glc", brand: "Mercedes-Benz", model: "GLC", yr: "2015–", c: "🇩🇪", cat: "SUV", r: "commun" },
   { id: "mercedes-gle", brand: "Mercedes-Benz", model: "GLE", yr: "2015–", c: "🇩🇪", cat: "SUV", r: "commun" },
@@ -2686,9 +2707,9 @@ const CARS = [
   { id: "abarth-500e", brand: "Abarth", model: "500e", yr: "2023–", c: "🇮🇹", cat: "Citadine", r: "peucommun" },
   { id: "lancia-stratos", brand: "Lancia", model: "Stratos", yr: "1973–1978", c: "🇮🇹", cat: "Classique", r: "legendaire" },
   { id: "lancia-037", brand: "Lancia", model: "037", yr: "1982–1983", c: "🇮🇹", cat: "Classique", r: "legendaire" },
-  { id: "lancia-delta", brand: "Lancia", model: "Delta Integrale", yr: "1979–1994", c: "🇮🇹", cat: "Classique", r: "legendaire" },
+  { id: "lancia-delta", brand: "Lancia", model: "Delta Integrale", yr: "1983–1994", c: "🇮🇹", cat: "Classique", r: "legendaire" },
   { id: "lancia-fulvia", brand: "Lancia", model: "Fulvia", yr: "1963–1976", c: "🇮🇹", cat: "Classique", r: "rare" },
-  { id: "lancia-ypsilon", brand: "Lancia", model: "Ypsilon", yr: "1985–", c: "🇮🇹", cat: "Citadine", r: "commun" },
+  { id: "lancia-ypsilon", brand: "Lancia", model: "Ypsilon", yr: "1995–", c: "🇮🇹", cat: "Citadine", r: "commun" },
   { id: "alfa-33-stradale-og", brand: "Alfa Romeo", model: "33 Stradale (1967)", yr: "1967–1969", c: "🇮🇹", cat: "Classique", r: "legendaire" },
   { id: "alfa-montreal", brand: "Alfa Romeo", model: "Montreal", yr: "1970–1977", c: "🇮🇹", cat: "Classique", r: "rare" },
   { id: "alfa-gtv6", brand: "Alfa Romeo", model: "GTV6", yr: "1980–1987", c: "🇮🇹", cat: "Youngtimer", r: "rare" },
@@ -2927,7 +2948,7 @@ const CARS = [
   { id: "ford-focus-rs", brand: "Ford", model: "Focus RS", yr: "2002–2018", c: "🇺🇸", cat: "Sportive", r: "rare" },
   { id: "ford-fiesta-st", brand: "Ford", model: "Fiesta ST", yr: "2004–2023", c: "🇺🇸", cat: "Sportive", r: "peucommun" },
   { id: "ford-bronco", brand: "Ford", model: "Bronco", yr: "1966–", c: "🇺🇸", cat: "SUV", r: "peucommun" },
-  { id: "ford-f150", brand: "Ford", model: "F-150", yr: "1975–", c: "🇺🇸", cat: "SUV", r: "commun" },
+  { id: "ford-f150", brand: "Ford", model: "F-150", yr: "1975–", c: "🇺🇸", cat: "Pick-up", r: "commun" },
   { id: "chevrolet-corvette-c2", brand: "Chevrolet", model: "Corvette (C2)", yr: "1963–1967", c: "🇺🇸", cat: "Classique", r: "legendaire" },
   { id: "chevrolet-corvette-c3", brand: "Chevrolet", model: "Corvette (C3)", yr: "1968–1982", c: "🇺🇸", cat: "Youngtimer", r: "rare" },
   { id: "chevrolet-corvette-c7", brand: "Chevrolet", model: "Corvette (C7)", yr: "2014–2019", c: "🇺🇸", cat: "Supercar", r: "rare" },
@@ -2949,10 +2970,10 @@ const CARS = [
   { id: "tesla-model3", brand: "Tesla", model: "Model 3", yr: "2017–", c: "🇺🇸", cat: "Berline", r: "commun" },
   { id: "tesla-modely", brand: "Tesla", model: "Model Y", yr: "2020–", c: "🇺🇸", cat: "SUV", r: "commun" },
   { id: "tesla-models-plaid", brand: "Tesla", model: "Model S Plaid", yr: "2021–2026", c: "🇺🇸", cat: "Berline", r: "rare" },
-  { id: "tesla-cybertruck", brand: "Tesla", model: "Cybertruck", yr: "2023–", c: "🇺🇸", cat: "SUV", r: "rare" },
+  { id: "tesla-cybertruck", brand: "Tesla", model: "Cybertruck", yr: "2023–", c: "🇺🇸", cat: "Pick-up", r: "rare" },
   { id: "tesla-roadster", brand: "Tesla", model: "Roadster", yr: "2008–2012", c: "🇺🇸", cat: "Sportive", r: "rare" },
   { id: "lucid-air", brand: "Lucid", model: "Air", yr: "2021–", c: "🇺🇸", cat: "Berline", r: "rare" },
-  { id: "rivian-r1t", brand: "Rivian", model: "R1T", yr: "2021–", c: "🇺🇸", cat: "SUV", r: "rare" },
+  { id: "rivian-r1t", brand: "Rivian", model: "R1T", yr: "2021–", c: "🇺🇸", cat: "Pick-up", r: "rare" },
   { id: "saleen-s7", brand: "Saleen", model: "S7", yr: "2000–2009", c: "🇺🇸", cat: "Supercar", r: "legendaire" },
   { id: "hennessey-venom-f5", brand: "Hennessey", model: "Venom F5", yr: "2020–", c: "🇺🇸", cat: "Hypercar", r: "legendaire" },
   { id: "ssc-tuatara", brand: "SSC", model: "Tuatara", yr: "2020–", c: "🇺🇸", cat: "Hypercar", r: "legendaire" },
@@ -3110,7 +3131,7 @@ const CARS = [
   { id: "nissan-figaro", brand: "Nissan", model: "Figaro", yr: "1991", c: "🇯🇵", cat: "Youngtimer", r: "rare" },
   { id: "toyota-chaser", brand: "Toyota", model: "Chaser (JZX100)", yr: "1996–2001", c: "🇯🇵", cat: "Youngtimer", r: "rare" },
   { id: "toyota-century", brand: "Toyota", model: "Century", yr: "1967–", c: "🇯🇵", cat: "Berline", r: "legendaire" },
-  { id: "toyota-hilux", brand: "Toyota", model: "Hilux", yr: "1968–", c: "🇯🇵", cat: "SUV", r: "commun" },
+  { id: "toyota-hilux", brand: "Toyota", model: "Hilux", yr: "1968–", c: "🇯🇵", cat: "Pick-up", r: "commun" },
   { id: "toyota-rav4", brand: "Toyota", model: "RAV4", yr: "1994–", c: "🇯🇵", cat: "SUV", r: "commun" },
   { id: "honda-beat", brand: "Honda", model: "Beat (kei)", yr: "1991–1996", c: "🇯🇵", cat: "Roadster", r: "rare" },
   { id: "autozam-az1", brand: "Autozam", model: "AZ-1 (kei)", yr: "1992–1994", c: "🇯🇵", cat: "Sportive", r: "legendaire" },
@@ -3129,7 +3150,7 @@ const CARS = [
   { id: "chevrolet-impala-64", brand: "Chevrolet", model: "Impala (1964)", yr: "1961–1964", c: "🇺🇸", cat: "Classique", r: "rare" },
   { id: "buick-gnx", brand: "Buick", model: "GNX", yr: "1987", c: "🇺🇸", cat: "Youngtimer", r: "legendaire" },
   { id: "delorean-dmc12", brand: "DeLorean", model: "DMC-12", yr: "1981–1983", c: "🇺🇸", cat: "Youngtimer", r: "legendaire" },
-  { id: "ram-trx", brand: "Ram", model: "1500 TRX", yr: "2021–2024", c: "🇺🇸", cat: "SUV", r: "rare" },
+  { id: "ram-trx", brand: "Ram", model: "1500 TRX", yr: "2021–2024", c: "🇺🇸", cat: "Pick-up", r: "rare" },
   { id: "chrysler-300c", brand: "Chrysler", model: "300C", yr: "2004–2023", c: "🇺🇸", cat: "Berline", r: "peucommun" },
   // Roumanie
   { id: "dacia-sandero", brand: "Dacia", model: "Sandero", yr: "2007–", c: "🇷🇴", cat: "Citadine", r: "commun" },
@@ -3220,7 +3241,7 @@ const CARS = [
   { id: "ford-crown-victoria", brand: "Ford", model: "Crown Victoria", yr: "1992–2011", c: "🇺🇸", cat: "Berline", r: "peucommun" },
   { id: "ford-taurus-sho", brand: "Ford", model: "Taurus SHO", yr: "1989–1999", c: "🇺🇸", cat: "Youngtimer", r: "rare" },
   { id: "ford-explorer", brand: "Ford", model: "Explorer", yr: "1990–", c: "🇺🇸", cat: "SUV", r: "commun" },
-  { id: "ford-f150-raptor", brand: "Ford", model: "F-150 Raptor", yr: "2010–", c: "🇺🇸", cat: "SUV", r: "rare" },
+  { id: "ford-f150-raptor", brand: "Ford", model: "F-150 Raptor", yr: "2010–", c: "🇺🇸", cat: "Pick-up", r: "rare" },
   { id: "ford-mustang-mach-e", brand: "Ford", model: "Mustang Mach-E", yr: "2021–", c: "🇺🇸", cat: "SUV", r: "commun" },
   { id: "chevrolet-chevelle-ss", brand: "Chevrolet", model: "Chevelle SS", yr: "1964–1972", c: "🇺🇸", cat: "Classique", r: "legendaire" },
   { id: "chevrolet-nova-ss", brand: "Chevrolet", model: "Nova SS", yr: "1963–1976", c: "🇺🇸", cat: "Classique", r: "rare" },
@@ -3230,14 +3251,14 @@ const CARS = [
   { id: "chevrolet-k5-blazer", brand: "Chevrolet", model: "K5 Blazer", yr: "1969–1994", c: "🇺🇸", cat: "SUV", r: "rare" },
   { id: "chevrolet-suburban", brand: "Chevrolet", model: "Suburban", yr: "1935–", c: "🇺🇸", cat: "SUV", r: "peucommun" },
   { id: "chevrolet-tahoe", brand: "Chevrolet", model: "Tahoe", yr: "1995–", c: "🇺🇸", cat: "SUV", r: "peucommun" },
-  { id: "chevrolet-silverado", brand: "Chevrolet", model: "Silverado", yr: "1999–", c: "🇺🇸", cat: "SUV", r: "commun" },
+  { id: "chevrolet-silverado", brand: "Chevrolet", model: "Silverado", yr: "1999–", c: "🇺🇸", cat: "Pick-up", r: "commun" },
   { id: "chevrolet-corvette-c5", brand: "Chevrolet", model: "Corvette (C5)", yr: "1997–2004", c: "🇺🇸", cat: "Sportive", r: "rare" },
   { id: "chevrolet-corvette-c6", brand: "Chevrolet", model: "Corvette (C6)", yr: "2005–2013", c: "🇺🇸", cat: "Sportive", r: "rare" },
   { id: "dodge-charger-moderne", brand: "Dodge", model: "Charger (berline)", yr: "2006–2023", c: "🇺🇸", cat: "Berline", r: "peucommun" },
   { id: "dodge-charger-daytona-69", brand: "Dodge", model: "Charger Daytona (1969)", yr: "1969", c: "🇺🇸", cat: "Classique", r: "legendaire" },
   { id: "dodge-neon-srt4", brand: "Dodge", model: "Neon SRT-4", yr: "2003–2005", c: "🇺🇸", cat: "Sportive", r: "rare" },
   { id: "dodge-durango-srt", brand: "Dodge", model: "Durango SRT Hellcat", yr: "2021–", c: "🇺🇸", cat: "SUV", r: "rare" },
-  { id: "ram-1500", brand: "Ram", model: "1500", yr: "2010–", c: "🇺🇸", cat: "SUV", r: "commun" },
+  { id: "ram-1500", brand: "Ram", model: "1500", yr: "2010–", c: "🇺🇸", cat: "Pick-up", r: "commun" },
   { id: "plymouth-road-runner", brand: "Plymouth", model: "Road Runner", yr: "1968–1980", c: "🇺🇸", cat: "Classique", r: "legendaire" },
   { id: "plymouth-prowler", brand: "Plymouth", model: "Prowler", yr: "1997–2002", c: "🇺🇸", cat: "Roadster", r: "rare" },
   { id: "chrysler-pt-cruiser", brand: "Chrysler", model: "PT Cruiser", yr: "2000–2010", c: "🇺🇸", cat: "Citadine", r: "commun" },
@@ -3332,7 +3353,7 @@ const CARS = [
   { id: "peugeot-205-rallye", brand: "Peugeot", model: "205 Rallye", yr: "1988–1992", c: "🇫🇷", cat: "Youngtimer", r: "rare" },
   { id: "peugeot-106-rallye", brand: "Peugeot", model: "106 Rallye", yr: "1993–1998", c: "🇫🇷", cat: "Youngtimer", r: "rare" },
   { id: "peugeot-207", brand: "Peugeot", model: "207", yr: "2006–2012", c: "🇫🇷", cat: "Citadine", r: "commun" },
-  { id: "peugeot-j7", brand: "Peugeot", model: "J7", yr: "1965–1980", c: "🇫🇷", cat: "Classique", r: "rare" },
+  { id: "peugeot-j7", brand: "Peugeot", model: "J7 / J9", yr: "1965–1991", c: "🇫🇷", cat: "Classique", r: "rare" },
   { id: "peugeot-partner", brand: "Peugeot", model: "Partner", yr: "1996–", c: "🇫🇷", cat: "Utilitaire", r: "commun" },
   { id: "citroen-ami6", brand: "Citroën", model: "Ami 6", yr: "1961–1971", c: "🇫🇷", cat: "Classique", r: "rare" },
   { id: "citroen-dyane", brand: "Citroën", model: "Dyane", yr: "1967–1983", c: "🇫🇷", cat: "Classique", r: "peucommun" },
@@ -3396,7 +3417,7 @@ const CARS = [
   { id: "fiat-124-spider-2016", brand: "Fiat", model: "124 Spider (2016)", yr: "2016–2020", c: "🇮🇹", cat: "Roadster", r: "rare" },
   { id: "fiat-ducato", brand: "Fiat", model: "Ducato", yr: "1981–", c: "🇮🇹", cat: "SUV", r: "commun" },
   { id: "alfa-33", brand: "Alfa Romeo", model: "33", yr: "1983–1995", c: "🇮🇹", cat: "Youngtimer", r: "peucommun" },
-  { id: "alfa-145", brand: "Alfa Romeo", model: "145", yr: "1994–2001", c: "🇮🇹", cat: "Youngtimer", r: "peucommun" },
+  { id: "alfa-145", brand: "Alfa Romeo", model: "145 / 146", yr: "1994–2001", c: "🇮🇹", cat: "Youngtimer", r: "peucommun" },
   { id: "alfa-164", brand: "Alfa Romeo", model: "164", yr: "1987–1998", c: "🇮🇹", cat: "Berline", r: "rare" },
   { id: "alfa-166", brand: "Alfa Romeo", model: "166", yr: "1998–2007", c: "🇮🇹", cat: "Berline", r: "rare" },
   { id: "alfa-gt", brand: "Alfa Romeo", model: "GT (937)", yr: "2003–2010", c: "🇮🇹", cat: "Coupé", r: "peucommun" },
@@ -4041,6 +4062,12 @@ const CATEGORY_DESC = {
   "Classique": tr("cat.classique.desc"),
   "Youngtimer": tr("cat.youngtimer.desc"),
   "Course": tr("cat.course.desc"),
+  "Utilitaire": tr("cat.utilitaire.desc"),
+  "Compacte": tr("cat.compacte.desc"),
+  "Pick-up": tr("cat.pick-up.desc"),
+  "Monospace": tr("cat.monospace.desc"),
+  "Concept": tr("cat.concept.desc"),
+  "Piste": tr("cat.piste.desc"),
   "Non classé": tr("cat.non-classe.desc"),
 };
 /* Cases RETIRÉES de VARIANTS (22/12, AMELIORATIONS point 11) : chacune désignait une voiture qui a sa
@@ -4050,8 +4077,11 @@ const CATEGORY_DESC = {
 const VARIANTS_PROMUES = {
   "alfa-giulia": { "Quadrifoglio": "alfa-giulia-qv" },
   "vw-passat": { "B1-B4": "vw-passat-classique" },
+  "mercedes-classe-e": { "W124": "mercedes-w124" },
+  "mercedes-classe-s": { "W126": "mercedes-w126" },
   "opel-corsa": { "A": "opel-corsa-a", "B": "opel-corsa-b" },
   "fiat-punto": { "I": "fiat-punto-classique" },
+  "fiat-tipo": { "1988–1995 / 2015–": "fiat-tipo-2015" },
   "lambo-aventador": { "SVJ": "lambo-aventador-svj" },
   "lambo-huracan": { "STO / Tecnica": "lambo-huracan-sto" },
   "vw-transporter": { "T1": "vw-combi", "T2": "vw-combi", "T3": "vw-t3", "T4": "vw-t4" },
@@ -4144,8 +4174,8 @@ const VARIANTS = {
   "bmw-m2": ["F87", "G87"],
   "mercedes-classe-a": ["W168", "W169", "W176", "W177"],
   "mercedes-classe-c": ["W202", "W203", "W204", "W205", "W206"],
-  "mercedes-classe-e": ["W124", "W210", "W211", "W212", "W213"],
-  "mercedes-classe-s": ["W126", "W140", "W220", "W221", "W222", "W223"],
+  "mercedes-classe-e": ["W210", "W211", "W212", "W213", "W214"],
+  "mercedes-classe-s": ["W140", "W220", "W221", "W222", "W223"],
   "mercedes-classe-g": ["Anciens (W460-W463)", "W463 (2018+)"],
   "mercedes-sl": ["R107", "R129", "R230", "R231"],
   "mercedes-slk": ["R170", "R171", "R172"],
@@ -4262,6 +4292,7 @@ const VARIANTS = {
     "🇷🇺":tr("pays.ru"),
     "🏳️":tr("pays.nc"),
     "🇦🇺":tr("pays.au"),"🇧🇷":tr("pays.br"),"🇮🇳":tr("pays.in"),
+    "🇨🇭":tr("pays.ch"),"🇵🇱":tr("pays.pl"),"🇷🇸":tr("pays.rs"),
   };
 
   /* Trophées (24/12, point 26) : `val` lit les compteurs de computeStats(), `but` est le seuil. Rien
@@ -4454,7 +4485,7 @@ const VARIANTS = {
   };
   // Bump à chaque MAJ notable, en même temps que VERSION dans sw.js — sert de repère
   // pour toi et tes potes quand ils te remontent un bug ("ça plante en v3.1.0").
-  const APP_VERSION = "4.3.0";
+  const APP_VERSION = "4.4.0";
   let installPrompt = null;
 
   /* ---- Voitures « Non classé » : captures hors catalogue officiel ---- */
@@ -4692,8 +4723,10 @@ const VARIANTS = {
   /* Le Garage a deux faces (refonte du 23/12) : « Mes voitures » (statut `have`) et le « Catalogue »
      (`all`, ou `missing` : seulement celles qui manquent). Pas encore choisi : mes voitures s'il y en a. */
   const statutActif = () => state.status || (prisesRecentes().length ? "have" : "all");
-  const TRIS_MES = ["recent", "rarity", "brand", "az"], TRIS_CAT = ["brand", "rarity", "courantes", "az"];
-  const trisPossibles = () => statutActif() === "have" ? TRIS_MES : TRIS_CAT;
+  /* Pas de tri par année : une fiche couvre souvent plusieurs générations (Golf, 1974–), la voiture photographiée
+     se rangerait à l'année de la première. La puissance vient des fiches : sans leur module, elle n'est pas proposée. */
+  const TRIS_MES = ["recent", "premieres", "rarity", "puissance", "brand", "az"], TRIS_CAT = ["brand", "rarity", "courantes", "az"];
+  const trisPossibles = () => statutActif() === "have" ? TRIS_MES.filter(t => t !== "puissance" || window.GMSpecs) : TRIS_CAT;
   const triActif = () => trisPossibles().includes(state.sort) ? state.sort
     : statutActif() === "have" ? "recent" : prisesRecentes().length ? "brand" : "courantes";
   /* À rareté égale, « Plus courantes » commence par les marques du pays du téléphone (fr-FR → 🇫🇷,
@@ -4711,9 +4744,22 @@ const VARIANTS = {
     const n = normalizeText(saisie), brut = saisie.trim().toLowerCase();
     return new Map(pool.filter(c => { const nom = `${c.brand} ${c.model} ${nomModele(c)}`; return nom.toLowerCase().includes(brut) || (n && normalizeText(nom).includes(n)); }).map(c => [c.id, 0]));
   }
+  /* Motorisation que la fiche montre : celle choisie, sinon la première. Un seul endroit la résout (fiche et tri par puissance). */
+  function motoActive(fiche, id) {
+    const sel = (state.motoSel && state.motoSel[id]) || {}, type = fiche.motorisations.find(t => t.id === sel.type) || fiche.motorisations[0];
+    return type ? { type, variant: type.variants.find(v => v.id === sel.variantId) || type.variants[0] } : null;
+  }
+  /* Puissance lue dans la fiche, la même que celle qu'elle affiche ; `null` si elle n'est pas publiée. */
+  function puissanceDe(id) {
+    const fiche = window.GMSpecs && typeof window.GMSpecs.fichePourInterface === "function" ? window.GMSpecs.fichePourInterface(id) : null;
+    const moto = fiche && motoActive(fiche, id), ch = moto ? moto.variant.ch : fiche && fiche.technique.ch;
+    return ch ? { ch, flou: ((moto ? moto.variant.flou : fiche.flou) || []).includes("ch") } : null;
+  }
   function visibleCars(statut = statutActif()) {
     const tri = triActif();
     const q = state.q.trim();
+    const priseLe = (c) => String(state.spots.get(c.id)?.at || ""), recentes = (a, b) => priseLe(b).localeCompare(priseLe(a));
+    const forces = new Map(tri === "puissance" ? [...state.spots.keys()].map(id => [id, puissanceDe(id)?.ch || 0]) : []);   // une fois par voiture, pas à chaque comparaison
     // Les « Non classé » ne rejoignent la grille QUE sur recherche explicite (DT-19).
     // Hors recherche, elles fausseraient les compteurs de complétude, qui portent par
     // définition sur les 927 entrées du catalogue officiel.
@@ -4731,7 +4777,9 @@ const VARIANTS = {
     }).sort((a,b) => {
       if (rangs && rangs.get(a.id) !== rangs.get(b.id)) return rangs.get(a.id) - rangs.get(b.id);      // « golf » : la Golf d'abord, puis les GTI
       if (tri==="brand") return a.brand.localeCompare(b.brand) || nomModele(a).localeCompare(nomModele(b));
-      if (tri==="recent") return String(state.spots.get(b.id)?.at || "").localeCompare(String(state.spots.get(a.id)?.at || ""));
+      if (tri==="recent") return recentes(a, b);
+      if (tri==="premieres") return !priseLe(a) - !priseLe(b) || recentes(b, a);                       // sans date : à la fin, dans les deux sens
+      if (tri==="puissance") return (forces.get(b.id) || 0) - (forces.get(a.id) || 0) || recentes(a, b);
       if (tri==="az") return nomModele(a).localeCompare(nomModele(b));
       if (tri==="courantes") return rRank(a.r)-rRank(b.r) || (b.c===drapeauLocal)-(a.c===drapeauLocal) || a.brand.localeCompare(b.brand) || nomModele(a).localeCompare(nomModele(b));
       return rRank(b.r)-rRank(a.r) || a.brand.localeCompare(b.brand) || nomModele(a).localeCompare(nomModele(b)); // rareté
@@ -4890,7 +4938,7 @@ const VARIANTS = {
      « Complétude par pays », n'avait jusqu'ici AUCUN contrôle visible pour le voir ou le retirer.
      La feuille de choix vit dans #overlay (bouton retour du téléphone : rien à ajouter). Les
      valeurs acceptées sont celles des listes du catalogue (`brands`, `countries`, `cats`). */
-  const TRIS = [["recent", tr("tri.recent"), tr("tri.recent.sous")], ["rarity", tr("tri.rarete"), tr("tri.rarete.sous")], ["courantes", tr("tri.courantes"), tr("tri.courantes.sous")], ["brand", tr("tri.marque"), tr("tri.marque.sous")], ["az", tr("tri.modele"), tr("tri.modele.sous")]];
+  const TRIS = [["recent", tr("tri.recent"), tr("tri.recent.sous")], ["premieres", tr("tri.premieres"), tr("tri.premieres.sous")], ["rarity", tr("tri.rarete"), tr("tri.rarete.sous")], ["puissance", tr("tri.puissance"), tr("tri.puissance.sous")], ["courantes", tr("tri.courantes"), tr("tri.courantes.sous")], ["brand", tr("tri.marque"), tr("tri.marque.sous")], ["az", tr("tri.modele"), tr("tri.modele.sous")]];
   const LISTES_FILTRE = { brand: brands, country: countries, cat: cats, rarity: ["all", ...RARITY_ORDER] };
   const TITRES_FILTRE = { brand: tr("filtre.brand"), country: tr("filtre.country"), cat: tr("filtre.cat"), rarity: tr("tri.rarete"), sort: tr("filtre.sort") };
   /* Filtres gardés pour la SESSION (04/12) : un rechargement — dont celui qui suit un
@@ -4935,13 +4983,23 @@ const VARIANTS = {
   function effacerFiltres() { Object.assign(state, { q: "", brand: "all", country: "all", cat: "all", rarity: "all", fav: false }); }
   function filtresHTML() {
     const mes = statutActif() === "have";
-    const puce = (k, id) => { const on = k !== "sort" && state[k] !== "all";
-      return `<button class="sx-puce${on ? " on" : ""}" id="${id}" data-sx="${k}" data-valeur="${escapeHtml(k === "sort" ? triActif() : state[k])}" aria-haspopup="dialog" aria-label="${escapeHtml(TITRES_FILTRE[k])} : ${escapeHtml(valeurFiltre(k))}">
-        ${k === "sort" ? icon("tri","icon") : ""}<b>${escapeHtml(on || k === "sort" ? valeurFiltre(k) : TITRES_FILTRE[k])}</b>${k === "sort" ? "" : icon("chevrondown","icon")}</button>`; };
+    const puce = (k, id) => { const on = state[k] !== "all";
+      return `<button class="sx-puce${on ? " on" : ""}" id="${id}" data-sx="${k}" data-valeur="${escapeHtml(state[k])}" aria-haspopup="dialog" aria-label="${escapeHtml(TITRES_FILTRE[k])} : ${escapeHtml(valeurFiltre(k))}">
+        <b>${escapeHtml(on ? valeurFiltre(k) : TITRES_FILTRE[k])}</b>${icon("chevrondown","icon")}</button>`; };
     const cherche = !mes && (nbCherchees() || statutActif() === "cherche") ? `<button class="sx-puce${statutActif() === "cherche" ? " on" : ""}" data-status="${statutActif() === "cherche" ? "all" : "cherche"}" aria-pressed="${statutActif() === "cherche"}">${icon("search","icon")}<b>${tr("cherche.liste", { n: nbCherchees() })}</b></button>` : "";
     const bascule = mes ? `<button class="sx-puce${state.fav ? " on" : ""}" data-fav="1" aria-pressed="${state.fav}">${icon("star","icon")}<b>${tr("onglet.favoris")}</b></button>`
       : `<button class="sx-puce${statutActif() === "missing" ? " on" : ""}" data-status="${statutActif() === "missing" ? "all" : "missing"}" aria-pressed="${statutActif() === "missing"}"><b>${tr("coll.statut.manquantes")}</b></button>${statutActif() === "cherche" ? "" : cherche}`;
-    return `<div class="sx-filtres">${filtreActif() ? `<button class="sx-puce sx-efface" data-efface="1" aria-label="${tr("coll.effacer")}">${icon("x","icon")}</button>` : ""}${statutActif() === "cherche" ? cherche : ""}${puce("brand","brandSel")}${puce("rarity","raritySel")}${bascule}${puce("country","countrySel")}${puce("cat","catSel")}${puce("sort","sortSel")}</div>`;
+    return `<div class="sx-filtres">${filtreActif() ? `<button class="sx-puce sx-efface" data-efface="1" aria-label="${tr("coll.effacer")}">${icon("x","icon")}</button>` : ""}${statutActif() === "cherche" ? cherche : ""}${puce("brand","brandSel")}${puce("rarity","raritySel")}${bascule}${puce("country","countrySel")}${puce("cat","catSel")}</div>`;
+  }
+  /* Le tri a sa ligne, au-dessus de la liste (25/12, « on peut pas trier par rareté, par date ? »). Dernière pastille d'une
+     rangée qui défile, il était hors de l'écran : on ne trie pas avec un bouton qu'on ne voit pas. À droite, le compte. */
+  const ligneTriHTML = (compte = "") => `<div class="sx-ligne"><button class="sx-tri" id="sortSel" data-sx="sort" data-valeur="${escapeHtml(triActif())}" aria-haspopup="dialog" aria-label="${escapeHtml(`${tr("tri.trier")} ${valeurFiltre("sort")}`)}">
+        ${icon("tri","icon")}<span>${tr("tri.trier")}</span><b>${escapeHtml(valeurFiltre("sort"))}</b>${icon("chevrondown","icon")}</button>${compte ? `<span class="count-line">${compte}</span>` : ""}</div>`;
+  /* Ce que le tri compare s'écrit sous chaque voiture : l'ordre s'explique de lui-même. Rien pour la marque et le modèle, déjà lisibles. */
+  const fmtJour = (iso) => { const d = new Date(iso); return !iso || isNaN(d) ? "" : d.toLocaleDateString(GMI18n.locale, d.getFullYear() === new Date().getFullYear() ? { day:"numeric", month:"short" } : { month:"short", year:"numeric" }); };
+  function critereTri(rec) {
+    const tri = triActif(), p = tri === "puissance" ? puissanceDe(rec.carId) : null;
+    return tri === "recent" || tri === "premieres" ? fmtJour(rec.at) : tri === "rarity" ? RARITY[CARS_BY_ID[rec.carId].r].label : p ? `${p.flou ? "≈ " : ""}${puissanceTexte(p.ch)}` : "";
   }
   let sxOuvert = null;                 // filtre dont la feuille est ouverte (ou "une")
   function ouvrirFeuilleSx(k, titre, corps) {
@@ -5089,11 +5147,12 @@ const VARIANTS = {
   }, true);
 
   /* Carte voiture : photo en largeur, puis nom et marque. `attrs` porte l'action (data-car, ou
-     data-une-car dans la feuille « À la une ») ; `sous` remplace la marque quand elle va de soi. */
-  function vignetteHTML(rec, attrs, sous, grande) {
+     data-une-car dans la feuille « À la une ») ; `sous` remplace la marque quand elle va de soi ; `critere`, à
+     droite, dit ce que le tri compare. */
+  function vignetteHTML(rec, attrs, sous, grande, critere = "") {
     const c = CARS_BY_ID[rec.carId], p = cover(rec);
     return `<button class="gx-vg${grande ? " grande" : ""}" ${attrs} style="--c:${rColor(c.r)}"><span class="gx-vg-ph${grande ? " cadre" : ""}"${grande ? ` style="${styleCadre(p)}"` : ""}>${p ? `<img src="${p}" alt="" loading="lazy" />` : `<span class="gx-vg-vide">${icon("car","icon")}</span>`}${rec.favorite ? `<span class="cfav">${icon("star")}</span>` : ""}</span>
-      <b>${escapeHtml(nomModele(c))}</b><span class="gx-vg-m"><i></i><span>${sous || escapeHtml(c.brand)}</span></span></button>`;
+      <b>${escapeHtml(nomModele(c))}</b><span class="gx-vg-m"><i></i><span>${sous || escapeHtml(c.brand)}</span>${critere ? `<em>${escapeHtml(critere)}</em>` : ""}</span></button>`;
   }
 
   /* Un objectif PROCHE (le rang suivant) à la place de « 0 % complet ». Mène aux défis. */
@@ -5215,8 +5274,8 @@ const VARIANTS = {
       return `<div class="empty">${icon(mes && !filtre ? "car" : "search")}<p class="t">${t}</p><p class="s">${s}</p></div>`;
     }
     /* Mes voitures : mes photos, la première en grand. */
-    if (mes) return `<div class="gr-mes">${list.map((c, i) => vignetteHTML(state.spots.get(c.id), `data-car="${escapeHtml(c.id)}"`, "", i === 0)).join("")}</div>`;
-    const compte = filtre || ["missing", "cherche"].includes(statutActif()) ? `<div class="count-line">${tr("coll.compte", { n: list.length, garage: list.filter(c => has(c.id)).length })}</div>` : "";
+    if (mes) return `${ligneTriHTML(filtre ? tr("sx.nVoitures", { n: list.length }) : "")}<div class="gr-mes">${list.map((c, i) => { const r = state.spots.get(c.id); return vignetteHTML(r, `data-car="${escapeHtml(c.id)}"`, "", i === 0, critereTri(r)); }).join("")}</div>`;
+    const compte = ligneTriHTML(["missing", "cherche"].includes(statutActif()) ? tr("coll.modeles", { n: list.length }) : filtre ? tr("coll.compte", { n: list.length, garage: list.filter(c => has(c.id)).length }) : "");
     /* Une recherche se lit de la plus proche à la plus lointaine : rangée par marque, « golf » ne montrait que les six plus rares, sans la Golf. */
     if (triActif() !== "brand" || state.brand !== "all" || state.q.trim()) return `${compte}<div class="grid">${list.map(c => carCard(c, state.brand === "all")).join("")}</div>`;
     /* Catalogue par marque : les miennes d'abord. Six voitures par marque (les miennes, puis les plus
@@ -5580,7 +5639,7 @@ const VARIANTS = {
     const r = draft.resultat, T = TXT_P0;
     // Piste : marque au-dessus, modèle en gras, % et une jauge fine (la marge se LIT, elle ne se calcule pas).
     const cand = (x) => { const c = CARS_BY_ID[x.id], p = pctP0(x);
-      return `<button class="p0-cand" data-cap="choix" data-id="${escapeHtml(x.id)}"><span class="ix-cand-tx"><small>${c.c} ${escapeHtml(c.brand)}</small><b>${escapeHtml(nomModele(c))}</b></span><span class="pc">${p} %</span><i class="ix-cand-j" style="width:${p}%" aria-hidden="true"></i></button>`; };
+      return `<button class="p0-cand" data-cap="choix" data-id="${escapeHtml(x.id)}"><span class="ix-cand-tx"><small>${c.c} ${escapeHtml(c.brand)} · ${escapeHtml(c.yr)}</small><b>${escapeHtml(nomModele(c))}</b></span><span class="pc">${p} %</span><i class="ix-cand-j" style="width:${p}%" aria-hidden="true"></i></button>`; };
     const manuel = (principal) => `<button class="btn${principal ? " red" : ""}" data-cap="manuel"${principal ? "" : ""}>${T.manuel}</button>`;
     const nonClasse = `<button class="p0-lien" data-cap="nonclasse">${T.nonClasse}</button>`;
     if (r.type === "confirme") {
@@ -5917,7 +5976,7 @@ const VARIANTS = {
     montrerResultat(cands, dernierIA);
   }
   function montrerResultat(cands, ia) {
-    const valid = cands.filter(c => CARS_BY_ID[c.id] && !CARS_BY_ID[c.id].custom).slice(0, 3);
+    const valid = cands.filter(c => CARS_BY_ID[c.id] && !CARS_BY_ID[c.id].custom).slice(0, 5);      // trois, ou jusqu'à cinq quand elles portent le même nom (gm-matcher.js)
     draft.candidates = valid.map(c => c.id);
     let type;
     if (ia.erreur) type = "erreur";
@@ -6367,8 +6426,7 @@ const VARIANTS = {
       ? { types: fiche.motorisations } : null;
 
     if (motoData) {
-      const type = motoData.types.find(t => t.id === sel.type) || motoData.types[0];
-      const variant = type.variants.find(v => v.id === sel.variantId) || type.variants[0];
+      const { type, variant } = motoActive(fiche, c.id);
 
       // Dérive un pseudo-INFO depuis la variante choisie : le reste du rendu
       // (rows plus bas) n'a rien à savoir de MOTOR_SPECS.

@@ -44,11 +44,30 @@
              devient plus sa version rare ; « megane », « mx5 », « vw » trouvent enfin. 29 voitures de plus.
    v20.237.0 — 35 voitures de plus (Saxo, V70, Grand Cherokee, Tourneo Connect, Model S…). Reconnaissance : « A6 Avant e-tron »
              n'est plus prise pour une A6 (gm-matcher.js 1.1.1).
+   v20.238.0 — Garage : le tri se voit d'emblée (« Trier », au-dessus de la liste), premières prises et puissance en plus, le critère
+             écrit sous chaque voiture. « Non classé » : proposées sur l'Accueil et le Garage seulement, et mieux reconnues.
+             « Porsche GT3 R » n'est plus prise pour la GT3 de route (gm-matcher.js 1.1.2).
+   v20.239.0 — Six voitures de plus : Ford Falcon, Cadillac De Ville, Austin-Healey 100, Aston Martin Rapide, Citroën Acadiane,
+             Rondeau M382.
+   v20.240.0 — 168 anciennes de plus : Peugeot 403 et 505, Renault 12, Triumph TR, MGA, Alfa Giulia, Mercedes /8, BMW 2002, Jeep Willys,
+             Volvo 740… 1 460 en tout. Une version de course (« C4 WRC ») n'est plus prise pour la voiture de route (gm-matcher.js 1.2.0).
+   v20.241.0 — 159 voitures de rue de plus, d'aujourd'hui et des années 1990 : Ioniq, Smart #1, Polestar 4, MG5, Optima, Starlet, Terrano,
+             CR-Z, Lancer, Lancia Thema… 1 619 en tout. Un nom porté par deux voitures (« Tipo », « 600 ») montre les deux.
+   v20.242.0 — 304 voitures de plus : la fin de la rue (Audi Coupé et S2, Subaru Impreza, Honda Legend, Lexus LS, Daewoo, SsangYong, NIO,
+             Zeekr…), le circuit (Oreca 07, 488 GT3, C4 WRC, 306 Maxi, Porsche 908, Sauber C9…), des supercars (McLaren 650S, 296 Speciale,
+             849 Testarossa, Valhalla, Reventón…) et des classiques. 1 923 en tout. « 458 Spider », « 296 GTS », « Continental GTC » ou
+             « DBX707 » sont reconnues d'office, et « 849 Testarossa », « Countach LPI 800-4 » ou « R34 GT-R » ne deviennent plus une autre
+             voiture (gm-matcher.js 1.4.0). Les électriques n'affichent plus « moteur électrique électrique ».
+   v20.243.0 — 154 voitures de plus, surtout des anciennes : Classe S W116 et W126, BMW 2800, 2000 CS et 328, Audi Super 90, Ford Taunus 17M,
+             Facel Vega, Bugatti Type 51, Saab 900, Datsun 280ZX, Buick Grand National, Dodge Ram… 2 077 en tout. Elles se trouvent par leur
+             nom de version (« 280 SE », « 122 S », « 2107 »), et « Classe A 180 » ou « Golf 1300 » ne deviennent pas pour autant une ancienne
+             qui ne s'appelle que par un nombre (gm-matcher.js 1.5.0). Quand l'app hésite, les années aident à choisir. Le filtre « Pick-up »
+             montre aussi F-150, Hilux, Silverado et Ram.
              Le numéro DOIT être incrémenté à chaque modification d'un fichier
              mis en cache, sinon l'ancienne copie est resservie indéfiniment.
 */
 
-const VERSION = "garage-v20.237.0";
+const VERSION = "garage-v20.243.0";
 
 /* ESSENTIEL : sans ces fichiers, l'app ne démarre pas hors-ligne.
    Mis en cache de façon atomique — si l'un manque, l'installation doit échouer
