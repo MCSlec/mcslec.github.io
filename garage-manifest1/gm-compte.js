@@ -49,7 +49,7 @@
 (function (global) {
   'use strict';
 
-  const VERSION_COMPTE = '2.12.0';
+  const VERSION_COMPTE = '2.12.1';
   /* Textes (04/12) : [français, anglais], branchés sur le moteur de langue d'index.html
      (GMI18n). Un index.html plus ancien encore en cache n'a pas ce moteur : le module parle
      alors français, comme avant — jamais une clé brute. Préfixe imposé : « compte. ». */
@@ -847,7 +847,7 @@
         logo_alignment: 'left', locale: LANGUE, width: Math.max(200, Math.min(400, zone.clientWidth || 300)) });
     } catch (_) {
       if (zone.isConnected) zone.closest('.srow').remove();
-      dire(tr('compte.google.indispo'));
+      dire(tr('compte.google.indispo'), true);
     }
   }
   async function surReponseGoogle(reponse) {
@@ -861,7 +861,9 @@
     }
   }
   function rafraichir() { const p = document.getElementById('gcp-compte'); if (p) { p.remove(); } greffer(); montrerMessage(); }
-  function dire(t) { message = t; const m = document.getElementById('gcp-msg'); if (m) { m.textContent = t; placerMessage(); montrerMessage(); } }
+  /* `discret` : le message ne répond à aucun geste. Il s'écrit à sa place sans faire défiler la page : hors ligne ou avec un
+     bloqueur, « Connexion Google indisponible » faisait atterrir au milieu des Réglages rien qu'en les ouvrant (24/12). */
+  function dire(t, discret) { message = t; const m = document.getElementById('gcp-msg'); if (m) { m.textContent = t; placerMessage(); if (!discret) montrerMessage(); } }
   /* F-9 (19/11, constaté en production : « Sauvegarder ne me dit rien »). Le message vivait
      en BAS du panneau, sous « Supprimer mon compte » : hors de l'écran, et derrière le
      bandeau partenaire fixé en bas. Il se place désormais sous la ligne du bouton touché

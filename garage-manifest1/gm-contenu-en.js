@@ -4964,6 +4964,64 @@
     "eae6ea2d": "A simple, roomy saloon between the Fabia and the Octavia. Its name comes from models of the 1930s and 1980s. Figures: Rapid 1.2 TSI 105.",
     /* nissan-almera */
     "aa343139": "Nissan's sensible compact, replaced by the Qashqai: a bet that changed the whole industry. Figures: Almera 1.5 dCi.",
+    /* toyota-verso */
+    "78132306": "The MPV that followed the Corolla Verso, with five or seven seats. Its 1.6 diesel comes from BMW, a first for a Toyota. Figures: Verso 1.6 D-4D 112.",
+    /* opel-combo */
+    "507860ed": "A van that also became a family car with the Combo Life. Since 2018 it has shared everything with the Citroën Berlingo and Peugeot Rifter. Figures: Combo Life 1.5 D 100.",
+    /* opel-vivaro */
+    "ecab6a6c": "The Renault Trafic's twin for two generations, then the Citroën Jumpy's from 2019. Figures: Vivaro A 2.0 CDTI 115.",
+    /* audi-q6-e-tron */
+    "0c24cb74": "The first Audi on an electric platform developed with Porsche and shared with the Macan. Figures: Q6 e-tron performance, two-wheel drive.",
+    /* vw-crafter */
+    "565fcd67": "The first Crafter was a Mercedes Sprinter with a Volkswagen engine, built in the same factories. The second is all Volkswagen, and made in Poland. Figures: Crafter L3H2 2.0 TDI 140.",
+    /* vw-tayron */
+    "35f08e6a": "The Tiguan Allspace's successor: a longer Tiguan, with seven seats as an option. Figures: Tayron 1.5 eTSI 150.",
+    /* citroen-jumpy */
+    "7ad4170e": "Citroën's mid-size van, twin of the Peugeot Expert. In the United Kingdom it is called the Dispatch. Figures: Jumpy II 2.0 HDi 120.",
+    /* citroen-jumper */
+    "e0837ca8": "Citroën's big van, twin of the Peugeot Boxer and Fiat Ducato. Many motorhomes are built on this base. Figures: Jumper L2H2 2.2 HDi 130.",
+    /* citroen-nemo */
+    "e1ff5d15": "A mini van developed with Fiat and Peugeot, built in Bursa, Turkey. Figures: Nemo Multispace 1.3 HDi 75.",
+    /* citroen-evasion */
+    "ad96e985": "Citroën's first big MPV, twin of the Peugeot 806, Fiat Ulysse and Lancia Zeta. The C8 replaced it. Figures: Evasion 2.0 HDi 110.",
+    /* peugeot-bipper */
+    "31d4b1a7": "Twin of the Citroën Nemo and Fiat Fiorino. The Bipper Tepee is its five-seat version with windows. Figures: Bipper Tepee 1.3 HDi 75.",
+    /* peugeot-4008 */
+    "acab6886": "An SUV built in Japan by Mitsubishi on the ASX's platform, like the Citroën C4 Aircross. Figures: 4008 1.6 HDi 115 with four-wheel drive.",
+    /* ford-transit-custom */
+    "254faf53": "The mid-size Transit. The Tourneo Custom is its passenger version. Figures: Tourneo Custom L1 2.2 TDCi 125.",
+    /* fiat-croma */
+    "fb127118": "The first Croma, styled by Giugiaro, shared its platform with the Saab 9000, Lancia Thema and Alfa Romeo 164. The second, in 2005, is a big raised estate. Figures: Croma II 1.9 Multijet 150.",
+    /* hyundai-i40 */
+    "c0007946": "Hyundai's big family car, sold first as an estate, then as a saloon. Figures: i40 saloon 1.7 CRDi 115.",
+    /* hyundai-ix20 */
+    "8092a0b0": "A small MPV sold only in Europe, twin of the Kia Venga. Figures: ix20 1.4 CRDi 90.",
+    /* kia-venga */
+    "9fc20a1b": "Kia's small MPV, built in the Czech Republic, then in Slovakia. It shares everything with the Hyundai ix20. Figures: Venga 1.4 CRDi 90.",
+    /* kia-carens */
+    "9cb53ffb": "Kia's family MPV, with five or seven seats. Figures: Carens III 1.7 CRDi 115.",
+    /* seat-toledo */
+    "63f66d4c": "SEAT's saloon, born in 1991. The fourth is a Škoda Rapid with a SEAT badge, built by Škoda. Figures: Toledo IV 1.6 TDI 105.",
+    /* skoda-roomster */
+    "37475b76": "A Fabia at the front, a leisure van at the back: the window line changes height between the two. Figures: Roomster 1.6 TDI 90.",
+    /* volvo-s90 */
+    "893c768d": "Volvo's big saloon. The name appeared in 1996 on the old 960, then returned in 2016; production has since moved from Sweden to China. Figures: S90 D4.",
+    /* volvo-c70 */
+    "a0e656dd": "First a coupé and a soft-top convertible, then a convertible with a three-piece hard top. Built in Uddevalla, Sweden. Figures: C70 II T5 220.",
+    /* mazda-mx30 */
+    "7145305a": "The first mass-produced electric Mazda. Its rear doors open backwards, as on the RX-8. Figures: MX-30 e-Skyactiv 145.",
+    /* suzuki-celerio */
+    "431702d4": "The Alto's replacement, built in Thailand for Europe. Figures: Celerio 1.0.",
+    /* mitsubishi-colt */
+    "25c650f8": "The 2004 Colt shares its platform with the first Smart ForFour; both came from the same factory in the Netherlands. The 2023 one is a Renault Clio under another badge. Figures: 2004 Colt 1.3.",
+    /* chevrolet-aveo */
+    "448b865c": "The Daewoo Kalos under another name: in Europe it became the Chevrolet Kalos in 2005, then the Aveo. Figures: Aveo 1.2 16V 84.",
+    /* renault-fluence */
+    "884f7488": "A Mégane with a boot, built in Bursa, Turkey. Its electric version, the Z.E., could swap its battery at a station. Figures: Fluence 1.5 dCi 110.",
+    /* renault-wind */
+    "12c50cc8": "A small roadster derived from the Twingo. Its one-piece hard top swings back and stows in 12 seconds. Figures: Wind 1.2 TCe 100.",
+    /* renault-latitude */
+    "a2be21ae": "Renault's big saloon after the Vel Satis. Built in South Korea, where it is called the Samsung SM5. Figures: Latitude 2.0 dCi 150.",
   };
-  global.GMContenuEN = Object.freeze({ textes: Object.freeze(TEXTES), n: 3721 });
+  global.GMContenuEN = Object.freeze({ textes: Object.freeze(TEXTES), n: 3750 });
 })(typeof window !== 'undefined' ? window : globalThis);

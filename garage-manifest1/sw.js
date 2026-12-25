@@ -38,11 +38,15 @@
              partage d'une photo vers l'app (POST ./partage, plus bas), politique de sécurité (CSP).
    v20.233.0 — Nouvelle adresse des deux serveurs (reconnaissance, comptes). Rien d'autre ne change.
    v20.234.0 — Réglages › Avancé : « Fréquentation », des totaux par jour lus sur le serveur de reconnaissance.
+   v20.235.0 — Un écran redessiné garde la place du joueur (listes, carte, Réglages hors ligne) ; carte quittée en
+             plein zoom ; fenêtres et mesures lisibles par un lecteur d'écran. Aucune donnée ne change.
+   v20.236.0 — Reconnaissance et recherche (gm-matcher.js 1.1.0) : les noms de la rue mènent à leur fiche, une voiture absente ne
+             devient plus sa version rare ; « megane », « mx5 », « vw » trouvent enfin. 29 voitures de plus.
              Le numéro DOIT être incrémenté à chaque modification d'un fichier
              mis en cache, sinon l'ancienne copie est resservie indéfiniment.
 */
 
-const VERSION = "garage-v20.234.0";
+const VERSION = "garage-v20.236.0";
 
 /* ESSENTIEL : sans ces fichiers, l'app ne démarre pas hors-ligne.
    Mis en cache de façon atomique — si l'un manque, l'installation doit échouer

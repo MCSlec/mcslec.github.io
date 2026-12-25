@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <!-- D'où un script a le droit de venir (24/12). Les empreintes sont celles des scripts écrits dans cette page :
      après toute modification, `node banc-csp.js - -maj` (sans l'espace), sinon l'app ne démarre plus. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8AUTAMYDNr2m3S1NPfefv36a5g0zE3Ism8OIN4B9cTA=' 'sha256-P6WzublWZXi5Nq9QcsErB+5jhsvH06YcvxhI1PaZPbk=' 'sha256-T97JxGH3f3crl+15rCiDlnzq4LG0yalZEAQb9nicskk=' 'sha256-RAo2I4/+ja0bE4C+p27yqeOQ7gCYDMFJKyFOGhPnTUM=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-b/WzdHffisZ5b9EKLs9/s6uVyWgbBdqJvvs6Z2AIn2w=' 'sha256-VP8blJ5wpe3bL+SUu2TAVVxOhTVL1bFvowWUlFpZCts=' 'sha256-T97JxGH3f3crl+15rCiDlnzq4LG0yalZEAQb9nicskk=' 'sha256-xxmAgCs5hlLOHVaAz6ErWJOF7/XzsWUDHjNQBI35aqE=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Garage Manifest</title>
 <meta name="description" content="Ta collection de voitures : photographie celles que tu croises, complète ton garage par rareté et par marque." />
@@ -105,7 +105,8 @@
     v = forme(v, p && p.n);
     if (v == null) v = forme(e[0], p && p.n);
     if (!p) return String(v);
-    return String(v).replace(/\{(\w+)\}/g, function (m, k) { return p[k] != null ? p[k] : m; });
+    /* `n` et `total` sont des comptes, jamais une année : « 1 251 voitures », « 1,251 cars ». Le nombre reste un nombre pour le pluriel. */
+    return String(v).replace(/\{(\w+)\}/g, function (m, k) { return p[k] == null ? m : (k === "n" || k === "total") && typeof p[k] === "number" && p[k] >= 1000 ? window.GMI18n.nombre(p[k]) : p[k]; });
   }
   function ajouter(d) { for (var k in d) if (Object.prototype.hasOwnProperty.call(d, k)) DICO[k] = d[k]; }
   document.documentElement.lang = langue;
@@ -356,6 +357,9 @@
   .search{ position:relative; flex:1 1 100%; }
   .search .icon{ position:absolute; left:14px; top:50%; transform:translateY(-50%); color:var(--muted2); width:18px; height:18px; }
   .search input{ width:100%; min-height:46px; padding:10px 14px 10px 42px; border:1px solid var(--line); background:var(--panel2); border-radius:14px; font-size:15px; -webkit-appearance:none; appearance:none; }
+  /* La croix du navigateur est bleu foncé, presque invisible en sombre : la même, à la teinte des icônes. */
+  input[type="search"]::-webkit-search-cancel-button{ -webkit-appearance:none; appearance:none; width:26px; height:26px; margin:0 -6px 0 6px; cursor:pointer;
+    background:linear-gradient(45deg,transparent 45%,var(--muted2) 45% 55%,transparent 55%) center/12px 12px no-repeat,linear-gradient(-45deg,transparent 45%,var(--muted2) 45% 55%,transparent 55%) center/12px 12px no-repeat; }
   input:focus, select:focus, textarea:focus{ outline:none; border-color:var(--red); }
 
   /* ---------- Mes voitures : mes photos ---------- */
@@ -493,6 +497,7 @@
   /* ---------- Overlays / sheets ---------- */
   .scrim{ position:fixed; inset:0; z-index:50; background:rgba(0,0,0,.72); backdrop-filter:blur(3px); display:flex; align-items:flex-end; justify-content:center; }
   @media(min-width:600px){ .scrim{ align-items:center; padding:16px; } }
+  .sheet:focus{ outline:none; }
   .sheet{ width:100%; max-width:560px; max-height:92vh; background:var(--panel); border:1px solid var(--line2); border-radius:16px 16px 0 0; display:flex; flex-direction:column; overflow:hidden; }
   @media(min-width:600px){ .sheet{ border-radius:16px; } }
   .sheet .sh-head{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:14px 16px; border-bottom:1px solid var(--line); }
@@ -572,9 +577,10 @@
   .thumbstrip .add{ width:64px; height:48px; border-radius:7px; border:1px dashed var(--line2); display:grid; place-items:center; color:var(--muted2); flex:none; }
   .specs{ display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-top:14px; }
   dl.specs{ margin-bottom:0; }   /* <dl> : le navigateur ajoute sinon sa marge */
+  .specs > dl{ display:contents; }
   .spec{ border:1px solid var(--line); background:var(--panel2); border-radius:9px; padding:9px 11px; }
-  .spec dt{ font:400 9px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--dim); }
-  .spec dd{ margin:5px 0 0; font:500 13px/1.2 var(--sans); display:flex; align-items:center; gap:6px; }
+  .spec dt, .spec .dt{ font:400 9px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--dim); }
+  .spec dd, .spec .dd{ margin:5px 0 0; font:500 13px/1.2 var(--sans); display:flex; align-items:center; gap:6px; }
   /* Tuile « Position » : c'est un lien. Sans cette ligne, elle prenait le bleu par défaut des
      liens, illisible sur fond sombre (capture du propriétaire, 21/11). banc-dom.js le vérifie. */
   a.spec{ color:inherit; }
@@ -635,7 +641,7 @@
   .fx-rarete{ display:inline-flex; align-items:center; gap:7px; height:26px; padding:0 11px 0 9px; border-radius:13px; white-space:nowrap;
     background:color-mix(in srgb,var(--panel) 82%,transparent); border:1px solid var(--line2); font:600 10.5px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--txt); }
   .fx-rarete::before{ content:""; width:7px; height:7px; border-radius:50%; background:var(--c); box-shadow:0 0 8px var(--c); }
-  .fx-pts{ margin-top:7px; font:700 13px/1 var(--mono); }
+  .fx-pts{ margin-top:7px; font:700 13px/1 var(--mono); color:color-mix(in srgb, var(--c) 82%, var(--txt)); }   /* « courant » pur : 4,06:1 */
   .fx-meta{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; margin-top:10px; color:var(--muted); font-size:13.5px; }
   .fx-meta i{ width:3px; height:3px; border-radius:50%; background:var(--trait); }
   .fx-onglets{ position:sticky; top:var(--st); z-index:4; display:flex; gap:24px; margin:16px 0 0; padding:0 20px; background:var(--bg); border-bottom:1px solid var(--line); }
@@ -677,9 +683,9 @@
   .sheet.fiche{ --mono:var(--sans); }
   .sheet.fiche :is(.moto-select .h3, .var-wrap .h3, .fx-series .h3, .gsp-h){ font:700 23px/1.1 var(--titre); letter-spacing:0; text-transform:none; color:var(--txt); }
   .sheet.fiche .gsp-h em{ flex:none; font:400 14px/1.2 var(--sans); letter-spacing:0; color:var(--muted); } .sheet.fiche .gsp-vedettes + .specs{ margin-top:10px; }
-  .sheet.fiche :is(.fx-marque, .fx-rarete, .spec dt, .fact-k, .gsp-v small, .gsp-rar, .gmm summary span, .gst-t, .gg-tete b, .gg>b){ letter-spacing:0; text-transform:none; }
+  .sheet.fiche :is(.fx-marque, .fx-rarete, .spec dt, .spec .dt, .fact-k, .gsp-v small, .gsp-rar, .gmm summary span, .gst-t, .gg-tete b, .gg>b){ letter-spacing:0; text-transform:none; }
   .sheet.fiche .fx-marque{ font:600 15px/1.2 var(--sans); } .sheet.fiche .fx-rarete{ font-size:13px; } .sheet.fiche .fx-pts{ font-size:14px; }
-  .sheet.fiche .spec dt{ font:400 13px/1.2 var(--sans); color:var(--muted2); } .sheet.fiche .fact-k{ font:600 13.5px/1.2 var(--sans); color:var(--txt); } .sheet.fiche .fact p{ font-size:14.5px; }
+  .sheet.fiche .spec :is(dt, .dt){ font:400 13px/1.2 var(--sans); color:var(--muted2); } .sheet.fiche .fact-k{ font:600 13.5px/1.2 var(--sans); color:var(--txt); } .sheet.fiche .fact p{ font-size:14.5px; }
   .sheet.fiche .fact{ border-left:1px solid var(--line); }
   .sheet.fiche .gsp-v b{ font:700 25px/1 var(--titre); } .sheet.fiche .gsp-v small{ font:400 12.5px/1.3 var(--sans); color:var(--muted2); }
   .sheet.fiche .gsp-rar{ font-size:13px; } .sheet.fiche .gsp-flou{ font-size:12.5px; } .sheet.fiche .gsp-sig{ font-size:14px; }
@@ -1530,6 +1536,8 @@ const TEXTES = {
   "marque.series": ["Séries spéciales à découvrir", "Special editions to discover"],
   "marque.voirLes": ["Voir les {n} {marque} à découvrir", "See the {n} {marque} models to discover"],
   "coll.aucune.titre": ["Aucune voiture ne correspond", "No car matches"],
+  "coll.ailleurs.titre": ["Pas dans ton garage", "Not in your garage"],
+  "coll.ailleurs.voir": ["Voir dans le catalogue ({n})", "See in the catalogue ({n})"],
   "coll.aucune.texte": ["Ajuste les filtres, ou pars en repérage et enregistre une prise avec le bouton rouge.", "Adjust the filters, or go spotting and log a catch with the red button."],
   "coll.compte": [{"one": "{n} modèle · {garage} au garage", "other": "{n} modèles · {garage} au garage"}, {"one": "{n} model · {garage} in my garage", "other": "{n} models · {garage} in my garage"}],
   "stats.rien": ["Rien encore. Enregistre ta première prise avec le bouton rouge.", "Nothing yet. Log your first catch with the red button."],
@@ -4445,7 +4453,7 @@ const VARIANTS = {
   };
   // Bump à chaque MAJ notable, en même temps que VERSION dans sw.js — sert de repère
   // pour toi et tes potes quand ils te remontent un bug ("ça plante en v3.1.0").
-  const APP_VERSION = "4.1.1";
+  const APP_VERSION = "4.2.0";
   let installPrompt = null;
 
   /* ---- Voitures « Non classé » : captures hors catalogue officiel ---- */
@@ -4694,13 +4702,21 @@ const VARIANTS = {
     return l ? String.fromCodePoint(...[...l[1]].map(x => 0x1F1A5 + x.charCodeAt(0))) : "";
   })();
 
-  function visibleCars() {
-    const tri = triActif(), statut = statutActif();
-    const q = state.q.trim().toLowerCase();
+  /* Recherche à la main, au Garage et après une photo : Map id → rang, `null` sans saisie. gm-matcher.js lit « citroen », « mx5 »,
+     « 208 peugeot », « multivan » ; s'il n'est pas là (tout premier lancement hors ligne), repli sans accents. */
+  function chercherVoitures(saisie, pool) {
+    if (!saisie.trim()) return null;
+    const M = global_GMMatcher(); if (M && M.trouver) return M.trouver(saisie, pool, nomModele);
+    const n = normalizeText(saisie), brut = saisie.trim().toLowerCase();
+    return new Map(pool.filter(c => { const nom = `${c.brand} ${c.model} ${nomModele(c)}`; return nom.toLowerCase().includes(brut) || (n && normalizeText(nom).includes(n)); }).map(c => [c.id, 0]));
+  }
+  function visibleCars(statut = statutActif()) {
+    const tri = triActif();
+    const q = state.q.trim();
     // Les « Non classé » ne rejoignent la grille QUE sur recherche explicite (DT-19).
     // Hors recherche, elles fausseraient les compteurs de complétude, qui portent par
     // définition sur les 927 entrées du catalogue officiel.
-    const pool = q ? [...CARS, ...customCars().filter(c => state.spots.has(c.id))] : CARS;
+    const pool = q ? [...CARS, ...customCars().filter(c => state.spots.has(c.id))] : CARS, rangs = chercherVoitures(q, pool);
     return pool.filter(c => {
       if (state.brand!=="all" && c.brand!==state.brand) return false;
       if (state.country!=="all" && c.c!==state.country) return false;
@@ -4710,9 +4726,9 @@ const VARIANTS = {
       if (statut==="have" && (!h || (state.fav && !state.spots.get(c.id).favorite))) return false;
       if (statut==="missing" && h) return false;
       if (statut==="cherche" && (h || !estCherchee(c.id))) return false;
-      if (q && !(`${c.brand} ${c.model} ${nomModele(c)}`.toLowerCase().includes(q))) return false;
-      return true;
+      return !rangs || rangs.has(c.id);
     }).sort((a,b) => {
+      if (rangs && rangs.get(a.id) !== rangs.get(b.id)) return rangs.get(a.id) - rangs.get(b.id);      // « golf » : la Golf d'abord, puis les GTI
       if (tri==="brand") return a.brand.localeCompare(b.brand) || nomModele(a).localeCompare(nomModele(b));
       if (tri==="recent") return String(state.spots.get(b.id)?.at || "").localeCompare(String(state.spots.get(a.id)?.at || ""));
       if (tri==="az") return nomModele(a).localeCompare(nomModele(b));
@@ -4756,11 +4772,36 @@ const VARIANTS = {
   const PARENT = { plus:"accueil", favoris:"plus", stats:"plus", trophies:"plus", settings:"plus" };
 
   /* ====================================================== RENDU: VUES */
+  /* Le même écran REDESSINÉ (favori, photo, réglage, nouveauté d'un autre téléphone) garde la place du joueur ; un autre écran
+     ou un autre filtre repart en haut. Avant le 24/12, tout redessin remontait la page : changer la photo d'une fiche ouverte
+     loin dans le Garage ramenait en haut de la liste en la fermant. Le repère est la VOITURE sous les yeux, pas un nombre de
+     pixels : les cartes hors écran ont une hauteur estimée, la liste refaite n'a donc pas exactement la même hauteur. */
+  let ecranDessine = "";
+  const repartirEnHaut = () => { ecranDessine = ""; };
+  function placeDuJoueur() {
+    const y = window.scrollY;
+    if (y > 0) for (let h = 90; h < innerHeight - 90; h += 30) {      // sous l'en-tête ; elementsFromPoint voit aussi sous une fiche ouverte
+      const e = document.elementsFromPoint(innerWidth / 4, h).map(x => x.closest("#view [data-car]")).find(Boolean);
+      if (e) return { y, id: e.dataset.car, haut: e.getBoundingClientRect().top };
+    }
+    return { y };
+  }
+  function remettreEnPlace(place) {
+    const poser = () => {
+      if (!place.id) { window.scrollTo({ top: place.y }); return; }
+      const ecart = (e) => e.getBoundingClientRect().top - place.haut;
+      const e = [...document.querySelectorAll(`#view [data-car="${CSS.escape(place.id)}"]`)].sort((a, b) => Math.abs(ecart(a)) - Math.abs(ecart(b)))[0];
+      if (e && Math.abs(ecart(e)) > 1) window.scrollTo({ top: window.scrollY + ecart(e) });
+    };
+    window.scrollTo({ top: place.y }); poser();
+    if (place.y) requestAnimationFrame(poser);      // les modules greffent leurs panneaux juste après : la page n'avait pas encore sa hauteur
+  }
   function render() {
     garderFiltres();
+    const ecran = state.tab + filtresPoses(), place = ecran === ecranDessine ? placeDuJoueur() : { y: 0 };
     const st = computeStats();
     renderChrome(st);
-    const v = $("#view");
+    const v = $("#view"), vue = fermerCarte();               // avant de remplacer la page sous elle
     if (state.tab !== "settings") avanceOuvert = false;      // quitter les Réglages referme « Avancé »
     if (!state.ready) { v.innerHTML = `<div class="empty"><p class="s" style="font-family:var(--mono)">${tr("rendu.chargement")}</p></div>`; return; }
     if (state.tab==="accueil") v.innerHTML = accueilHTML(st);
@@ -4768,12 +4809,12 @@ const VARIANTS = {
     else if (state.tab==="defis") v.innerHTML = rankMissionsHTML(st);
     else if (state.tab==="favoris") v.innerHTML = viewFavorites(st);
     else if (state.tab==="plus") v.innerHTML = viewPlus(st);
-    else if (state.tab==="map") { v.innerHTML = viewMap(); initHuntMap(); }
+    else if (state.tab==="map") { v.innerHTML = viewMap(); initHuntMap(vue); }
     else if (state.tab==="stats") v.innerHTML = viewStats(st) + crewHTML(st);
     else if (state.tab==="trophies") v.innerHTML = viewTrophies(st);
     else if (state.tab==="settings") v.innerHTML = viewSettings(st);
     if (state.tab==="settings") { refreshStorageInfo(); markSWCurrent(); majBoutonsTheme(); majCouleurBarre(); }
-    window.scrollTo({ top:0 });
+    ecranDessine = ecran; remettreEnPlace(place);
   }
 
   function viewFavorites(st) {
@@ -4859,8 +4900,9 @@ const VARIANTS = {
      après un changement de langue (`gm-onglet-langue`) : un rechargement ordinaire repart du
      Garage, comme avant. */
   const CLE_FILTRES = "gm-filtres";
+  const filtresPoses = () => JSON.stringify({ q: state.q, brand: state.brand, country: state.country, rarity: state.rarity, cat: state.cat, fav: state.fav, status: state.status, sort: state.sort });
   function garderFiltres() {
-    try { sessionStorage.setItem(CLE_FILTRES, JSON.stringify({ q: state.q, brand: state.brand, country: state.country, rarity: state.rarity, cat: state.cat, fav: state.fav, status: state.status, sort: state.sort })); } catch {}
+    try { sessionStorage.setItem(CLE_FILTRES, filtresPoses()); } catch {}
   }
   function restaurerFiltres() {
     let f = null;
@@ -4881,6 +4923,8 @@ const VARIANTS = {
     if (["accueil", "collection", "defis", "favoris", "plus", "map", "stats", "trophies", "settings"].includes(o)) state.tab = o;
   }
   const sansAccent = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  /* Une marque répond aussi à son surnom : « vw », « chevy », « mercedes benz » sans tiret (les mêmes que gm-matcher.js). `nom` : déjà sans accents. */
+  const marqueRepond = (nom, q) => { const M = global_GMMatcher(), n = normalizeText(nom), s = normalizeText(q); return nom.includes(sansAccent(q.trim())) || (!!s && (n.includes(s) || (!!M && n.includes(M.marqueNormalisee(q))))); };
   const valeurFiltre = (k) => k === "sort" ? (TRIS.find(x => x[0] === triActif()) || TRIS[0])[1]
     : state[k] === "all" ? (k === "brand" ? tr("filtre.toutes") : tr("filtre.tous"))
     : k === "country" ? `${state.country} ${COUNTRY[state.country] || ""}`.trim()
@@ -4904,7 +4948,7 @@ const VARIANTS = {
     openSheet(`<div class="sh-head"><h3 id="sxTitre">${escapeHtml(titre)}</h3><button class="iconbtn" data-close="1" aria-label="${tr("commun.fermer")}">${icon("x")}</button></div>
       <div class="sh-body">${corps}</div>`, "sx");
     const sh = overlay.querySelector(".sheet.sx");
-    if (sh) { sh.setAttribute("role", "dialog"); sh.setAttribute("aria-modal", "true"); sh.setAttribute("aria-labelledby", "sxTitre"); }
+    if (sh) sh.setAttribute("aria-labelledby", "sxTitre");
     const coche = overlay.querySelector('[aria-checked="true"]');
     if (coche) { coche.focus({ preventScroll: true }); coche.scrollIntoView({ block: "nearest" }); }
   }
@@ -4960,7 +5004,7 @@ const VARIANTS = {
     const n = sansAccent(q.trim());
     const miennes = overlay.querySelector("#sxMiennes"); if (miennes) miennes.hidden = !!n;
     let vus = 0;
-    overlay.querySelectorAll("#sxToutes .sx-opt").forEach(b => { const ok = n ? b.dataset.sxVal !== "all" && b.dataset.sxNom.includes(n) : true; b.hidden = !ok; if (ok) vus++; });
+    overlay.querySelectorAll("#sxToutes .sx-opt").forEach(b => { const ok = n ? b.dataset.sxVal !== "all" && marqueRepond(b.dataset.sxNom, q) : true; b.hidden = !ok; if (ok) vus++; });
     const rien = overlay.querySelector("#sxRien"); if (rien) rien.hidden = vus > 0;
   }
   function choisirFiltre(val) {
@@ -5150,7 +5194,7 @@ const VARIANTS = {
   function filtrerMarques(q) {
     const n = sansAccent(q.trim()); let vus = 0;
     for (const id of ["mqMiennes", "mqTitre"]) { const e = document.getElementById(id); if (e) e.hidden = !!n; }
-    overlay.querySelectorAll(".mq-ligne").forEach(b => { b.hidden = !!n && !b.dataset.nom.includes(n); if (!b.hidden) vus++; });
+    overlay.querySelectorAll(".mq-ligne").forEach(b => { b.hidden = !!n && !marqueRepond(b.dataset.nom, q); if (!b.hidden) vus++; });
     document.getElementById("mqRien").hidden = vus > 0;
   }
   /* Tuile d'un constructeur (accueil, liste) : ma meilleure photo de la marque, dans sa teinte. */
@@ -5162,6 +5206,9 @@ const VARIANTS = {
 
   function collectionResultsHTML() {
     const list = visibleCars(), mes = statutActif() === "have", filtre = filtreActif();
+    /* Cherchée dans mes voitures, connue du catalogue seulement : le dire et y mener, plutôt que « aucune voiture ». */
+    const ailleurs = !list.length && mes && !state.fav && state.q.trim() ? visibleCars("all").length : 0;
+    if (ailleurs) return `<div class="empty">${icon("search")}<p class="t">${tr("coll.ailleurs.titre")}</p><button class="btn gx-parcourir" data-status="all">${tr("coll.ailleurs.voir", { n: ailleurs })}</button></div>`;
     if (!list.length) {
       const [t, s] = mes && !filtre ? [tr("coll.vide.titre"), tr("coll.vide.texte")] : [tr("coll.aucune.titre"), tr("coll.aucune.texte")];
       return `<div class="empty">${icon(mes && !filtre ? "car" : "search")}<p class="t">${t}</p><p class="s">${s}</p></div>`;
@@ -5169,7 +5216,8 @@ const VARIANTS = {
     /* Mes voitures : mes photos, la première en grand. */
     if (mes) return `<div class="gr-mes">${list.map((c, i) => vignetteHTML(state.spots.get(c.id), `data-car="${escapeHtml(c.id)}"`, "", i === 0)).join("")}</div>`;
     const compte = filtre || ["missing", "cherche"].includes(statutActif()) ? `<div class="count-line">${tr("coll.compte", { n: list.length, garage: list.filter(c => has(c.id)).length })}</div>` : "";
-    if (triActif() !== "brand" || state.brand !== "all") return `${compte}<div class="grid">${list.map(c => carCard(c, state.brand === "all")).join("")}</div>`;
+    /* Une recherche se lit de la plus proche à la plus lointaine : rangée par marque, « golf » ne montrait que les six plus rares, sans la Golf. */
+    if (triActif() !== "brand" || state.brand !== "all" || state.q.trim()) return `${compte}<div class="grid">${list.map(c => carCard(c, state.brand === "all")).join("")}</div>`;
     /* Catalogue par marque : les miennes d'abord. Six voitures par marque (les miennes, puis les plus
        rares) ; la page de la marque a la suite. 1 080 vignettes d'un bloc ne se parcourent pas. */
     const groupes = new Map(); for (const c of list) { if (!groupes.has(c.brand)) groupes.set(c.brand, []); groupes.get(c.brand).push(c); }
@@ -5469,13 +5517,23 @@ const VARIANTS = {
     if (f) { const id = f.dataset.carId; return { cle: "fiche:" + id, rouvrir: () => openDetail(id) }; }
     return null;
   };
-  function closeOverlay() { pileRetour = []; stopCamera(); overlay.innerHTML = ""; document.body.style.overflow = ""; }
+  let ouvreur = null;      // ce qui avait le focus quand la fenêtre s'est ouverte : il le retrouve à la fermeture (jamais un champ, le clavier ressortirait)
+  function closeOverlay() {
+    pileRetour = []; stopCamera(); overlay.innerHTML = ""; document.body.style.overflow = "";
+    const o = ouvreur; ouvreur = null; if (o && o.isConnected && o !== document.body && !/^(INPUT|TEXTAREA|SELECT)$/.test(o.tagName)) o.focus({ preventScroll: true });
+  }
   /* `cls` (facultatif) : variante de présentation posée sur le fond ET la feuille.
      « fiche » = fiche voiture plein écran (maquette v2, 21/11). */
   function openSheet(html, cls) {
     const k = cls ? " " + cls : "";
-    overlay.innerHTML = `<div class="scrim${k}" data-scrim="1"><div class="sheet${k}">${html}</div></div>`;
+    if (!overlay.firstElementChild) ouvreur = document.activeElement;
+    overlay.innerHTML = `<div class="scrim${k}" data-scrim="1"><div class="sheet${k}" role="dialog" aria-modal="true" tabindex="-1">${html}</div></div>`;
     document.body.style.overflow = "hidden";
+    /* Lecteurs d'écran et clavier (24/12) : la fenêtre porte le nom de son titre et prend le focus. Sans cela, il restait sur la
+       page du dessous, qu'on continuait à parcourir sans savoir qu'une fiche s'était ouverte. */
+    const sh = overlay.querySelector(".sheet"), titre = sh.querySelector("h1,h2,h3");
+    if (titre) sh.setAttribute("aria-label", titre.textContent.trim().slice(0, 120));
+    sh.focus({ preventScroll: true });
   }
 
   /* ---------- Capture (caméra + galerie) ---------- */
@@ -5656,7 +5714,7 @@ const VARIANTS = {
     } else {
       // step "form"
       const picker = draft.lockCar
-        ? `<div class="spec" style="margin-top:4px"><dt>${tr("cap.modele")}</dt><dd>${CARS_BY_ID[draft.lockCar].c} ${escapeHtml(CARS_BY_ID[draft.lockCar].brand)} ${escapeHtml(nomModele(CARS_BY_ID[draft.lockCar]))}</dd></div>`
+        ? `<dl class="spec" style="margin:4px 0 0"><dt>${tr("cap.modele")}</dt><dd>${CARS_BY_ID[draft.lockCar].c} ${escapeHtml(CARS_BY_ID[draft.lockCar].brand)} ${escapeHtml(nomModele(CARS_BY_ID[draft.lockCar]))}</dd></dl>`
         : draft.choisi && CARS_BY_ID[draft.carId] ? choisiHTML(true) : modelPickerHTML();
       const sansPhoto = !draft.photo;       // « Je l'ai revue » : la photo est facultative
       body.innerHTML = `
@@ -5688,11 +5746,11 @@ const VARIANTS = {
   }
 
   function pickItemsHTML() {
-    const needle = draft.q.trim().toLowerCase();
-    const list = [...CARS, ...customCars()].filter(c => !needle || `${c.brand} ${c.model} ${nomModele(c)}`.toLowerCase().includes(needle))
+    const pool = [...CARS, ...customCars()], rangs = chercherVoitures(draft.q, pool);
+    const list = pool.filter(c => !rangs || rangs.has(c.id))
       .sort((a,b) => {
         const rang = (c) => c.id === draft.carId || draft.candidates.includes(c.id) ? 0 : 1, ca = rang(a), cb = rang(b);
-        return ca-cb || rRank(b.r)-rRank(a.r) || a.brand.localeCompare(b.brand);
+        return ca-cb || (rangs ? rangs.get(a.id)-rangs.get(b.id) : 0) || rRank(b.r)-rRank(a.r) || a.brand.localeCompare(b.brand);
       }).slice(0, 80);
     return list.map(c => {
       const cand = draft.candidates.includes(c.id), h = has(c.id), sel = draft.carId===c.id;
@@ -6127,6 +6185,7 @@ const VARIANTS = {
 
     const lot = draft.lot, verrou = draft.lockCar, revue = draft.revue;
     closeOverlay();
+    if (!verrou) repartirEnHaut();      // nouvelle capture : la voiture arrive en tête de liste. Depuis une fiche : on garde sa place
     render();
     if (lot) showBilanLot(lot);                                              // fin de lot : un seul bilan
     else if (verrou && !refus) { openDetail(id); if (revue) { const p = $("#pager"); if (p) p.scrollLeft = 2 * p.clientWidth; } toast(revue ? tr("vues.ok") : TXT_P0.photoAjoutee); } // depuis la fiche : on y revient
@@ -6157,7 +6216,7 @@ const VARIANTS = {
           : `<span class="fx-marque">${escapeHtml(c.brand)}</span>`}
         <div class="fx-ligne">
           <h1 class="fx-modele">${escapeHtml(nomModele(c))}</h1>
-          <div class="fx-rar"><span class="fx-rarete" style="--c:${col}">${RARITY[c.r].label}</span><div class="fx-pts" style="color:${col}">${tr("fiche.pts", { n: RARITY[c.r].pts })}</div></div>
+          <div class="fx-rar"><span class="fx-rarete" style="--c:${col}">${RARITY[c.r].label}</span><div class="fx-pts" style="--c:${col}">${tr("fiche.pts", { n: RARITY[c.r].pts })}</div></div>
         </div>
         <div class="fx-meta"><span>${c.c} ${escapeHtml(COUNTRY[c.c]||"")}</span><i></i><span>${escapeHtml(libelleCat(c.cat))}</span><i></i><span>${escapeHtml(c.yr)}</span></div>
       </div>`;
@@ -6196,7 +6255,7 @@ const VARIANTS = {
     await Store.put(rec);
   }
   function prisePageHTML(c, rec) {
-    const mapLink = rec.coords ? `<a class="spec" href="https://maps.google.com/?q=${rec.coords.lat},${rec.coords.lng}" target="_blank" rel="noopener" style="text-decoration:none"><dt>${tr("prise.position")}</dt><dd>${icon("map","icon")} ${tr("prise.maps")}</dd></a>` : "";
+    const mapLink = rec.coords ? `<a class="spec" href="https://maps.google.com/?q=${rec.coords.lat},${rec.coords.lng}" target="_blank" rel="noopener" style="text-decoration:none"><span class="dt">${tr("prise.position")}</span><span class="dd">${icon("map","icon")} ${tr("prise.maps")}</span></a>` : "";
     const vues = rencontresDe(rec);
     const carnet = `<button class="btn vu-plus" data-act="revue">${icon("plus","icon")}&nbsp; ${tr("vues.revue")}</button>`;
     /* Deux rencontres ou plus : le carnet remplace les cases date, lieu, position. */
@@ -6205,9 +6264,9 @@ const VARIANTS = {
           ${situe(v.coords) ? `<a class="iconbtn" href="https://maps.google.com/?q=${v.coords.lat},${v.coords.lng}" target="_blank" rel="noopener" aria-label="${tr("prise.maps")}">${icon("pin","icon")}</a>` : ""}
           <button class="iconbtn" data-vue-suppr="${escapeHtml(v.at)}" aria-label="${tr("vues.effacer.aria", { date: fmtDate(v.at) })}">${icon("trash","icon")}</button></div>`).join("")}`
       : (rec.at || rec.loc || rec.coords)
-      ? `<div class="specs" style="margin-top:0">
+      ? `<div class="specs" style="margin-top:0"><dl>
            ${rec.at?`<div class="spec"><dt>${tr("prise.reperee")}</dt><dd>${fmtDate(rec.at)}</dd></div>`:""}
-           ${rec.loc?`<div class="spec"><dt>${tr("prise.lieu")}</dt><dd>${icon("pin","icon")} ${escapeHtml(rec.loc)}</dd></div>`:""}
+           ${rec.loc?`<div class="spec"><dt>${tr("prise.lieu")}</dt><dd>${icon("pin","icon")} ${escapeHtml(rec.loc)}</dd></div>`:""}</dl>
            ${mapLink}
          </div>` : "";
     return `
@@ -7441,11 +7500,21 @@ const VARIANTS = {
     huntMap.setView(m.getLatLng(), Math.max(huntMap.getZoom(), 13), { animate: !matchMedia("(prefers-reduced-motion: reduce)").matches });
     m.openPopup();
   }
-  async function initHuntMap() {
+  /* Fermer la carte (24/12, deux défauts trouvés par un robot qui touche partout). Rend l'endroit que le joueur regardait : une
+     carte seulement REDESSINÉE (nouveauté d'un autre téléphone, photo identifiée) repartait à la vue d'ensemble sous ses yeux.
+     `_animatingZoom` : Leaflet finit un zoom par une minuterie que remove() n'arrête pas ; elle se réveillait sur une carte détruite. */
+  function fermerCarte() {
+    if (!huntMap) return null;
+    const m = huntMap; let vue = null; huntMap = null;
+    try { vue = { centre: m.getCenter(), zoom: m.getZoom() }; } catch {}      // carte pas encore placée : rien à rendre
+    m._animatingZoom = false; try { m.remove(); } catch {}
+    return vue;
+  }
+  async function initHuntMap(vue) {
     const el = $("#huntMap"); if (!el) return;
     try { await ensureLeaflet(); } catch { const e2=$("#huntMap"); if(e2) e2.innerHTML = `<div class="empty" style="height:100%">${icon("map")}<p class="t">${tr("carte.horsligne")}</p><p class="s">${tr("carte.horsligne.s")}</p></div>`; return; }
     if (state.tab !== "map" || !$("#huntMap")) return;
-    if (huntMap) { try { huntMap.remove(); } catch {} huntMap = null; }
+    vue = fermerCarte() || vue;      // deux redessins rapprochés : le premier a déjà posé une carte ici
     document.body.classList.add("map-dark");
     /* Carte à nous configurée mais moteur absent (script chargé qui plante,
        copie en cache abîmée…) : on s'arrête là. Basculer sur OpenStreetMap
@@ -7472,7 +7541,8 @@ const VARIANTS = {
       if (!epingles.has(c.id)) epingles.set(c.id, m);
       pts.push([lat, lng]);
     }
-    if (pts.length) huntMap.fitBounds(pts, { padding:[36,36], maxZoom:13 });
+    if (vue) huntMap.setView(vue.centre, vue.zoom, { animate:false });
+    else if (pts.length) huntMap.fitBounds(pts, { padding:[36,36], maxZoom:13 });
     else huntMap.setView([47.05, 4.8], 7);
   }
 
@@ -8080,7 +8150,7 @@ const VARIANTS = {
       GMUnites.choisir(t.dataset.unitesSet); return;
     }
 
-    if (t.dataset.tab) { state.tab = t.dataset.tab; render(); return; }
+    if (t.dataset.tab) { fermerCarte(); repartirEnHaut(); state.tab = t.dataset.tab; render(); return; }      // retoucher l'onglet : en haut, vue d'ensemble de la carte
     if (t.dataset.fab) { openCapture(null); return; }
 
     if (t.dataset.rarity) { effacerFiltres(); state.rarity = t.dataset.rarity; state.status = "all"; state.tab = "collection"; render(); return; }

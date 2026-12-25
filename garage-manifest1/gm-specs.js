@@ -19,7 +19,7 @@
 (function (global) {
   'use strict';
 
-  const VERSION_MODULE = '20.234.0';
+  const VERSION_MODULE = '20.236.0';
 
   /* ======================================================================
      LANGUE (04/12)
@@ -4570,6 +4570,94 @@
     'nissan-almera': { nom:'Nissan Almera 1.5 dCi', an:[2003], pays:'Japon',
       ch:82, nm:185, kg:1105, cyl:1.5, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M5',
       note:"La compacte sage de Nissan, remplacée par le Qashqai : un pari qui a changé toute l'industrie. Chiffres : Almera 1.5 dCi." },
+    /* Point 16, suite (24/12) : les 29 laissées de côté. auto-data.net, sauf Combo (auto-selection), Jumper (L'argus), Crafter (cars-data), couple du Vivaro (caroom). */
+    'toyota-verso': { nom:'Toyota Verso 1.6 D-4D', an:[2014], pays:'Japon',
+      ch:112, nm:270, kg:1520, cyl:1.6, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"Le monospace qui succède au Corolla Verso, à cinq ou sept places. Son 1.6 diesel vient de chez BMW : une première pour une Toyota. Chiffres : Verso 1.6 D-4D 112." },
+    'opel-combo': { nom:'Opel Combo Life 1.5 D 100', an:[2018], pays:'Allemagne',
+      ch:102, nm:250, kg:1398, cyl:1.5, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M5',
+      note:"Un utilitaire devenu aussi familial avec le Combo Life. Depuis 2018, il partage tout avec les Citroën Berlingo et Peugeot Rifter. Chiffres : Combo Life 1.5 D 100." },
+    'opel-vivaro': { nom:'Opel Vivaro A 2.0 CDTI 115', an:[2006], pays:'Allemagne',
+      ch:114, nm:290, kg:1764, cyl:2.0, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6', flou:['nm'],
+      note:"Le jumeau du Renault Trafic pendant deux générations, devenu celui du Citroën Jumpy en 2019. Chiffres : Vivaro A 2.0 CDTI 115." },
+    'audi-q6-e-tron': { nom:'Audi Q6 e-tron performance', an:[2024], pays:'Allemagne',
+      ch:326, nm:485, kg:2200, cyl:0, arch:'moteur électrique', adm:'électrique', pos:'arrière', tx:'propulsion', bv:'A1',
+      note:"La première Audi sur une base électrique développée avec Porsche, partagée avec le Macan. Chiffres : Q6 e-tron performance, à deux roues motrices." },
+    'vw-crafter': { nom:'Volkswagen Crafter 2.0 TDI 140', an:[2017], pays:'Allemagne',
+      ch:140, nm:340, kg:2042, cyl:2.0, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"Le premier Crafter était un Mercedes Sprinter à moteur Volkswagen, sorti des mêmes usines. Le second est entièrement Volkswagen, et fabriqué en Pologne. Chiffres : Crafter L3H2 2.0 TDI 140." },
+    'vw-tayron': { nom:'Volkswagen Tayron 1.5 eTSI 150', an:[2024], pays:'Allemagne',
+      ch:150, nm:250, kg:1607, cyl:1.5, arch:'4 cyl.', adm:'turbo', pos:'avant', tx:'traction', bv:'DSG 7',
+      note:"Le successeur du Tiguan Allspace : un Tiguan allongé, avec sept places au choix. Chiffres : Tayron 1.5 eTSI 150." },
+    'citroen-jumpy': { nom:'Citroën Jumpy 2.0 HDi 120', an:[2010], pays:'France',
+      ch:120, nm:300, kg:1708, cyl:2.0, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"Le fourgon moyen de Citroën, jumeau du Peugeot Expert. Au Royaume-Uni, il s'appelle Dispatch. Chiffres : Jumpy II 2.0 HDi 120." },
+    'citroen-jumper': { nom:'Citroën Jumper 2.2 HDi 130', an:[2011], pays:'France',
+      ch:131, nm:320, kg:2000, cyl:2.2, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"Le grand fourgon de Citroën, jumeau du Peugeot Boxer et du Fiat Ducato. Beaucoup de camping-cars sont construits sur cette base. Chiffres : Jumper L2H2 2.2 HDi 130." },
+    'citroen-nemo': { nom:'Citroën Nemo 1.3 HDi 75', an:[2010], pays:'France',
+      ch:75, nm:190, kg:1185, cyl:1.3, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M5',
+      note:"Un mini-utilitaire étudié avec Fiat et Peugeot, assemblé à Bursa, en Turquie. Chiffres : Nemo Multispace 1.3 HDi 75." },
+    'citroen-evasion': { nom:'Citroën Évasion 2.0 HDi 110', an:[1999], pays:'France',
+      ch:109, nm:250, kg:1595, cyl:2.0, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M5',
+      note:"Le premier grand monospace de Citroën, jumeau des Peugeot 806, Fiat Ulysse et Lancia Zeta. Le C8 lui a succédé. Chiffres : Évasion 2.0 HDi 110." },
+    'peugeot-bipper': { nom:'Peugeot Bipper 1.3 HDi 75', an:[2010], pays:'France',
+      ch:75, nm:190, kg:1185, cyl:1.3, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M5',
+      note:"Le jumeau du Citroën Nemo et du Fiat Fiorino. Le Bipper Tepee est sa version vitrée à cinq places. Chiffres : Bipper Tepee 1.3 HDi 75." },
+    'peugeot-4008': { nom:'Peugeot 4008 1.6 HDi 115', an:[2012], pays:'France',
+      ch:115, nm:270, kg:1425, cyl:1.6, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'4x4', bv:'M6',
+      note:"Un SUV assemblé au Japon par Mitsubishi, sur la base de l'ASX, comme le Citroën C4 Aircross. Chiffres : 4008 1.6 HDi 115 à quatre roues motrices." },
+    'ford-transit-custom': { nom:'Ford Tourneo Custom 2.2 TDCi 125', an:[2012], pays:'États-Unis',
+      ch:125, nm:350, kg:2104, cyl:2.2, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"Le Transit de taille moyenne. Le Tourneo Custom est sa version à passagers. Chiffres : Tourneo Custom L1 2.2 TDCi 125." },
+    'fiat-croma': { nom:'Fiat Croma II 1.9 Multijet 150', an:[2005], pays:'Italie',
+      ch:150, nm:320, kg:1530, cyl:1.9, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"La première Croma, dessinée par Giugiaro, partageait sa base avec les Saab 9000, Lancia Thema et Alfa Romeo 164. La seconde, en 2005, est un grand break surélevé. Chiffres : Croma II 1.9 Multijet 150." },
+    'hyundai-i40': { nom:'Hyundai i40 1.7 CRDi 115', an:[2011], pays:'Corée du Sud',
+      ch:116, nm:260, kg:1485, cyl:1.7, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"La grande familiale de Hyundai, vendue d'abord en break, puis en berline. Chiffres : i40 berline 1.7 CRDi 115." },
+    'hyundai-ix20': { nom:'Hyundai ix20 1.4 CRDi 90', an:[2010], pays:'Corée du Sud',
+      ch:90, nm:220, kg:1370, cyl:1.4, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"Un petit monospace vendu seulement en Europe, jumeau de la Kia Venga. Chiffres : ix20 1.4 CRDi 90." },
+    'kia-venga': { nom:'Kia Venga 1.4 CRDi 90', an:[2010], pays:'Corée du Sud',
+      ch:90, nm:220, kg:1370, cyl:1.4, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"Le petit monospace de Kia, fabriqué en Tchéquie, puis en Slovaquie. Il partage tout avec le Hyundai ix20. Chiffres : Venga 1.4 CRDi 90." },
+    'kia-carens': { nom:'Kia Carens 1.7 CRDi 115', an:[2013], pays:'Corée du Sud',
+      ch:115, nm:260, kg:1482, cyl:1.7, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"Le monospace familial de Kia, à cinq ou sept places. Chiffres : Carens III 1.7 CRDi 115." },
+    'seat-toledo': { nom:'SEAT Toledo 1.6 TDI 105', an:[2012], pays:'Espagne',
+      ch:105, nm:250, kg:1265, cyl:1.6, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M5',
+      note:"La berline de SEAT, née en 1991. La quatrième est une Škoda Rapid au logo SEAT, assemblée chez Škoda. Chiffres : Toledo IV 1.6 TDI 105." },
+    'skoda-roomster': { nom:'Škoda Roomster 1.6 TDI 90', an:[2010], pays:'République tchèque',
+      ch:90, nm:230, kg:1322, cyl:1.6, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M5',
+      note:"Un avant de Fabia et un arrière de ludospace : la ligne des vitres change de hauteur entre les deux. Chiffres : Roomster 1.6 TDI 90." },
+    'volvo-s90': { nom:'Volvo S90 D4', an:[2016], pays:'Suède',
+      ch:190, nm:400, kg:1866, cyl:2.0, arch:'4 cyl. diesel', adm:'biturbo', pos:'avant', tx:'traction', bv:'A8',
+      note:"La grande berline de Volvo. Le nom apparaît en 1996 sur une ancienne 960, puis revient en 2016 ; la production a depuis quitté la Suède pour la Chine. Chiffres : S90 D4." },
+    'volvo-c70': { nom:'Volvo C70 T5 220', an:[2005], pays:'Suède',
+      ch:220, nm:320, kg:1651, cyl:2.5, arch:'5 cyl.', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"D'abord un coupé et un cabriolet à capote, puis un cabriolet à toit rigide en trois parties. Construit à Uddevalla, en Suède. Chiffres : C70 II T5 220." },
+    'mazda-mx30': { nom:'Mazda MX-30 e-Skyactiv 145', an:[2020], pays:'Japon',
+      ch:145, nm:271, kg:1675, cyl:0, arch:'moteur électrique', adm:'électrique', pos:'avant', tx:'traction', bv:'A1',
+      note:"La première Mazda électrique de grande série. Ses portes arrière s'ouvrent à l'envers, comme sur la RX-8. Chiffres : MX-30 e-Skyactiv 145." },
+    'suzuki-celerio': { nom:'Suzuki Celerio 1.0', an:[2014], pays:'Japon',
+      ch:68, nm:90, kg:880, cyl:1.0, arch:'3 cyl.', adm:'atmo', pos:'avant', tx:'traction', bv:'M5',
+      note:"La remplaçante de l'Alto, fabriquée en Thaïlande pour l'Europe. Chiffres : Celerio 1.0." },
+    'mitsubishi-colt': { nom:'Mitsubishi Colt 1.3', an:[2004], pays:'Japon',
+      ch:95, nm:125, kg:970, cyl:1.3, arch:'4 cyl.', adm:'atmo', pos:'avant', tx:'traction', bv:'M5',
+      note:"La Colt de 2004 partage sa base avec la première Smart ForFour ; les deux sortaient de la même usine, aux Pays-Bas. Celle de 2023 est une Renault Clio sous un autre badge. Chiffres : Colt 1.3 de 2004." },
+    'chevrolet-aveo': { nom:'Chevrolet Aveo 1.2', an:[2008], pays:'États-Unis',
+      ch:84, nm:114, kg:1105, cyl:1.2, arch:'4 cyl.', adm:'atmo', pos:'avant', tx:'traction', bv:'M5',
+      note:"La Daewoo Kalos sous un autre nom : en Europe, elle devient Chevrolet Kalos en 2005, puis Aveo. Chiffres : Aveo 1.2 16V 84." },
+    'renault-fluence': { nom:'Renault Fluence 1.5 dCi 110', an:[2009], pays:'France',
+      ch:110, nm:240, kg:1285, cyl:1.5, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"Une Mégane à coffre, assemblée à Bursa, en Turquie. Sa version électrique, la Z.E., pouvait changer de batterie en station. Chiffres : Fluence 1.5 dCi 110." },
+    'renault-wind': { nom:'Renault Wind 1.2 TCe 100', an:[2010], pays:'France',
+      ch:101, nm:152, kg:1131, cyl:1.2, arch:'4 cyl.', adm:'turbo', pos:'avant', tx:'traction', bv:'M5',
+      note:"Un petit roadster né de la Twingo. Son toit rigide pivote d'un bloc et se range en 12 secondes. Chiffres : Wind 1.2 TCe 100." },
+    'renault-latitude': { nom:'Renault Latitude 2.0 dCi 150', an:[2010], pays:'France',
+      ch:150, nm:340, kg:1535, cyl:2.0, arch:'4 cyl. diesel', adm:'turbo', pos:'avant', tx:'traction', bv:'M6',
+      note:"La grande berline de Renault après la Vel Satis. Construite en Corée du Sud, où elle s'appelle Samsung SM5. Chiffres : Latitude 2.0 dCi 150." },
   };
 
   /* ======================================================================
@@ -10648,6 +10736,71 @@
       ['N15','1995–2000'],
       ['N16','2000–2006'],
     ],
+    'opel-combo': [
+      ['B','1993–2001'],
+      ['C','2001–2011'],
+      ['D','2011–2018'],
+      ['E','2018–'],
+    ],
+    'opel-vivaro': [
+      ['A','2001–2014'],
+      ['B','2014–2019'],
+      ['C','2019–'],
+    ],
+    'vw-crafter': [
+      ['I','2006–2016'],
+      ['II','2016–'],
+    ],
+    'citroen-jumpy': [
+      ['I','1994–2006'],
+      ['II','2007–2016'],
+      ['III','2016–'],
+    ],
+    'citroen-jumper': [
+      ['I','1994–2006'],
+      ['II','2006–'],
+    ],
+    'ford-transit-custom': [
+      ['I','2012–2023'],
+      ['II','2023–'],
+    ],
+    'fiat-croma': [
+      ['I','1985–1996'],
+      ['II','2005–2010'],
+    ],
+    'kia-carens': [
+      ['I','1999–2006'],
+      ['II','2006–2013'],
+      ['III','2013–2019'],
+      ['IV','2021–'],
+    ],
+    'seat-toledo': [
+      ['I','1991–1999'],
+      ['II','1998–2004'],
+      ['III','2004–2009'],
+      ['IV','2012–2019'],
+    ],
+    'volvo-s90': [
+      ['I','1996–1998'],
+      ['II','2016–'],
+    ],
+    'volvo-c70': [
+      ['I','1996–2005'],
+      ['II','2005–2013'],
+    ],
+    'mitsubishi-colt': [
+      ['I','1978–1983'],
+      ['II','1983–1987'],
+      ['III','1987–1991'],
+      ['IV','1991–1995'],
+      ['V','1995–2002'],
+      ['VI','2004–2013'],
+      ['VII','2023–2025'],
+    ],
+    'chevrolet-aveo': [
+      ['I','2004–2011'],
+      ['II','2011–2020'],
+    ],
   };
 
   /* Extension du système de collection existant.
@@ -11941,6 +12094,35 @@
     'seat-alhambra': 'seat-alhambra',
     'skoda-rapid': 'skoda-rapid',
     'nissan-almera': 'nissan-almera',
+    'toyota-verso': 'toyota-verso',
+    'opel-combo': 'opel-combo',
+    'opel-vivaro': 'opel-vivaro',
+    'audi-q6-e-tron': 'audi-q6-e-tron',
+    'vw-crafter': 'vw-crafter',
+    'vw-tayron': 'vw-tayron',
+    'citroen-jumpy': 'citroen-jumpy',
+    'citroen-jumper': 'citroen-jumper',
+    'citroen-nemo': 'citroen-nemo',
+    'citroen-evasion': 'citroen-evasion',
+    'peugeot-bipper': 'peugeot-bipper',
+    'peugeot-4008': 'peugeot-4008',
+    'ford-transit-custom': 'ford-transit-custom',
+    'fiat-croma': 'fiat-croma',
+    'hyundai-i40': 'hyundai-i40',
+    'hyundai-ix20': 'hyundai-ix20',
+    'kia-venga': 'kia-venga',
+    'kia-carens': 'kia-carens',
+    'seat-toledo': 'seat-toledo',
+    'skoda-roomster': 'skoda-roomster',
+    'volvo-s90': 'volvo-s90',
+    'volvo-c70': 'volvo-c70',
+    'mazda-mx30': 'mazda-mx30',
+    'suzuki-celerio': 'suzuki-celerio',
+    'mitsubishi-colt': 'mitsubishi-colt',
+    'chevrolet-aveo': 'chevrolet-aveo',
+    'renault-fluence': 'renault-fluence',
+    'renault-wind': 'renault-wind',
+    'renault-latitude': 'renault-latitude',
   };
 
   /* ======================================================================
@@ -12067,7 +12249,7 @@
 
       ${signature(f) ? `<p class="gsp-sig">${esc(signature(f))}</p>` : ''}
       ${vedettes ? `<div class="gsp-vedettes">${vedettes}</div>` : ''}
-      ${rows ? `<div class="specs specs-info">${rows}</div>` : ''}
+      ${rows ? `<dl class="specs specs-info">${rows}</dl>` : ''}
 
       ${r ? `<div class="gsp-rar" style="color:var(${RAR_VAR[r.cle]});border-color:color-mix(in srgb,var(${RAR_VAR[r.cle]}) 40%,transparent)"
               title="${esc(tr('specs.fiche.palier', { palier: r.lib }))}">
@@ -12676,6 +12858,35 @@
     { id:'seat-alhambra', brand:'SEAT', model:'Alhambra', yr:'1996–2020', c:'🇪🇸', cat:'Monospace', r:'commun' },
     { id:'skoda-rapid', brand:'Škoda', model:'Rapid', yr:'2012–2019', c:'🇨🇿', cat:'Berline', r:'commun' },
     { id:'nissan-almera', brand:'Nissan', model:'Almera', yr:'1995–2006', c:'🇯🇵', cat:'Berline', r:'commun' },
+    { id:'toyota-verso', brand:'Toyota', model:'Verso', yr:'2009–2018', c:'🇯🇵', cat:'Monospace', r:'courant' },
+    { id:'opel-combo', brand:'Opel', model:'Combo', yr:'1993–', c:'🇩🇪', cat:'Utilitaire', r:'commun' },
+    { id:'opel-vivaro', brand:'Opel', model:'Vivaro', yr:'2001–', c:'🇩🇪', cat:'Utilitaire', r:'commun' },
+    { id:'audi-q6-e-tron', brand:'Audi', model:'Q6 e-tron', yr:'2024–', c:'🇩🇪', cat:'SUV', r:'commun' },
+    { id:'vw-crafter', brand:'Volkswagen', model:'Crafter', yr:'2006–', c:'🇩🇪', cat:'Utilitaire', r:'commun' },
+    { id:'vw-tayron', brand:'Volkswagen', model:'Tayron', yr:'2024–', c:'🇩🇪', cat:'SUV', r:'commun' },
+    { id:'citroen-jumpy', brand:'Citroën', model:'Jumpy', yr:'1994–', c:'🇫🇷', cat:'Utilitaire', r:'courant' },
+    { id:'citroen-jumper', brand:'Citroën', model:'Jumper', yr:'1994–', c:'🇫🇷', cat:'Utilitaire', r:'commun' },
+    { id:'citroen-nemo', brand:'Citroën', model:'Nemo', yr:'2007–2017', c:'🇫🇷', cat:'Utilitaire', r:'commun' },
+    { id:'citroen-evasion', brand:'Citroën', model:'Évasion', yr:'1994–2002', c:'🇫🇷', cat:'Monospace', r:'peucommun' },
+    { id:'peugeot-bipper', brand:'Peugeot', model:'Bipper', yr:'2007–2017', c:'🇫🇷', cat:'Utilitaire', r:'commun' },
+    { id:'peugeot-4008', brand:'Peugeot', model:'4008', yr:'2012–2017', c:'🇫🇷', cat:'SUV', r:'commun' },
+    { id:'ford-transit-custom', brand:'Ford', model:'Transit Custom / Tourneo Custom', yr:'2012–', c:'🇺🇸', cat:'Utilitaire', r:'commun' },
+    { id:'fiat-croma', brand:'Fiat', model:'Croma', yr:'1985–2010', c:'🇮🇹', cat:'Berline', r:'peucommun' },
+    { id:'hyundai-i40', brand:'Hyundai', model:'i40', yr:'2011–2019', c:'🇰🇷', cat:'Berline', r:'commun' },
+    { id:'hyundai-ix20', brand:'Hyundai', model:'ix20', yr:'2010–2019', c:'🇰🇷', cat:'Monospace', r:'commun' },
+    { id:'kia-venga', brand:'Kia', model:'Venga', yr:'2009–2019', c:'🇰🇷', cat:'Monospace', r:'commun' },
+    { id:'kia-carens', brand:'Kia', model:'Carens', yr:'1999–', c:'🇰🇷', cat:'Monospace', r:'commun' },
+    { id:'seat-toledo', brand:'SEAT', model:'Toledo', yr:'1991–2019', c:'🇪🇸', cat:'Berline', r:'commun' },
+    { id:'skoda-roomster', brand:'Škoda', model:'Roomster', yr:'2006–2015', c:'🇨🇿', cat:'Monospace', r:'commun' },
+    { id:'volvo-s90', brand:'Volvo', model:'S90', yr:'1996–', c:'🇸🇪', cat:'Berline', r:'commun' },
+    { id:'volvo-c70', brand:'Volvo', model:'C70', yr:'1996–2013', c:'🇸🇪', cat:'Roadster', r:'peucommun' },
+    { id:'mazda-mx30', brand:'Mazda', model:'MX-30', yr:'2020–', c:'🇯🇵', cat:'SUV', r:'commun' },
+    { id:'suzuki-celerio', brand:'Suzuki', model:'Celerio', yr:'2014–', c:'🇯🇵', cat:'Citadine', r:'commun' },
+    { id:'mitsubishi-colt', brand:'Mitsubishi', model:'Colt', yr:'1978–2025', c:'🇯🇵', cat:'Citadine', r:'commun' },
+    { id:'chevrolet-aveo', brand:'Chevrolet', model:'Aveo', yr:'2004–2020', c:'🇺🇸', cat:'Citadine', r:'commun' },
+    { id:'renault-fluence', brand:'Renault', model:'Fluence', yr:'2009–2016', c:'🇫🇷', cat:'Berline', r:'commun' },
+    { id:'renault-wind', brand:'Renault', model:'Wind', yr:'2010–2013', c:'🇫🇷', cat:'Roadster', r:'peucommun' },
+    { id:'renault-latitude', brand:'Renault', model:'Latitude', yr:'2010–2015', c:'🇫🇷', cat:'Berline', r:'peucommun' },
   ];
 
   /* ---- SÉRIES SPÉCIALES : id de la voiture de base → ids de ses séries -------------
@@ -14556,10 +14767,20 @@
 
   /* --- Interface -------------------------------------------------------- */
 
+  /* La recherche du Garage (gm-matcher.js), pour le mystère et « Changer de modèle » : Map id → rang. `null` s'il n'est pas
+     chargé, chaque appelant a son repli. Sur CARS, et non sur une copie : les noms y sont préparés une fois pour toutes. */
+  function rangsRecherche(texte) {
+    const M = global.GMMatcher;
+    return M && M.trouver && typeof CARS !== 'undefined' && Array.isArray(CARS) ? M.trouver(texte, CARS, modele) : null;
+  }
+
   function suggestions(q) {
     const n = norm(q);
     if (n.length < 2) return [];
     const dejaJoues = new Set(MYS.etat.essais.map(e => e.id));
+    const rangs = rangsRecherche(q);
+    if (rangs) return poolMystere().filter(f => !dejaJoues.has(f.id) && rangs.has(f.id))
+      .sort((a, b) => rangs.get(a.id) - rangs.get(b.id) || a.marque.localeCompare(b.marque)).slice(0, 7);
     return poolMystere()
       .filter(f => !dejaJoues.has(f.id) && norm(`${f.marque} ${f.modele}`).includes(n))
       .sort((a, b) => norm(`${a.marque} ${a.modele}`).indexOf(n) - norm(`${b.marque} ${b.modele}`).indexOf(n)
@@ -16135,8 +16356,11 @@
          point de départ, est écrit dans la langue de l'écran ; le joueur peut taper l'un ou l'autre. */
       const proche = (c) => Math.max(_dice(norm(nom), norm(`${c.brand} ${c.model}`)), _dice(norm(nom), norm(`${c.brand} ${modele(c)}`)));
       const meule = (c) => norm(`${c.brand} ${c.model} ${modele(c)}`);
+      const rangs = n.length >= 2 ? rangsRecherche(texte) : null;
       const res = (n.length < 2
         ? cat.filter(c => proche(c) > 0.35).sort((a, b) => proche(b) - proche(a))
+        : rangs
+        ? cat.filter(c => rangs.has(c.id)).sort((a, b) => rangs.get(a.id) - rangs.get(b.id))
         : cat.filter(c => meule(c).includes(n)).sort((a, b) => meule(a).indexOf(n) - meule(b).indexOf(n))
         ).slice(0, 14);
 
