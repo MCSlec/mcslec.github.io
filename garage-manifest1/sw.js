@@ -42,11 +42,13 @@
              plein zoom ; fenêtres et mesures lisibles par un lecteur d'écran. Aucune donnée ne change.
    v20.236.0 — Reconnaissance et recherche (gm-matcher.js 1.1.0) : les noms de la rue mènent à leur fiche, une voiture absente ne
              devient plus sa version rare ; « megane », « mx5 », « vw » trouvent enfin. 29 voitures de plus.
+   v20.237.0 — 35 voitures de plus (Saxo, V70, Grand Cherokee, Tourneo Connect, Model S…). Reconnaissance : « A6 Avant e-tron »
+             n'est plus prise pour une A6 (gm-matcher.js 1.1.1).
              Le numéro DOIT être incrémenté à chaque modification d'un fichier
              mis en cache, sinon l'ancienne copie est resservie indéfiniment.
 */
 
-const VERSION = "garage-v20.236.0";
+const VERSION = "garage-v20.237.0";
 
 /* ESSENTIEL : sans ces fichiers, l'app ne démarre pas hors-ligne.
    Mis en cache de façon atomique — si l'un manque, l'installation doit échouer

@@ -5022,6 +5022,76 @@
     "12c50cc8": "A small roadster derived from the Twingo. Its one-piece hard top swings back and stows in 12 seconds. Figures: Wind 1.2 TCe 100.",
     /* renault-latitude */
     "a2be21ae": "Renault's big saloon after the Vel Satis. Built in South Korea, where it is called the Samsung SM5. Figures: Latitude 2.0 dCi 150.",
+    /* bmw-x4 */
+    "b698fc6f": "An X3 with a sloping roof, as the X6 is to the X5. Built in the United States, in Spartanburg, it ended in late 2025. The X4 M has its own page. Figures: X4 xDrive20d 190.",
+    /* mitsubishi-l200 */
+    "c4a5eb9f": "A pick-up born in 1978, called Triton or Strada depending on the country. The 2016 Fiat Fullback is the same truck under another badge. Figures: L200 IV 2.5 DI-D 136, double cab.",
+    /* citroen-saxo */
+    "78c1286a": "The small Citroën of the late 1990s, on the Peugeot 106's platform. The C2 and C3 replaced it. The Saxo VTS has its own page. Figures: Saxo 1.1 60, from 1999.",
+    /* citroen-c-elysee */
+    "67fe9d05": "A simple, sturdy saloon, twin of the Peugeot 301 and built with it in Vigo, Spain. Figures: C-Elysée 1.6 HDi 92.",
+    /* citroen-c4-aircross */
+    "921969ed": "An SUV built in Japan by Mitsubishi on the ASX's platform, like the Peugeot 4008. All it shares with the C4 is the name. Figures: C4 Aircross 1.6 HDi 115, two-wheel drive.",
+    /* vw-lupo */
+    "4dab13b7": "The smallest Volkswagen before the Fox and up!, twin of the SEAT Arosa. One diesel version, the 3L, is named after its fuel consumption. The Lupo GTI has its own page. Figures: Lupo 1.0 50.",
+    /* vw-bora */
+    "df413dd6": "The fourth-generation Golf with a boot. In North America it kept the Jetta name, which returned to Europe in 2005. Figures: Bora 1.9 TDI 115.",
+    /* volvo-v70 */
+    "1cbadee6": "Volvo's big estate, a direct descendant of the 850. The V90 replaced it in 2016. The V70 R has its own page. Figures: V70 II 2.4D 163.",
+    /* volvo-s40 */
+    "09c19c6a": "The first came from a factory shared with Mitsubishi in the Netherlands. The second, built in Belgium, shares its platform with the Ford Focus. Figures: S40 II 2.0 D 136.",
+    /* volvo-xc70 */
+    "3c6fefc7": "A raised V70 with four-wheel drive. It was first called the V70 Cross Country, then XC70 from 2002. Figures: XC70 II D5 185.",
+    /* mercedes-clk */
+    "cfd01f5b": "A coupé and a convertible on the C-Class platform. The E-Class Coupé replaced them. The CLK 63 Black Series and CLK GTR have their own pages. Figures: CLK 270 CDI 170.",
+    /* mercedes-viano */
+    "7ef00549": "The passenger version of the Vito van. The V-Class replaced it in 2014. Figures: Viano 2.2 CDI 163.",
+    /* jeep-grand-cherokee */
+    "7e3f3be8": "The big family Jeep, born in 1992. The third generation's diesel is a Mercedes-built V6. The Trackhawk has its own page. Figures: Grand Cherokee 3.0 CRD 218.",
+    /* suzuki-grand-vitara */
+    "5e74cce5": "A true 4x4 the size of an SUV, with a Renault diesel. The name returned in 2022 on an SUV built in India with Toyota. Figures: Grand Vitara II 1.9 DDiS 129, five doors.",
+    /* suzuki-alto */
+    "b79906ee": "The small Suzuki, born in Japan in 1979. The last one sold in Europe, from 2009, came from India and had a twin: the Nissan Pixo. The Alto Works has its own page. Figures: Alto VII 1.0.",
+    /* suzuki-splash */
+    "8387504b": "A tall little city car, twin of the second Opel Agila and built in Hungary. Figures: Splash 1.0 65.",
+    /* ford-transit-connect */
+    "6b74e91f": "A small Transit; the Tourneo Connect is its passenger version. Since 2022 the Tourneo Connect has been a Volkswagen Caddy under another badge. Figures: Tourneo Connect II 1.6 TDCi 95.",
+    /* ford-b-max */
+    "a118aba7": "A small MPV with no pillar between the doors: open, they clear the whole side. Built in Romania. Figures: B-Max 1.0 EcoBoost 100.",
+    /* fiat-scudo */
+    "59af8ff9": "Twin of the Citroën Jumpy and Peugeot Expert. In 2016 Fiat replaced it with the Talento, a Renault Trafic under another badge; the name returned in 2022. Figures: short Scudo Combi 2.0 Multijet 120.",
+    /* fiat-fiorino */
+    "d64d6bc2": "Born on the 127's platform, then the Uno's. The third, developed with Citroën and Peugeot, has the Nemo and Bipper as twins; the Qubo is its passenger version. Figures: Qubo 1.3 Multijet 75.",
+    /* fiat-ulysse */
+    "1c0f9c77": "Fiat's big MPV, twin of the Citroën C8 and Peugeot 807. The name returned in 2022 on the passenger version of the Scudo. Figures: Ulysse II 2.2 JTD 128.",
+    /* opel-movano */
+    "d32ad350": "A Renault Master with an Opel badge for two generations. Since 2021 it has been the Fiat Ducato's twin. Figures: Movano B L2H2 2.3 CDTI 125.",
+    /* nissan-nv200 */
+    "75b3c2f8": "A small van that became a taxi in Barcelona and New York. Its electric version, the e-NV200, borrows parts from the Leaf. Figures: NV200 1.5 dCi 90.",
+    /* nissan-primastar */
+    "1f30947c": "A Renault Trafic with a Nissan badge, also twin of the Opel Vivaro. From 2016 to 2021 it was called the NV300. Figures: Primastar L1H1 1.9 dCi 100.",
+    /* nissan-pulsar */
+    "0fa2af59": "The compact that came back eight years after the Almera, built in Barcelona. Buyers preferred the Qashqai: it ended in 2018. The Pulsar GTI-R has its own page. Figures: Pulsar 1.5 dCi 110.",
+    /* toyota-corolla-verso */
+    "6d14a23a": "A compact MPV derived from the Corolla. The second, with seven seats, was built in Turkey; the Verso replaced it in 2009. Figures: Corolla Verso II 2.2 D-4D 136.",
+    /* toyota-proace-city */
+    "5cfbffc8": "The Japanese cousin of the Citroën Berlingo and Peugeot Rifter, built in the same factory in Spain. With windows and seats it becomes the Proace City Verso. Figures: short Proace City 1.5 D-4D 102.",
+    /* jaguar-xe */
+    "ea7f9d6c": "Jaguar's small saloon, with an aluminium body, up against the BMW 3 Series. It ended in 2024, with every Jaguar built at Castle Bromwich. The XE SV Project 8 has its own page. Figures: XE 20d 180.",
+    /* chevrolet-cruze */
+    "cd765a6a": "A worldwide saloon, developed in South Korea. In the World Touring Car Championship it took Yvan Muller to the title in 2010 and Rob Huff in 2012. Figures: Cruze 2.0 VCDi 163.",
+    /* chevrolet-captiva */
+    "aa6b7ea0": "An SUV developed in South Korea, cousin of the Opel Antara. The Captiva sold outside Europe since 2018 is an entirely different model, of Chinese origin. Figures: Captiva 2.0 VCDi 150, four-wheel drive.",
+    /* fiat-grande-panda */
+    "5efccaf0": "Bigger than the Panda, which is still sold alongside it. It shares its platform with the Citroën C3 and comes from a Serbian factory. Figures: electric Grande Panda.",
+    /* cupra-tavascan */
+    "bd2f71b4": "An electric coupé SUV, designed in Barcelona and built in China, in Hefei. It shares its platform with the Volkswagen ID.4 and ID.5. Figures: Tavascan Endurance 286, two-wheel drive.",
+    /* mini-paceman */
+    "1543db20": "A three-door Countryman, built in Austria. It ended in late 2016 with no replacement. Figures: Paceman Cooper 122.",
+    /* kia-ev6 */
+    "6528f6b1": "European Car of the Year 2022. It shares its platform and 800 V system with the Hyundai Ioniq 5. The EV6 GT has its own page. Figures: long-range EV6, two-wheel drive.",
+    /* tesla-model-s */
+    "c0d25bb3": "The saloon that made Tesla's name. Fourteen years of production in Fremont, California: the last one was built in May 2026. The Plaid has its own page. Figures: Model S 85, two-wheel drive.",
   };
-  global.GMContenuEN = Object.freeze({ textes: Object.freeze(TEXTES), n: 3750 });
+  global.GMContenuEN = Object.freeze({ textes: Object.freeze(TEXTES), n: 3785 });
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -39,7 +39,7 @@
 (function (global) {
   'use strict';
 
-  const VERSION_MATCHER = '1.1.0';
+  const VERSION_MATCHER = '1.1.1';
 
   /* --------------------------------------------------------------------
      SEUILS — réglables, mais chacun a une raison d'être
@@ -126,15 +126,17 @@
     'mercedes-ml': ['ML'], 'mercedes-classe-v': ['Marco Polo'], 'mercedes-190': ['190', '190E', '190D'], 'mercedes-w124': ['W124', 'Classe E W124'], 'mercedes-a45': ['A45', 'A45 AMG'], 'mercedes-c63': ['C63 S', 'C63 AMG'],
     'mercedes-e63': ['E63 S', 'E63 AMG'], 'mercedes-g63': ['G63 AMG'], 'mercedes-glc43': ['GLC 43', 'GLC 63', 'GLC 63 S'], 'mercedes-gle63': ['GLE 53', 'GLE 63', 'GLE 63 S'], 'mercedes-amg-gt': ['AMG GT', 'AMG GT S', 'GT 63', 'GT 63 S', 'AMG GT 63', 'AMG GT 63 S'], 'mercedes-gt63': ['GT 63', 'GT 63 S', 'AMG GT 63', 'AMG GT 63 S', 'AMG GT 4 portes', 'GT 63 S 4 portes'],
     'opel-combo': ['Combo Life', 'Combo Cargo'], 'opel-vivaro': ['Zafira Life'], 'renault-scenic': ['Mégane Scénic'], 'ford-c-max': ['Focus C-Max'], 'volvo-xc40': ['EX40'],
-    'ford-transit-custom': ['Transit Custom', 'Tourneo Custom'], 'ford-mustang-boss': ['Mustang Boss 302', 'Mustang Boss 429'], 'ford-mustang-shelby': ['Mustang GT350', 'Mustang GT500', 'Ford|Mustang Shelby GT350', 'Ford|Mustang Shelby GT500'],
+    'ford-transit-custom': ['Transit Custom', 'Tourneo Custom'], 'ford-transit-connect': ['Transit Connect', 'Tourneo Connect', 'Grand Tourneo Connect'], 'ford-mustang-boss': ['Mustang Boss 302', 'Mustang Boss 429'], 'ford-mustang-shelby': ['Mustang GT350', 'Mustang GT500', 'Ford|Mustang Shelby GT350', 'Ford|Mustang Shelby GT500'],
     'ford-fiesta-xr2i': ['Fiesta XR2i', 'Fiesta RS Turbo'],
+    'fiat-fiorino': ['Fiorino', 'Qubo', 'Fiorino Qubo'], 'fiat-scudo': ['E-Scudo'], 'fiat-ulysse': ['E-Ulysse'], 'opel-movano': ['Movano-e'],
+    'nissan-primastar': ['NV300'], 'nissan-nv200': ['e-NV200', 'Evalia', 'NV200 Evalia'], 'mitsubishi-l200': ['Triton', 'Strada'], 'volvo-xc70': ['V70 XC', 'V70 Cross Country'], 'citroen-saxo-vts': ['Saxo VTR'], 'suzuki-alto-works': ['Alto Works'],
     'fiat-500': ['500C', '500e', '500 Hybrid'], 'fiat-500-classic': ['Nuova 500', '500 (1957)', '500 Classic'], 'fiat-punto-gt': ['Punto GT', 'Punto HGT', 'Punto Abarth'],
     'abarth-595': ['595 Competizione', '695', '500', 'Fiat|500 Abarth', 'Fiat|Abarth 500', 'Fiat|Abarth 595'],
-    'toyota-gr86': ['GT86'], 'toyota-supra-mk4': ['Supra MK4', 'Supra Mk IV'], 'toyota-supra-mk3': ['Supra MK3', 'Supra Mk III'], 'mitsubishi-evo': ['Lancer Evo', 'Evo'], 'toyota-proace': ['Proace Verso'], 'toyota-aygo': ['Aygo X-Play', 'Aygo X-Cite', 'Aygo X-Clusiv'],
+    'toyota-gr86': ['GT86'], 'toyota-supra-mk4': ['Supra MK4', 'Supra Mk IV'], 'toyota-supra-mk3': ['Supra MK3', 'Supra Mk III'], 'mitsubishi-evo': ['Lancer Evo', 'Evo'], 'toyota-proace': ['Proace Verso'], 'toyota-proace-city': ['Proace City Verso'], 'toyota-aygo': ['Aygo X-Play', 'Aygo X-Cite', 'Aygo X-Clusiv'],
     'kia-ceed': ['ProCeed', "Pro Cee'd"],
     'seat-leon-cupra': ['SEAT|León Cupra', 'SEAT|León Cupra R'], 'seat-ibiza-cupra': ['Ibiza Cupra', 'SEAT|Ibiza Cupra', 'SEAT|Ibiza Bocanegra'],
     'mazda-2': ['2'], 'mazda-3': ['3'], 'mazda-6': ['6'], 'mg-3': ['3'], 'mg-4': ['4', 'MG4 Electric'], 'mg-hs': ['EHS'],
-    'mini-cooper': ['Hatch', 'One', 'Cabrio', 'Cooper D', 'Cooper SE'], 'mini-countryman': ['Cooper Countryman', 'Cooper S Countryman', 'Cooper SE Countryman'], 'mini-clubman': ['Cooper Clubman', 'Cooper S Clubman'], 'mini-jcw': ['JCW'], 'mini-jcw-gp': ['John Cooper Works GP'], 'mini-countryman-jcw': ['Countryman JCW'], 'mini-classic': ['Mini', 'Austin|Mini', 'Rover|Mini', 'Austin Mini', 'Mini 1000'],
+    'mini-cooper': ['Hatch', 'One', 'Cabrio', 'Cooper D', 'Cooper SE'], 'mini-countryman': ['Cooper Countryman', 'Cooper S Countryman', 'Cooper SE Countryman'], 'mini-clubman': ['Cooper Clubman', 'Cooper S Clubman'], 'mini-paceman': ['Cooper Paceman', 'Cooper S Paceman', 'John Cooper Works Paceman', 'JCW Paceman'], 'mini-jcw': ['JCW'], 'mini-jcw-gp': ['John Cooper Works GP'], 'mini-countryman-jcw': ['Countryman JCW'], 'mini-classic': ['Mini', 'Austin|Mini', 'Rover|Mini', 'Austin Mini', 'Mini 1000'],
     'landrover-evoque': ['Range Rover Evoque'], 'landrover-rr-sport': ['Sport'], 'landrover-velar': ['Velar'], 'landrover-defender': ['Defender 90', 'Defender 110', 'Defender 130'], 'landrover-defender-classic': ['Defender 90', 'Defender 110', 'Series I', 'Series II', 'Series III', 'Series 1', 'Series 2', 'Series 3'],
     'porsche-911': ['911', '911 Carrera 4', '992', '991', '997', '996'], 'porsche-911-carrera-s': ['911 Carrera 4S'], 'porsche-911-gts': ['911 Carrera 4 GTS', '911 GTS'], 'porsche-911-turbo': ['911 Turbo S', '930', '930 Turbo'],
     'porsche-956-962': ['956', '962'], 'porsche-macan-gts': ['Macan GTS', 'Macan Turbo'], 'porsche-taycan-turbo': ['Taycan Turbo', 'Taycan Turbo S'], 'porsche-cayenne-turbo': ['Cayenne Turbo', 'Cayenne Turbo S', 'Cayenne Turbo GT'],
@@ -162,11 +164,10 @@
   };
 
   /* Faux amis : des voitures réelles, absentes du catalogue, dont le nom contient celui d'une fiche de la même marque. Jamais d'office,
-     finition comprise (« C4 Aircross HDi ») : au plus une piste. Le jour où l'une d'elles entre au catalogue, sa fiche porte ce nom et
+     finition comprise (« Almera Tino 2.2 dCi ») : au plus une piste. Le jour où l'une d'elles entre au catalogue, sa fiche porte ce nom et
      la ligne ne sert plus. */
-  const FAUX_AMIS = ['suzuki|grand vitara', 'jeep|grand cherokee', 'jeep|cherokee kl', 'ford|transit connect', 'ford|transit courier', 'ford|tourneo connect', 'ford|tourneo courier', 'mitsubishi|eclipse cross',
-    'mitsubishi|space wagon', 'mitsubishi|space runner', 'citroen|c4 aircross', 'citroen|e mehari', 'toyota|verso s', 'toyota|corolla verso', 'toyota|yaris verso', 'toyota|proace city', 'audi|q8 e tron', 'audi|a6 e tron',
-    'toyota|proace max', 'nissan|almera tino', 'honda|e ny1', 'suzuki|e vitara', 'fiat|grande panda', 'mini|paceman', 'opel|gt roadster', 'alfa romeo|giulia super', 'volkswagen|golf cabriolet mk1', 'volkswagen|polo classic', 'land rover|range rover classic'];
+  const FAUX_AMIS = ['jeep|cherokee kl', 'ford|transit courier', 'ford|tourneo courier', 'mitsubishi|eclipse cross', 'mitsubishi|space wagon', 'mitsubishi|space runner', 'citroen|e mehari', 'toyota|verso s', 'toyota|yaris verso',
+    'audi|q8 e tron', 'audi|a6 e tron', 'audi|s6 e tron', 'toyota|proace max', 'nissan|almera tino', 'honda|e ny1', 'suzuki|e vitara', 'opel|gt roadster', 'alfa romeo|giulia super', 'volkswagen|polo classic', 'land rover|range rover classic', 'chevrolet|captiva sport'];
   const PIEGES = FAUX_AMIS.map(x => x.split('|'));
 
   /* Mots qui ne désignent pas une AUTRE voiture : carrosserie, énergie, transmission, allure. Ils comptent peu (mais comptent :
@@ -292,12 +293,12 @@
       if (marque === MERCEDES && (m = /^([abcegsv])\d{2,3}[a-z]{0,2}$/.exec(tete))) lire(['classe' + m[1], ...suite], DECOTE_SERIE);
     }
     /* Une voiture que nous n'avons pas, reconnue dans la réponse (voir `FAUX_AMIS`) : aucune autre fiche ne sort d'office. */
-    const [, piege = ''] = PIEGES.find(([mq, nom]) => (!marque || mq === marque) && l.some(({ f }) => ` ${f.texte} `.includes(` ${nom} `) || f.serre === nom.replace(/ /g, ''))) || [];
+    const [, piege = ''] = PIEGES.find(([mq, nom]) => (!marque || mq === marque) && l.some(({ f }) => [f.texte, f.fort].some(t => ` ${t} `.includes(` ${nom} `)) || f.serre === nom.replace(/ /g, ''))) || [];      // `fort` : « A6 Avant e-tron » cache « A6 e-tron »
     return l.map(x => ({ ...x, piege }));
   }
 
   /* Un mot de la fiche que la réponse ne dit pas, même léger, interdit de trancher : la consigne demande à l'IA la déclinaison.
-     Si elle répond « Saxo », ce n'est pas la VTS ; « CLK » n'est pas la CLK GTR ; « Porsche 718 » n'est pas la Boxster Spyder. La fiche
+     Si elle répond « Lancer », ce n'est pas la Lancer Evolution ; « Porsche 718 » n'est pas la Boxster Spyder. La fiche
      reste proposée comme une PISTE (sous `SEUILS.sur`), le joueur choisit. Quand le nom court désigne bien la voiture (« SLS », « 918 »),
      il se déclare dans `AUTRES_NOMS`. Avant le 25/12, 23 voitures absentes du catalogue passaient pour une plus rare. */
   const plafonner = (base) => Math.min(base, 0.50 + 0.04 * base);      // jamais 0,55, mais l'ordre des pistes est gardé
@@ -475,7 +476,7 @@
        · `plus` : a explique tout ce que b explique, et un mot de son nom en plus, que b ne porte pas non plus en précision (« M3 E46 » est la M3 :
          la « M3 CSL (E46) » n'en dit pas plus). Pour contester le premier, il faut un vrai mot : ni « Coupé », ni une lettre isolée.
        · `mieux` : a porte exactement le nom de la réponse, ou l'y écrit, quand b lui ressemble ou s'en déduit (« C63 S E Performance » : la C63, pas la Classe C).
-       · `deux` : la réponse contient deux noms entiers qui ne s'emboîtent pas (« Corolla Verso » : Corolla et Verso). Elle en désigne sans doute un troisième. */
+       · `deux` : la réponse contient deux noms entiers qui ne s'emboîtent pas (« Avensis Verso » : Avensis et Verso). Elle en désigne sans doute un troisième. */
     const memes = (a, b) => { const x = mots.get(a.id), y = mots.get(b.id); return x.rang === y.rang ? [x, y] : null; };
     const plus = (a, b, tous) => { const p = memes(a, b); return !!p && !p[0].identique && !p[1].identique && p[1].tout.every(m => p[0].tout.includes(m)) && (tous ? p[0].nom : p[0].fort.filter(m => m.length > 1)).some(m => !p[1].tout.includes(m)); };
     const mieux = (a, b) => { const p = memes(a, b); return !!p && ((p[0].identique && !p[1].identique) || (p[0].complet && !p[0].deduit && !!p[1].deduit)); };

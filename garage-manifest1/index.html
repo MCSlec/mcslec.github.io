@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <!-- D'où un script a le droit de venir (24/12). Les empreintes sont celles des scripts écrits dans cette page :
      après toute modification, `node banc-csp.js - -maj` (sans l'espace), sinon l'app ne démarre plus. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-b/WzdHffisZ5b9EKLs9/s6uVyWgbBdqJvvs6Z2AIn2w=' 'sha256-VP8blJ5wpe3bL+SUu2TAVVxOhTVL1bFvowWUlFpZCts=' 'sha256-T97JxGH3f3crl+15rCiDlnzq4LG0yalZEAQb9nicskk=' 'sha256-xxmAgCs5hlLOHVaAz6ErWJOF7/XzsWUDHjNQBI35aqE=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-b/WzdHffisZ5b9EKLs9/s6uVyWgbBdqJvvs6Z2AIn2w=' 'sha256-VP8blJ5wpe3bL+SUu2TAVVxOhTVL1bFvowWUlFpZCts=' 'sha256-KIBiT9INHIHKJJPT1f0jyBu+zgiH9g5Ow/ZGYqKopcg=' 'sha256-a75Oe3A1f8yA3/hWC/Rc8SF2s3esbysgPnSP52surC0=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Garage Manifest</title>
 <meta name="description" content="Ta collection de voitures : photographie celles que tu croises, complète ton garage par rareté et par marque." />
@@ -2948,7 +2948,7 @@ const CARS = [
   { id: "hummer-h1", brand: "Hummer", model: "H1", yr: "1992–2006", c: "🇺🇸", cat: "SUV", r: "rare" },
   { id: "tesla-model3", brand: "Tesla", model: "Model 3", yr: "2017–", c: "🇺🇸", cat: "Berline", r: "commun" },
   { id: "tesla-modely", brand: "Tesla", model: "Model Y", yr: "2020–", c: "🇺🇸", cat: "SUV", r: "commun" },
-  { id: "tesla-models-plaid", brand: "Tesla", model: "Model S Plaid", yr: "2021–", c: "🇺🇸", cat: "Berline", r: "rare" },
+  { id: "tesla-models-plaid", brand: "Tesla", model: "Model S Plaid", yr: "2021–2026", c: "🇺🇸", cat: "Berline", r: "rare" },
   { id: "tesla-cybertruck", brand: "Tesla", model: "Cybertruck", yr: "2023–", c: "🇺🇸", cat: "SUV", r: "rare" },
   { id: "tesla-roadster", brand: "Tesla", model: "Roadster", yr: "2008–2012", c: "🇺🇸", cat: "Sportive", r: "rare" },
   { id: "lucid-air", brand: "Lucid", model: "Air", yr: "2021–", c: "🇺🇸", cat: "Berline", r: "rare" },
@@ -3260,7 +3260,7 @@ const CARS = [
   { id: "studebaker-avanti", brand: "Studebaker", model: "Avanti", yr: "1962–1964", c: "🇺🇸", cat: "Classique", r: "legendaire" },
   { id: "gmc-syclone", brand: "GMC", model: "Syclone", yr: "1991", c: "🇺🇸", cat: "Youngtimer", r: "legendaire" },
   { id: "gmc-hummer-ev", brand: "GMC", model: "Hummer EV", yr: "2021–", c: "🇺🇸", cat: "SUV", r: "rare" },
-  { id: "tesla-model-x", brand: "Tesla", model: "Model X", yr: "2015–", c: "🇺🇸", cat: "SUV", r: "peucommun" },
+  { id: "tesla-model-x", brand: "Tesla", model: "Model X", yr: "2015–2026", c: "🇺🇸", cat: "SUV", r: "peucommun" },
   { id: "hennessey-venom-gt", brand: "Hennessey", model: "Venom GT", yr: "2011–2017", c: "🇺🇸", cat: "Hypercar", r: "legendaire" },
   { id: "panoz-esperante", brand: "Panoz", model: "Esperante", yr: "2000–2007", c: "🇺🇸", cat: "Sportive", r: "legendaire" },
   { id: "shelby-daytona-coupe", brand: "Shelby", model: "Daytona Coupé", yr: "1964–1965", c: "🇺🇸", cat: "Course", r: "legendaire" },
@@ -4056,6 +4056,7 @@ const VARIANTS_PROMUES = {
   "lambo-huracan": { "STO / Tecnica": "lambo-huracan-sto" },
   "vw-transporter": { "T1": "vw-combi", "T2": "vw-combi", "T3": "vw-t3", "T4": "vw-t4" },
   "peugeot-504": { "Coupé / Cabriolet 2.0 injection": "peugeot-504-coupe", "Coupé / Cabriolet 2.7 V6": "peugeot-504-coupe" },
+  "tesla-models-plaid": { "Model S P85 / P90D / P100D": "tesla-model-s" },
 };
 const VARIANTS = {
   "alfa-giulia": ["Ti", "Veloce"],
@@ -4453,7 +4454,7 @@ const VARIANTS = {
   };
   // Bump à chaque MAJ notable, en même temps que VERSION dans sw.js — sert de repère
   // pour toi et tes potes quand ils te remontent un bug ("ça plante en v3.1.0").
-  const APP_VERSION = "4.2.0";
+  const APP_VERSION = "4.3.0";
   let installPrompt = null;
 
   /* ---- Voitures « Non classé » : captures hors catalogue officiel ---- */
