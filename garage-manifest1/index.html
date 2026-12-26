@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <!-- D'où un script a le droit de venir (24/12). Les empreintes sont celles des scripts écrits dans cette page :
      après toute modification, `node banc-csp.js - -maj` (sans l'espace), sinon l'app ne démarre plus. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-b/WzdHffisZ5b9EKLs9/s6uVyWgbBdqJvvs6Z2AIn2w=' 'sha256-GNPeZlJkkdv4zflE6xNGDsZRNVb1Us3lDekeP2vL6r8=' 'sha256-0j6zG7QxBNzdaZGLwN80tl9OW8fqTz6oYz2n1wJO1Zk=' 'sha256-oTfXoMYkooYzizxhSxrMyHdtrPmstn9kr5Qh3RF4k6g=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-b/WzdHffisZ5b9EKLs9/s6uVyWgbBdqJvvs6Z2AIn2w=' 'sha256-6LlIViPzGeA2qqgOwuGKZK5eOMlY/NvrZ5mImEHhu4A=' 'sha256-0j6zG7QxBNzdaZGLwN80tl9OW8fqTz6oYz2n1wJO1Zk=' 'sha256-F4hO7Ocwyocl96tOGt/kyFGAwH0ekTk/4HKe/QnyizE=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' data: https:; media-src 'self' blob:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Garage Manifest</title>
 <meta name="description" content="Ta collection de voitures : photographie celles que tu croises, complète ton garage par rareté et par marque." />
@@ -848,7 +848,7 @@
   .sx-vig img{ width:100%; height:100%; object-fit:cover; display:block; }
   .sx-grille{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
   .sx-grille .gx-vg{ flex:none; width:100%; }
-  .sx-grille .gx-vg[aria-checked="true"]{ outline:2px solid var(--red); outline-offset:2px; }
+  .sx-grille .gx-vg[aria-checked="true"] .gx-vg-ph{ outline:2px solid var(--red); outline-offset:2px; } .sx-grille .gx-vg[aria-checked="true"] b{ color:var(--red); }
 
   /* ---- Pages marque et liste des marques (maquette v2) : la structure de la fiche ---- */
   /* La photo du joueur se prolonge dans la teinte de la marque, puis dans la page (thème clair : la même
@@ -857,6 +857,10 @@
   .mq-photo{ position:relative; width:100%; max-height:52vh; overflow:hidden; } .mq-photo.vide{ height:calc(96px + var(--st)); }
   .mq-photo > img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
   .mq-photo.cadre::after{ content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(180deg,rgba(0,0,0,.3),transparent 26%,transparent 52%,var(--f)); }
+  /* « Couverture » (25/12) : en face du bouton retour, dans le voile sombre de « À la une ». Zone de toucher : 48 px. */
+  .mq-couv{ position:relative; display:inline-flex; align-items:center; gap:7px; height:40px; padding:0 15px 0 12px; border-radius:20px; border:1px solid var(--photo-filet);
+    background:var(--photo-voile); color:var(--photo-txt); font:600 14px/1 var(--sans); cursor:pointer; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+  .mq-couv::before{ content:""; position:absolute; inset:-4px; } .mq-couv .icon{ width:18px; height:18px; flex:none; }
   .mq-id{ position:relative; margin-top:-34px; padding:0 18px; } .mq-photo.vide + .mq-id{ margin-top:0; }
   .mq-id h1{ margin:0; font:700 clamp(46px,15vw,62px)/.95 var(--titre); overflow-wrap:anywhere; }
   .mq-id p{ margin:8px 0 0; font:400 15px/1.3 var(--sans); color:var(--doux); }
@@ -1555,6 +1559,13 @@ const TEXTES = {
   "marque.mes": ["Mes {marque}", "My {marque}"],
   "marque.series": ["Séries spéciales à découvrir", "Special editions to discover"],
   "marque.voirLes": ["Voir les {n} {marque} à découvrir", "See the {n} {marque} models to discover"],
+  "marque.couverture": ["Couverture", "Cover"],
+  "marque.couverture.aria": ["{marque} : choisir la photo de couverture", "{marque}: choose the cover photo"],
+  "marque.couverture.titre": ["Photo de couverture", "Cover photo"],
+  "marque.couverture.auto": ["Automatique", "Automatic"],
+  "marque.couverture.auto.sous": ["La plus rare de tes {marque}", "The rarest of your {marque} cars"],
+  "marque.couverture.ou": ["Ou choisis une de tes photos", "Or pick one of your photos"],
+  "marque.couverture.photo": ["{voiture} : photo {n}", "{voiture}: photo {n}"],
   "coll.aucune.titre": ["Aucune voiture ne correspond", "No car matches"],
   "coll.ailleurs.titre": ["Pas dans ton garage", "Not in your garage"],
   "coll.ailleurs.voir": ["Voir dans le catalogue ({n})", "See in the catalogue ({n})"],
@@ -4485,7 +4496,7 @@ const VARIANTS = {
   };
   // Bump à chaque MAJ notable, en même temps que VERSION dans sw.js — sert de repère
   // pour toi et tes potes quand ils te remontent un bug ("ça plante en v3.1.0").
-  const APP_VERSION = "4.4.0";
+  const APP_VERSION = "4.5.0";
   let installPrompt = null;
 
   /* ---- Voitures « Non classé » : captures hors catalogue officiel ---- */
@@ -4597,6 +4608,24 @@ const VARIANTS = {
   const prisesMarque = (b) => CARS.filter(c => c.brand === b && has(c.id))
     .map(c => ({ car: c, rec: state.spots.get(c.id) }))
     .sort((x, y) => rRank(y.car.r) - rRank(x.car.r) || String(y.rec.at || "").localeCompare(String(x.rec.at || "")));
+  /* Couverture d'une MARQUE (25/12, demande du propriétaire) : la photo que le joueur a choisie, sinon celle de sa plus belle prise.
+     Comme pour « À la une », seul le CHOIX est enregistré : META.couvertures = { marque : { id, photo, maj } }, daté et synchronisé,
+     sans `id` s'il est revenu à « Automatique ». La photo affichée est DÉRIVÉE : effacée, ou voiture retirée, rien à nettoyer.
+     `photo` est une signature, pas un rang (une nouvelle photo décale tout) ni l'image (la sauvegarde la porterait deux fois). Tirée du
+     CONTENU : l'étiquette « data:image/… » peut changer d'un téléphone à l'autre. Synchrone, au contraire de l'empreinte SHA-256. */
+  const signePhoto = (p) => { const d = String(p).slice(String(p).indexOf(",") + 1), m = d.length >> 1; return d.length.toString(36) + "-" + hashStr(d.slice(m, m + 400) + d.slice(-200)).toString(36); };
+  const couvEnregistree = (b) => META.couvertures && Object.hasOwn(META.couvertures, b) ? META.couvertures[b] : null;
+  function choixMarque(b) {      // le choix qui vaut encore : une voiture de cette marque, toujours au garage
+    const v = couvEnregistree(b), id = v && v.id && (CARS_BY_ID[v.id] ? v.id : fusionVers(v.id)?.vers);
+    return id && CARS_BY_ID[id].brand === b && cover(state.spots.get(id)) ? { id, photo: v.photo } : null;
+  }
+  function couvertureMarque(b, auto) {
+    const v = auto ? null : choixMarque(b), rec = v && state.spots.get(v.id);
+    if (rec) return rec.photos.find(p => signePhoto(p) === v.photo) || cover(rec);                      // photo effacée : celle de la même voiture
+    return prisesMarque(b).map(x => cover(x.rec)).find(Boolean) || null;
+  }
+  /* Toutes les photos du joueur pour une marque : la plus belle voiture d'abord, sa couverture en tête. */
+  const photosMarque = (b) => prisesMarque(b).flatMap(({ car, rec }) => { const c = cover(rec); return c ? [c, ...rec.photos.filter(p => p !== c)].map(src => ({ car, src })) : []; });
 
   /* ====================================================== STATS DÉRIVÉES */
   function computeStats() {
@@ -5099,6 +5128,33 @@ const VARIANTS = {
     document.querySelector(".gx-une-mode")?.focus({ preventScroll: true });
   }
 
+  /* Couverture d'une marque : « Automatique », puis toutes mes photos de cette marque. Ouverte depuis la page marque, qu'on retrouve en
+     refermant comme en choisissant (`pileRetour`). Les images sont posées après coup : écrites dans le HTML, cent photos font 27 Mo de
+     texte à analyser, 0,65 s sur un téléphone moyen contre 0,05 (mesuré). */
+  let couvOuverte = null;
+  function openCouverture(b) {
+    const photos = photosMarque(b), prec = ecranCourant(), dessous = overlay.firstElementChild; if (photos.length < 2) return;
+    const v = choixMarque(b), montree = couvertureMarque(b), auto = couvertureMarque(b, true), choisie = v ? photos.findIndex(p => p.car.id === v.id && p.src === montree) : -1;
+    const rang = (i) => 1 + photos.slice(0, i).filter(p => p.car === photos[i].car).length;
+    couvOuverte = { b, photos };
+    ouvrirFeuilleSx("couv", tr("marque.couverture.titre"), `
+      <div class="sx-liste" role="radiogroup" aria-labelledby="sxTitre">
+        <button class="sx-opt" role="radio" aria-checked="${choisie < 0}" data-couv-photo="auto"><span class="sx-vig"><img alt="" /></span><span class="sx-opt-tx"><b>${tr("marque.couverture.auto")}</b><span>${tr("marque.couverture.auto.sous", { marque: escapeHtml(b) })}</span></span>${coche()}</button>
+      </div>
+      <h4 class="gx-k sx-sec">${tr("marque.couverture.ou")}</h4>
+      <div class="sx-grille" role="radiogroup" aria-label="${tr("marque.couverture.ou")}">${photos.map((p, i) => `<button class="gx-vg" role="radio" aria-checked="${i === choisie}" data-couv-photo="${i}" aria-label="${tr("marque.couverture.photo", { voiture: escapeHtml(nomModele(p.car)), n: rang(i) })}"><span class="gx-vg-ph"><img alt="" loading="lazy" /></span><b>${escapeHtml(nomModele(p.car))}</b></button>`).join("")}</div>`);
+    overlay.querySelectorAll("[data-couv-photo] img").forEach((img, i) => { img.src = i ? photos[i - 1].src : auto; });
+    if (dessous) { dessous.inert = true; overlay.prepend(dessous); }      // la page marque reste visible sous la feuille, sans pouvoir être touchée ni lue
+    if (prec) pileRetour.push(prec);
+  }
+  async function choisirCouverture(n) {
+    const o = couvOuverte, x = o && o.photos[n]; if (!o || (n !== "auto" && !x)) return;
+    META.couvertures = { ...(META.couvertures || {}), [o.b]: { ...(x ? { id: x.car.id, photo: signePhoto(x.src) } : {}), maj: new Date().toISOString() } };
+    couvOuverte = sxOuvert = null; await saveMeta();
+    const prec = pileRetour.pop(); if (prec) prec.rouvrir(); else closeOverlay();
+    render(); overlay.querySelector("[data-couv]")?.focus({ preventScroll: true });
+  }
+
   /* Bienvenue (22/12, AMELIORATIONS point 2) : un nouveau venu tombait sur 1 080 vignettes
      verrouillées sans un mot. Rendu seulement une fois la collection lue (init) : un garage rempli
      ne la voit jamais passer. L'étape 2 suit le réglage « Reconnaissance automatique » : coupée,
@@ -5200,7 +5256,7 @@ const VARIANTS = {
   function openMarque(b) {
     const cars = CARS.filter(c => c.brand === b); if (!cars.length) return false;   // rien ouvert : l'appelant n'empile pas
     const have = cars.filter(c => has(c.id)).length, pct = have / cars.length * 100;
-    const prises = prisesMarque(b), best = prises.find(p => cover(p.rec)), ph = best && cover(best.rec);
+    const prises = prisesMarque(b), ph = couvertureMarque(b);
     const pays = cars[0].c;
     const paliers = RARITY_ORDER.slice().reverse()
       .map(k => ({ k, total: cars.filter(c => c.r === k).length, have: cars.filter(c => c.r === k && has(c.id)).length }))
@@ -5216,7 +5272,7 @@ const VARIANTS = {
       <div class="sh-body" style="padding:0"><div class="mq-marque" data-marque-page="${escapeHtml(b)}" style="--t:${teinteMarque(b)}">
         <div class="mq-photo${ph ? " cadre" : " vide"}" style="${styleCadre(ph)}">
           ${ph ? `<img src="${ph}" alt="" />` : ""}
-          <div class="fx-barre"><button class="fx-rond" data-close="1" aria-label="${tr("commun.fermer")}">${icon("chevronleft","icon")}</button></div>
+          <div class="fx-barre"><button class="fx-rond" data-close="1" aria-label="${tr("commun.fermer")}">${icon("chevronleft","icon")}</button>${photosMarque(b).length > 1 ? `<button class="mq-couv" data-couv="${escapeHtml(b)}" aria-haspopup="dialog" aria-label="${tr("marque.couverture.aria", { marque: escapeHtml(b) })}">${icon("image","icon")}<span>${tr("marque.couverture")}</span></button>` : ""}</div>
         </div>
         <div class="mq-id">
           <h1>${escapeHtml(b)}</h1>
@@ -5257,9 +5313,9 @@ const VARIANTS = {
     overlay.querySelectorAll(".mq-ligne").forEach(b => { b.hidden = !!n && !marqueRepond(b.dataset.nom, q); if (!b.hidden) vus++; });
     document.getElementById("mqRien").hidden = vus > 0;
   }
-  /* Tuile d'un constructeur (accueil, liste) : ma meilleure photo de la marque, dans sa teinte. */
+  /* Tuile d'un constructeur (accueil, liste) : ma photo de la marque, dans sa teinte. */
   function tuileMarqueHTML(b) {
-    const p = prisesMarque(b.brand).map(x => cover(x.rec)).find(Boolean);
+    const p = couvertureMarque(b.brand);
     return `<button class="gx-mq nuit" data-marque="${escapeHtml(b.brand)}" style="--t:${teinteMarque(b.brand)}">
         ${p ? `<img src="${p}" alt="" loading="lazy" />` : ""}<span class="gx-mq-n">${escapeHtml(b.brand)}</span><span class="gx-mq-c">${b.have} / ${b.total}</span></button>`;
   }
@@ -6154,6 +6210,7 @@ const VARIANTS = {
              la fusion, et un autre appareil qui la possède encore la ramenait à côté de
              sa version recompressée — la même image en double. */
           const h = await empreintePhoto(p); if (h) marquerPhotoSupprimee(rec.carId, h, maintenant);
+          suivreCouverture(rec.carId, rec.carId, p, r);
         }
         photos.push(r || p);
       }
@@ -6684,11 +6741,19 @@ const VARIANTS = {
       await Store.put(rec);
       if (hAncienne && !memePhoto) marquerPhotoSupprimee(rec.carId, hAncienne, maintenant);
       if (hNouvelle && !memePhoto) marquerPhotoRetablie(rec.carId, hNouvelle, maintenant);
+      suivreCouverture(rec.carId, rec.carId, ancienne, nouvelle);
     }
     await saveMeta();
     if (activeDetail && overlay.innerHTML && prises.some(r => r.carId === activeDetail)) openDetail(activeDetail);
     render();
     return { ok: true, n: prises.length };
+  }
+  /* La photo choisie pour une marque suit sa voiture (« Changer de modèle », dans la même marque) et sa nouvelle version (recadrée, plaque
+     floutée, réduite avant une sauvegarde). L'appelant enregistre META. Autre marque, voiture retirée, photo effacée : `couvertureMarque` s'en arrange seule. */
+  function suivreCouverture(deId, versId, ancienne, nouvelle) {
+    const b = CARS_BY_ID[versId].brand, v = couvEnregistree(b);
+    if (!v || v.id !== deId || (nouvelle && v.photo !== signePhoto(ancienne))) return;
+    META.couvertures = { ...META.couvertures, [b]: { id: versId, photo: nouvelle ? signePhoto(nouvelle) : v.photo, maj: new Date().toISOString() } };
   }
   /* Rattache une prise à une AUTRE entrée du catalogue — « Associer à un modèle »
      et « Changer de modèle » de gm-specs.js, qui écrivait lui-même en base. Sans
@@ -6726,7 +6791,7 @@ const VARIANTS = {
     state.spots.set(versId, rec); state.spots.delete(deId);
     const supprimes = { ...(META.supprimes || {}), [deId]: maintenant };   // l'ancienne prise est retirée partout…
     delete supprimes[versId];                                               // … et la cible, si elle avait été retirée, revit
-    META.supprimes = supprimes; await saveMeta();
+    META.supprimes = supprimes; suivreCouverture(deId, versId); await saveMeta();
     if (CARS_BY_ID[deId]?.custom) { await deleteCustomCar(deId); delete CARS_BY_ID[deId]; }
     if (activeDetail === deId) { activeDetail = null; closeOverlay(); }
     render();
@@ -6971,6 +7036,12 @@ const VARIANTS = {
   const boutonCherche = (id) => { const on = estCherchee(id);
     return `<button class="btn${on ? " on" : ""}" data-act="cherche" data-id="${escapeHtml(id)}" aria-pressed="${on}">${icon(on ? "check" : "search", "icon")}&nbsp; ${on ? tr("cherche.oui") : tr("cherche.non")}</button>`; };
 
+  /* Couvertures des marques (25/12) : une entrée illisible est écartée (elle ne remet pas « Automatique »). Entre deux téléphones, marque par
+     marque, le geste le plus récent gagne (`unirCherche`, même règle) ; revenir à « Automatique » est un geste daté, sans `id`. */
+  const sanitizeCouvertures = (raw) => Object.fromEntries(Object.entries(raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {}).slice(0, 2000)
+    .filter(([b, v]) => b !== "all" && brands.includes(b) && v && typeof v === "object" && isoValide(v.maj)
+      && (v.id === undefined || (typeof v.id === "string" && ID_VOITURE_RE.test(v.id) && typeof v.photo === "string" && /^[0-9a-z]{1,8}-[0-9a-z]{1,8}$/.test(v.photo))))
+    .map(([b, v]) => [b, v.id === undefined ? { maj: v.maj } : { id: v.id, photo: v.photo, maj: v.maj }]));
   function sanitizeVitrine(raw) {
     if (!raw || typeof raw !== "object" || Array.isArray(raw) || !MODES_UNE.includes(raw.mode) || !isoValide(raw.maj)) return null;
     if (raw.mode !== "choix") return { mode: raw.mode, maj: raw.maj };
@@ -7173,6 +7244,7 @@ const VARIANTS = {
               feed:    META.feed.length ? META.feed : sanitizeFeed(m.feed),
               name:    META.name || String(m.name || "").slice(0,24),
               cherche: unirCherche(sanitizeCherche(META.cherche), sanitizeCherche(m.cherche)),
+              couvertures: unirCherche(sanitizeCouvertures(META.couvertures), sanitizeCouvertures(m.couvertures)),
               echanges: sanitizeEchanges([...(META.echanges || []), ...(Array.isArray(m.echanges) ? m.echanges : [])]),
               vitrine: vitrineRecente(sanitizeVitrine(META.vitrine), sanitizeVitrine(m.vitrine)), carId:"__meta__" };
           } else META = { ...META,
@@ -7183,6 +7255,7 @@ const VARIANTS = {
             name:     String(m.name || META.name || "").slice(0,24),
             vitrine:  sanitizeVitrine(m.vitrine) || sanitizeVitrine(META.vitrine),
             cherche:  unirCherche(sanitizeCherche(META.cherche), sanitizeCherche(m.cherche)),
+            couvertures: unirCherche(sanitizeCouvertures(META.couvertures), sanitizeCouvertures(m.couvertures)),
             carId:"__meta__" };
           await saveMeta(muet);
         }
@@ -8091,7 +8164,7 @@ const VARIANTS = {
   const rangDePage = (o) => o === TAB_ACCUEIL ? 0 : 1 + rangDePage(pageDessous(o));
   const profondeurRetour = () => COUCHES_RETOUR.reduce((n, [s]) => n + (document.querySelector(s) ? 1 : 0), 0)
     + (overlay.childElementCount ? 1 : 0) + rangDePage(state.tab);
-  let etapesRetour = 0, popstateIgnores = 0, pageQuittee = false;
+  let etapesRetour = 0, popstateIgnores = 0, reculs = 0, pageQuittee = false;
   /* Page en train d'être quittée (gm-specs.js recharge la page après une retouche) : on ne
      touche plus à l'historique. Un `history.go(-n)` lancé APRÈS `location.reload()`
      ANNULAIT le rechargement (constaté au banc des retouches : la fiche ne se rouvrait
@@ -8126,7 +8199,9 @@ const VARIANTS = {
     const p = profondeurRetour();
     if (p > etapesRetour) { while (etapesRetour < p) history.pushState({ gm: ++etapesRetour }, ""); }
     else if (p < etapesRetour) { const n = etapesRetour - p; etapesRetour = p; popstateIgnores++; history.go(-n);
-      const attendu = popstateIgnores; setTimeout(() => { if (popstateIgnores >= attendu) { popstateIgnores = 0; alignerRetour(); } }, 2000); }   // recul jamais arrivé : on ne reste pas bloqué
+      /* Recul jamais arrivé : on ne reste pas bloqué. Ce filet ne vaut que pour SON recul (25/12) : celui d'avant, encore armé, débloquait le
+         suivant en plein vol. Deux écrans fermés à deux secondes d'écart, et l'app reculait d'un écran de trop. */
+      const moi = ++reculs; setTimeout(() => { if (popstateIgnores > 0 && moi === reculs) { popstateIgnores = 0; alignerRetour(); } }, 2000); }
   }
   function fermerDessus() {
     for (const [s, fermer] of COUCHES_RETOUR) {
@@ -8149,7 +8224,7 @@ const VARIANTS = {
 
   /* ====================================================== ÉVÉNEMENTS (délégation) */
   document.addEventListener("click", (e) => {
-    const t = e.target.closest("[data-tab],[data-fab],[data-vue-suppr],[data-changer],[data-pel],[data-pel-suppr],[data-rarity],[data-toggle],[data-efface],[data-fav],[data-lieu],[data-status],[data-filter],[data-car],[data-close],[data-scrim],[data-cap],[data-pick],[data-var],[data-prise-var],[data-act],[data-setcover],[data-addphoto],[data-release],[data-dot],[data-favtoggle],[data-moto-type],[data-moto-variant],[data-theme-set],[data-marque],[data-marques],[data-voir],[data-sx],[data-sx-val],[data-une-mode],[data-une-car],[data-langue-set],[data-unites-set]");
+    const t = e.target.closest("[data-tab],[data-fab],[data-vue-suppr],[data-changer],[data-pel],[data-pel-suppr],[data-rarity],[data-toggle],[data-efface],[data-fav],[data-lieu],[data-status],[data-filter],[data-car],[data-close],[data-scrim],[data-cap],[data-pick],[data-var],[data-prise-var],[data-act],[data-setcover],[data-addphoto],[data-release],[data-dot],[data-favtoggle],[data-moto-type],[data-moto-variant],[data-theme-set],[data-marque],[data-marques],[data-voir],[data-sx],[data-sx-val],[data-une-mode],[data-une-car],[data-couv],[data-couv-photo],[data-langue-set],[data-unites-set]");
     if (!t) return;
 
     /* Thème : on écrit l'attribut ET le stockage, puis on recale la couleur
@@ -8164,7 +8239,7 @@ const VARIANTS = {
       return;
     }
 
-    if (t.dataset.scrim && e.target === t) return closeOverlay();
+    if (t.dataset.scrim && e.target === t) { const prec = overlay.querySelector(".sheet.sx") && pileRetour.pop(); return prec ? prec.rouvrir() : closeOverlay(); }      // à côté d'une feuille de choix : l'écran d'où elle vient
     if (t.dataset.close) { stopCamera(); const prec = pileRetour.pop(); if (prec) { prec.rouvrir(); return; } return closeOverlay(); }
     /* Écrans plein écran empilés : on retient celui d'où l'on part (ecranCourant). */
     if (t.dataset.marque || t.dataset.marques || t.dataset.car) {
@@ -8193,6 +8268,8 @@ const VARIANTS = {
     if (t.hasAttribute("data-sx-val")) { choisirFiltre(t.dataset.sxVal); return; }
     if (t.dataset.uneMode) { choisirUne({ mode: t.dataset.uneMode }); return; }
     if (t.dataset.uneCar) { choisirUne({ mode: "choix", id: t.dataset.uneCar }); return; }
+    if (t.dataset.couv) { openCouverture(t.dataset.couv); return; }
+    if (t.dataset.couvPhoto) { choisirCouverture(t.dataset.couvPhoto); return; }
     if (t.dataset.langueSet) {
       /* Même langue : rien à faire… sauf si elle ne vient que de l'adresse (/en/ → ?lang=en). Elle
          n'est alors pas enregistrée : la toucher doit la GARDER, sinon la visite suivante, à
@@ -8349,7 +8426,7 @@ const VARIANTS = {
                friends:sanitizeFriends(META.friends), feed:sanitizeFeed(META.feed), name:String(META.name ?? "").slice(0,24),
                supprimes:sanitizeSupprimes(META.supprimes), photosSupprimees:sanitizePhotosSupprimees(META.photosSupprimees),
                photosRetablies:sanitizePhotosSupprimees(META.photosRetablies), vitrine:sanitizeVitrine(META.vitrine),
-               cherche:sanitizeCherche(META.cherche), echanges:sanitizeEchanges(META.echanges) };
+               cherche:sanitizeCherche(META.cherche), couvertures:sanitizeCouvertures(META.couvertures), echanges:sanitizeEchanges(META.echanges) };
       for (const rec of all) {
         if (rec.carId === "__meta__" || rec.carId === "__customcars__") continue;
         if (CARS_BY_ID[rec.carId]) state.spots.set(rec.carId, rec);

@@ -63,11 +63,14 @@
              nom de version (« 280 SE », « 122 S », « 2107 »), et « Classe A 180 » ou « Golf 1300 » ne deviennent pas pour autant une ancienne
              qui ne s'appelle que par un nombre (gm-matcher.js 1.5.0). Quand l'app hésite, les années aident à choisir. Le filtre « Pick-up »
              montre aussi F-150, Hilux, Silverado et Ram.
+   v20.244.0 — La photo d'une marque se choisit : bouton « Couverture » sur sa page, dès que le joueur en a deux photos. Le choix vaut pour la
+             page, la liste des constructeurs et l'Accueil ; il est gardé avec la collection (sauvegarde et compte compris).
+             Bouton retour : deux écrans fermés à deux secondes d'écart faisaient parfois reculer d'un écran de trop.
              Le numéro DOIT être incrémenté à chaque modification d'un fichier
              mis en cache, sinon l'ancienne copie est resservie indéfiniment.
 */
 
-const VERSION = "garage-v20.243.0";
+const VERSION = "garage-v20.244.0";
 
 /* ESSENTIEL : sans ces fichiers, l'app ne démarre pas hors-ligne.
    Mis en cache de façon atomique — si l'un manque, l'installation doit échouer
